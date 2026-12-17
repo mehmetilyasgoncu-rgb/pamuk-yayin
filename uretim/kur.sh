@@ -10,9 +10,9 @@ for f in "$HERE"/*.py; do
 done
 pip install --break-system-packages -q cairocffi numpy pillow scipy "sherpa-onnx==1.12.40"
 command -v ffmpeg >/dev/null || { echo "ffmpeg yok"; exit 1; }
-if [ ! -f /home/claude/tts/vits-piper-tr_TR-fahrettin-medium/tr_TR-fahrettin-medium.onnx ]; then
-  curl -sL -o /home/claude/tts/fah.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-tr_TR-fahrettin-medium.tar.bz2
+if [ ! -f /home/claude/tts/vits-piper-tr_TR-fettah-medium/tr_TR-fettah-medium.onnx ]; then
+  curl -sL -o /home/claude/tts/fah.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-tr_TR-fettah-medium.tar.bz2
   tar xjf /home/claude/tts/fah.tar.bz2 -C /home/claude/tts
 fi
-ls /home/claude/tts/vits-piper-tr_TR-fahrettin-medium | head -5
+ls /home/claude/tts/vits-piper-tr_TR-fettah-medium | head -5
 echo "kurulum tamam"

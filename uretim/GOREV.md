@@ -34,6 +34,8 @@ EPISODES = [ ("20261219_u1_isim", [Scene(...), Scene(...)], 1280, 720, seed), ..
 
 Bilinen tuzaklar (çözülmüş): cairocffi `text_extents` bir demettir (`[4]` genişlik); çizimlerde şeffaf renk için 8 haneli hex kullanılır; sparkle'lar nesnelerin ÜSTÜNE değil altına/yanına; nesne ve yazı üst üste binmesin; sayaç göstergeleri doğru sayıyı göstersin; etiketler diğer nesnelerin arkasında kalmasın; sayıların hepsi kareye sığsın.
 
+**Ses:** kit.py'deki `VOICE = "fettah"` (Piper tr_TR-fettah-medium, dişil aralık, medyan F0 ~195 Hz) kullanılır, hız 0.92, perde hilesi YOK (pitch=1.0). Kullanıcı eski erkek sesi robotik buldu, o sesleri (fahrettin, dfki) ve perde kaydırmayı geri getirme. Sesi dinleyemezsin ama üretimden sonra F0 ölçümünün 170–230 Hz aralığında olduğunu doğrulayabilirsin.
+
 ## 3. Üret ve KONTROL ET (kapı: kontrolü geçmeyen yayına çıkmaz)
 ```
 python3 /home/claude/scripts/calistir.py ep_YYYYMMDD            # hepsi

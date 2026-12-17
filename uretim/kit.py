@@ -364,28 +364,30 @@ def music_bed(dur, seed, root=261.63, bpm=96):
 
 # ---------- TTS ----------
 _tts = None
-def tts_lines(texts, cache="/home/claude/work/tts_cache", speed=0.82, pitch=1.10):
+VOICE = "fettah"   # Piper tr_TR-fettah-medium: dişil aralıkta (medyan F0 ~195 Hz). Erkek sesler (fahrettin, dfki) KULLANMA.
+def tts_lines(texts, cache="/home/claude/work/tts_cache", speed=0.92, pitch=1.0):
     global _tts
     os.makedirs(cache, exist_ok=True)
     res = {}
     for tx in texts:
-        key = hashlib.md5((tx + str(speed) + str(pitch)).encode()).hexdigest()
+        key = hashlib.md5((VOICE + tx + str(speed) + str(pitch)).encode()).hexdigest()
         p = os.path.join(cache, key + ".npy")
         if os.path.exists(p):
             res[tx] = np.load(p); continue
         if _tts is None:
             import sherpa_onnx
-            M = "/home/claude/tts/vits-piper-tr_TR-fahrettin-medium"
+            M = f"/home/claude/tts/vits-piper-tr_TR-{VOICE}-medium"
             cfg = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
-                vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=f"{M}/tr_TR-fahrettin-medium.onnx",
+                vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=f"{M}/tr_TR-{VOICE}-medium.onnx",
                                                            tokens=f"{M}/tokens.txt", data_dir=f"{M}/espeak-ng-data"),
                 num_threads=2))
             _tts = sherpa_onnx.OfflineTts(cfg)
         a = _tts.generate(tx, sid=0, speed=speed)
         s = np.array(a.samples, np.float32)
         # pitch up by resampling (tempo compensated by speed above)
-        n2 = int(len(s) / pitch)
-        s = np.interp(np.linspace(0, len(s) - 1, n2), np.arange(len(s)), s).astype(np.float32)
+        if abs(pitch - 1.0) > 1e-3:
+            n2 = int(len(s) / pitch)
+            s = np.interp(np.linspace(0, len(s) - 1, n2), np.arange(len(s)), s).astype(np.float32)
         s = s / max(1e-6, np.abs(s).max()) * 0.9
         # short fade
         f = int(0.01 * SR); s[:f] *= np.linspace(0, 1, f); s[-f:] *= np.linspace(1, 0, f)
