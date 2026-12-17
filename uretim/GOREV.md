@@ -1,0 +1,66 @@
+# Günlük üretim ve yayın görevi: Pamuk ve Maviş (çocuk kanalı)
+
+Hedef: her gün **3 uzun video (55–90 sn, 1280x720)** ve **7 Shorts (12–40 sn, 720x1280)** üret, kontrol et, YouTube'a Windsor ile yükle, yayın saatlerini güne yay. Hepsi Türkçe, 2–6 yaş çocuklara yönelik, sakin ve neşeli. Kullanıcı (Mehmet İlyas) bunu açıkça ve süreklilik arz edecek şekilde istedi; yayın izni budur. Bilgisayarına dosya yazma, silme yok. Hiçbir dosya kullanıcının bilgisayarına inmez.
+
+## 0. Hazırlık
+1. `mcp__claude-code-remote__add_repo` ile `mehmetilyasgoncu-rgb/pamuk-yayin` (access: push) ekle, **tek** `git clone --depth 1 https://github.com/mehmetilyasgoncu-rgb/pamuk-yayin /home/claude/pamuk-yayin` yap (zaman aşımı 10 dk), `register_repo_root` çağır. Klasör zaten varsa `git pull`.
+2. `cd /home/claude/pamuk-yayin && git config user.email pamuk@example.com && git config user.name "Pamuk Yayin"`
+3. `bash uretim/kur.sh` (python paketleri, TTS modeli, betikler `/home/claude/scripts` altına). Windsor araçları ertelenmişse `ToolSearch` ile "windsor youtube upload" ara.
+4. `uretim/durum.json` dosyasını oku: hangi konular işlendi, `bekleyen` listesi var mı. **Bekleyenler varsa önce onları yükle** (adım 5).
+
+## 1. Konu seçimi (her gün TAMAMEN yeni, tekrar yok)
+`durum.json` içindeki `yayinlanan` konularını tekrar etme. 3 uzun için üç **farklı** aileden seç, 7 short için yedi **farklı** fikir seç. Aynı gün aynı kalıp iki kez olmasın.
+
+Uzun video aileleri (her biri farklı görsel dünya + farklı karakter düzeni):
+renkler (yeni renk setleri: mor, pembe, kahverengi, turuncu...), sayılar (11–20, geri sayım, çiftler halinde sayma), şekiller (dikdörtgen, oval, kalp, yarım daire), zıt anlamlar (büyük/küçük, uzun/kısa, aç/kapa, üst/alt), meyveler, sebzeler, hayvanlar ve sesleri, çiftlik hayvanları, deniz hayvanları, vücudumuz, duygular, hava durumu, mevsimler, günler, taşıtlar, bahçe/böcekler, "nerede?" (içinde/üstünde/altında), boyut sıralama, desen tamamlama, gün ve gece, temizlik alışkanlıkları (diş fırçalama, el yıkama), paylaşmak/nezaket, sebze yeme, örüntüler.
+Short fikirleri: "Hangisi?" quizleri, kaç tane say, sakla-bul, tek farklı olanı bul, renk karıştırma (mavi+sarı=yeşil), hangisi büyük, gölgesini bul, eksik parçayı bul, hayvan sesi tahmini, zıpla-say, şarkı gibi kısa tekerleme, uyku öncesi mini hikâye, el yıkama, günaydın/iyi geceler.
+
+Sanatsal çeşitlilik (YouTube'un "tekrarlı/şablon içerik" kuralından kaçınmak için ZORUNLU): her bölümde sahne düzenini, arka plan paletini, karakter eşliğini ve anlatım akışını değiştir. Aynı üç sahnelik kalıbı kopyalama. Müzik kökü `seed` ile değişir; her bölüme farklı seed ver (tarih sayısı + sıra).
+
+## 2. Bölüm yazma (araç takımı: /home/claude/scripts/kit.py)
+Örnekler: `ep_long.py` (V1 renkler, V2 sayılar, V3 şekiller) ve `ep_short.py` (S1–S3). Bunları oku, aynı yapıda gün için `ep_YYYYMMDD.py` yaz:
+
+```python
+import sys; sys.path.insert(0,'/home/claude/scripts')
+from kit import *
+from ep_long import popk, RAINBOW      # popk(t, baslangic, sure) = pop animasyonu
+EPISODES = [ ("20261219_u1_isim", [Scene(...), Scene(...)], 1280, 720, seed), ... ]   # short: 720, 1280
+```
+- `Scene(lines, draw, gaps, lead, tail, sfx, min_dur, name)`: `lines` seslendirilen cümleler (Türkçe, kısa, **sayıları yazıyla yaz**: "üç", "on bir"), `draw(f, t, dur, cues)` her kareyi çizer, `cues[i]` i. cümlenin başlama zamanı, `cues.lens[i]` süresi, `mouth(t, cues)` ağız açıklığı.
+- Çizim yardımcıları: `ell, rrect, poly, star, text, rainbow_text, vgrad, hill, cloud(s), sun, flower, meadow, bubbles, sparkles, bunny(f,x,y,s,t,hop,wave,mouth,happy,body,look,hold), fish(f,x,y,s,color,t,flip,fin,mouth), apple, balloon, leaf, carrot, tree, house, bird`; ses efektleri `sfx=[(cue_indeksi_veya_saniye, "pop"|"ding"|"boing")]`.
+- Yeni nesne gerekiyorsa (muz, çilek, kedi, ördek, araba...) `kit.py`'ye aynı stilde yeni bir çizim fonksiyonu ekle: yumuvak yuvarlak şekiller, canlı renk, koyu kontur yok, sevimli basit yüz. Önce tek başına çiz, bak, sonra bölüme koy.
+- Ekran güvenli alanı: kenarlardan en az 40 px. Short'ta (720x1280) metin genişliği 640 px'i geçmemeli, uzun başlıklar için yazı boyutunu küçült.
+- Telifli karakter, marka, gerçek kişi, şarkı sözü, dışarıdan müzik YOK. Tüm karakterler özgün (Pamuk tavşan, Maviş balık, yeni özgün dostlar eklenebilir).
+
+Bilinen tuzaklar (çözülmüş): cairocffi `text_extents` bir demettir (`[4]` genişlik); çizimlerde şeffaf renk için 8 haneli hex kullanılır; sparkle'lar nesnelerin ÜSTÜNE değil altına/yanına; nesne ve yazı üst üste binmesin; sayaç göstergeleri doğru sayıyı göstersin; etiketler diğer nesnelerin arkasında kalmasın; sayıların hepsi kareye sığsın.
+
+## 3. Üret ve KONTROL ET (kapı: kontrolü geçmeyen yayına çıkmaz)
+```
+python3 /home/claude/scripts/calistir.py ep_YYYYMMDD            # hepsi
+python3 /home/claude/scripts/calistir.py ep_YYYYMMDD isim1      # tek bölüm
+```
+Çıktı: `/home/claude/work/final/<isim>.mp4` (+ .srt, rapor.json). Üretim hızlıdır (short ~10 sn, uzun ~1–2 dk).
+Her bölüm için:
+1. `python3 /home/claude/scripts/kontrol.py ep_YYYYMMDD <isim>` ile kontrol sayfası üret (her sahneden 3 kare; çıktı yolunu yazdırır) ve `Read` ile **bak**. Taşma, üst üste binme, kesilen yazı, boş/eksik sahne, yanlış sayı, çirkin çizim var mı? Bunu bölümü üretmeden ÖNCE de yap, çizimleri üretimden önce düzelt.
+2. `ffprobe`: kodek h264/aac, uzun 55–90 sn, short ≤ 59 sn; dosya ≤ 100 MB.
+3. `ffmpeg -i dosya -af volumedetect -f null -` ile ortalama ses −16…−19 dB, tepe ≤ −1 dB.
+4. Hata bulursan düzelt, yeniden üret (bölüm başına en çok 2 onarım turu). Hâlâ kötüyse o bölümü **atla** ve raporda söyle. Sesi dinleyemezsin; telaffuz doğrulanamaz, bunu raporda tek satırla belirt.
+
+## 4. Başlık/açıklama (her bölüm için)
+- Uzun: "<Konu> | Çocuklar İçin <Tema>" gibi aranabilir ve her gün farklı başlık, ≤ 100 karakter. Short: soruyla başla, sonda `#Shorts`.
+- Açıklama: 1–2 cümle öğrenme hedefi + "Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır." + short'ta `#Shorts #çocuk`.
+- Etiketler: çocuk, çocuk videoları, eğitici, Türkçe, <konuya özgü 3–5 etiket>.
+
+## 5. Yükle (Windsor, hesap id 220475)
+1. Final mp4'leri depoya `gecici/YYYYMMDD-isim.mp4` olarak kopyala, tek commit, `git push origin HEAD` (push başarısızsa 30 sn bekleyip bir kez daha dene).
+2. Her dosya için `youtube_upload_video` çağır: `video_url` = `https://raw.githubusercontent.com/mehmetilyasgoncu-rgb/pamuk-yayin/main/gecici/<dosya>.mp4`, `made_for_kids` = true, `privacy_status` = "private", `publish_at` = aşağıdaki yayın saati (UTC ISO 8601), `category_id` = "27", başlık/açıklama/etiketler. Dönen video_id'yi sakla.
+3. **Yayın saatleri (Europe/Istanbul, UTC+3):** uzun: 09:30, 15:30, 19:30. Short: 08:00, 11:00, 12:30, 14:00, 17:00, 18:30, 21:00. Saat yükleme anından en az 20 dk sonra olmalı; geçtiyse aynı slotu ertesi güne al (+24 saat). Aynı anda iki video aynı slota konmaz.
+4. Yükleme hatası: bir kez 60 sn sonra tekrar dene. "quota" benzeri bir hata ise DUR, kalan bölümleri `bekleyen` listesine yaz (dosyaları `bekleyen/` klasörüne taşı, depoda kalsın), ertesi gün önce onlar yüklenir.
+5. Başarılı yüklemeden sonra `durum.json` > `yayinlanan` listesine {tarih, tip, konu, video_id} ekle.
+6. Hepsi bitince `git rm -r gecici` (başarıyla yüklenenler), yeni `ep_YYYYMMDD.py`, değişen `kit.py` ve `durum.json` dosyalarını `uretim/` altına kopyalayıp commit + push et (araç takımı kalıcı olsun).
+
+## 6. Rapor (SendUserMessage + mümkünse push bildirimi, Türkçe, kısa)
+Kaç uzun/short yüklendi ve hangi saatlerde yayınlanacak, atlanan veya hatalı olan, kota/yükleme sorunu, "ses ve telaffuz dinlenmedi" notu, tek satır. Yüklenen videoların linklerini ekle (https://youtu.be/<id>).
+
+## Yasaklar
+Kanal ayarlarını, adını, açıklamasını, profil/banner görsellerini değiştirme. Yorum yazma/yanıtlama, video silme, ücretli bir şey başlatma yok. Kullanıcının başka hesaplarına dokunma. Bu görev dışında bir şey yayınlama. Bir şey beklenmedik veya riskli görünüyorsa durup raporda söyle.
