@@ -364,7 +364,24 @@ def music_bed(dur, seed, root=261.63, bpm=96):
 
 # ---------- TTS ----------
 _tts = None
-VOICE = "fettah"   # Piper tr_TR-fettah-medium: dişil aralıkta (medyan F0 ~195 Hz). Erkek sesler (fahrettin, dfki) KULLANMA.
+_yz = None
+# Ses: "yazgi:female-01" = yazgı-tts-1 (Apache-2.0, 24 kHz, kullanıcının seçtiği neşeli kadın sesi).
+# Ağırlıklar YAZGI_ROOT klasöründe olmalı (config.json, model.pt, codec.pt, voices/*.npz).
+# Eski Piper sesleri ("fettah", "fahrettin") kullanıcı tarafından REDDEDİLDİ; sessizce geri dönme, ağırlık yoksa hata ver.
+VOICE = "yazgi:female-01"
+YAZGI_ROOT = os.environ.get("YAZGI_ROOT", "/home/claude/yz_model")
+
+def _yazgi_say(tx, voice, seed=7):
+    global _yz
+    if _yz is None:
+        if not os.path.exists(os.path.join(YAZGI_ROOT, "model.pt")):
+            raise RuntimeError("yazgi ses modeli yok: %s/model.pt bulunamadi (GOREV.md 'Ses' bolumune bak)" % YAZGI_ROOT)
+        from yazgi_tts import YazgiTTS
+        _yz = YazgiTTS(YAZGI_ROOT)
+    from scipy.signal import resample_poly
+    a = np.asarray(_yz.say(tx, voice=voice, seed=seed), np.float32)
+    return resample_poly(a, 147, 160).astype(np.float32)   # 24000 -> 22050 (SR)
+
 def tts_lines(texts, cache="/home/claude/work/tts_cache", speed=0.92, pitch=1.0):
     global _tts
     os.makedirs(cache, exist_ok=True)
@@ -374,25 +391,23 @@ def tts_lines(texts, cache="/home/claude/work/tts_cache", speed=0.92, pitch=1.0)
         p = os.path.join(cache, key + ".npy")
         if os.path.exists(p):
             res[tx] = np.load(p); continue
-        if _tts is None:
-            import sherpa_onnx
-            M = f"/home/claude/tts/vits-piper-tr_TR-{VOICE}-medium"
-            cfg = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
-                vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=f"{M}/tr_TR-{VOICE}-medium.onnx",
-                                                           tokens=f"{M}/tokens.txt", data_dir=f"{M}/espeak-ng-data"),
-                num_threads=2))
-            _tts = sherpa_onnx.OfflineTts(cfg)
-        a = _tts.generate(tx, sid=0, speed=speed)
-        s = np.array(a.samples, np.float32)
-        # pitch up by resampling (tempo compensated by speed above)
-        if abs(pitch - 1.0) > 1e-3:
-            n2 = int(len(s) / pitch)
-            s = np.interp(np.linspace(0, len(s) - 1, n2), np.arange(len(s)), s).astype(np.float32)
+        if VOICE.startswith("yazgi:"):
+            s = _yazgi_say(tx, VOICE.split(":", 1)[1])
+        else:
+            if _tts is None:
+                import sherpa_onnx
+                M = f"/home/claude/tts/vits-piper-tr_TR-{VOICE}-medium"
+                cfg = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
+                    vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=f"{M}/tr_TR-{VOICE}-medium.onnx",
+                                                               tokens=f"{M}/tokens.txt", data_dir=f"{M}/espeak-ng-data"),
+                    num_threads=2))
+                _tts = sherpa_onnx.OfflineTts(cfg)
+            a = _tts.generate(tx, sid=0, speed=speed)
+            s = np.array(a.samples, np.float32)
+            if a.sample_rate != SR:
+                raise RuntimeError("unexpected sample rate %d" % a.sample_rate)
         s = s / max(1e-6, np.abs(s).max()) * 0.9
-        # short fade
         f = int(0.01 * SR); s[:f] *= np.linspace(0, 1, f); s[-f:] *= np.linspace(1, 0, f)
-        if a.sample_rate != SR:
-            raise RuntimeError("unexpected sample rate %d" % a.sample_rate)
         np.save(p, s); res[tx] = s
     return res
 

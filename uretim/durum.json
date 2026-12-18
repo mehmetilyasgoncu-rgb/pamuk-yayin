@@ -1,26 +1,200 @@
 {
-  "kanal": "Pamuk ve Maviş (@PamukveMavis), kanal kimliği UCELqLezPjYqWxdw2mc_9OGA",
-  "windsor_youtube_hesap_id": "220475",
-  "yayinlanan": [
-    {"tarih": "2026-12-18", "tip": "uzun", "konu": "renkler (kırmızı, mavi, sarı, yeşil, turuncu), balon, elma, yaprak, havuç", "video_id": "GPqVU-Rz7Iw"},
-    {"tarih": "2026-12-18", "tip": "uzun", "konu": "sayılar 1-10 (balık Maviş, deniz)", "video_id": "tmKdkSM7CSI"},
-    {"tarih": "2026-12-18", "tip": "uzun", "konu": "şekiller: daire, kare, üçgen, yıldız (ev sahnesi)", "video_id": "pt0xPm47FuY"},
-    {"tarih": "2026-12-18", "tip": "short", "konu": "hangi balon mavi/sarı", "video_id": "hQIIRScaKAo"},
-    {"tarih": "2026-12-18", "tip": "short", "konu": "dalda kaç kuş var (3 kuş)", "video_id": "tffGRVELU84"},
-    {"tarih": "2026-12-18", "tip": "short", "konu": "Pamuk nerede, saklambaç", "video_id": "3A-X56u22A4"}
-  ],
-  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma.",
-  "bekleyen_not": "2026-12-18: Windsor youtube_upload_video hata verdi: günlük limit 1 yükleme (0 kaldı, Pacific gece yarısı = 11:00 Istanbul sıfırlanır; ücretli plan günde 100). Bekleyen yükleme için: dosya depoda bekleyen/ altında, raw URL https://raw.githubusercontent.com/mehmetilyasgoncu-rgb/pamuk-yayin/main/<dosya>; hedef_saat Istanbul saatidir, geçmişse +24 saat; uzun videoların kapağı yüklemeden sonra kapaklar/<video_id>.png olarak kopyalanır.",
-  "bekleyen": [
-    {"tarih": "2026-12-18", "tip": "uzun", "isim": "20261218_u1_hava", "konu": "hava durumu: güneşli, bulutlu, yağmurlu, karlı (Pamuk, pencere + kartlar)", "dosya": "bekleyen/20261218-u1_hava.mp4", "hedef_saat": "09:30", "baslik": "Hava Nasıl? Güneşli, Bulutlu, Yağmurlu, Karlı | Çocuklar İçin Hava Durumu", "aciklama": "Tavşan Pamuk ile hava durumlarını öğreniyoruz: güneşli, bulutlu, yağmurlu ve karlı hava. Şapka, şemsiye ve atkı gibi havaya uygun eşyaları da tanıyoruz.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.", "etiketler": ["çocuk", "çocuk videoları", "eğitici", "Türkçe", "hava durumu", "güneşli", "bulutlu", "yağmurlu", "karlı"], "kapak": "bekleyen/kapaklar/20261218_u1_hava.png"},
-    {"tarih": "2026-12-18", "tip": "uzun", "isim": "20261218_u2_zit", "konu": "zıt anlamlar: büyük-küçük, uzun-kısa, yukarı-aşağı, hızlı-yavaş (Balık Maviş)", "dosya": "bekleyen/20261218-u2_zit.mp4", "hedef_saat": "15:30", "baslik": "Zıt Anlamlar | Büyük Küçük, Uzun Kısa, Yukarı Aşağı | Çocuklar İçin Zıtlar", "aciklama": "Balık Maviş ile zıt anlamları öğreniyoruz: büyük-küçük, uzun-kısa, yukarı-aşağı ve hızlı-yavaş. Küçük çocuklar zıt kavramları örneklerle karşılaştırarak öğreniyor.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.", "etiketler": ["çocuk", "çocuk videoları", "eğitici", "Türkçe", "zıt anlamlar", "büyük küçük", "uzun kısa", "yukarı aşağı", "hızlı yavaş"], "kapak": "bekleyen/kapaklar/20261218_u2_zit.png"},
-    {"tarih": "2026-12-18", "tip": "uzun", "isim": "20261218_u3_boya", "konu": "yeni renkler: mor, pembe, kahverengi (Pamuk boyuyor)", "dosya": "bekleyen/20261218-u3_boya.mp4", "hedef_saat": "19:30", "baslik": "Yeni Renkler: Mor, Pembe, Kahverengi | Çocuklar İçin Renkleri Öğreniyoruz", "aciklama": "Tavşan Pamuk ile mor, pembe ve kahverengi renklerini öğreniyoruz. Üzüm, kalp ve kurabiye gibi tanıdık nesnelerle renkler pekişiyor.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.", "etiketler": ["çocuk", "çocuk videoları", "eğitici", "Türkçe", "renkler", "mor", "pembe", "kahverengi"], "kapak": "bekleyen/kapaklar/20261218_u3_boya.png"},
-    {"tarih": "2026-12-18", "tip": "short", "isim": "20261218_s1_zipla", "konu": "zıpla ve say, bir-beş", "dosya": "bekleyen/20261218-s1_zipla.mp4", "hedef_saat": "08:00", "baslik": "Pamuk kaç kere zıpladı? Birlikte sayalım! #Shorts", "aciklama": "Tavşan Pamuk zıplıyor, biz de bir, iki, üç, dört, beş diye sayıyoruz. Birden beşe kadar sayma pekişiyor.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk", "etiketler": ["çocuk", "çocuk videoları", "eğitici", "Türkçe", "sayılar", "sayma", "zıplama"]},
-    {"tarih": "2026-12-18", "tip": "short", "isim": "20261218_s2_cicek", "konu": "hangi çiçek büyük (büyük-küçük)", "dosya": "bekleyen/20261218-s2_cicek.mp4", "hedef_saat": "11:00", "baslik": "Hangi çiçek daha büyük? Büyük mü küçük mü? #Shorts", "aciklama": "Büyük ve küçük çiçeği karşılaştırıyoruz. Hangisi daha büyük, hangisi daha küçük? Büyük-küçük kavramı pekişiyor.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk", "etiketler": ["çocuk", "çocuk videoları", "eğitici", "Türkçe", "büyük küçük", "çiçek", "karşılaştırma"]},
-    {"tarih": "2026-12-18", "tip": "short", "isim": "20261218_s3_karisim", "konu": "renk karıştırma: mavi + sarı = yeşil", "dosya": "bekleyen/20261218-s3_karisim.mp4", "hedef_saat": "12:30", "baslik": "Mavi ile sarıyı karıştırırsak ne olur? #Shorts", "aciklama": "Mavi ve sarı renk birleşince yeşil oluyor! Renk karıştırmayı eğlenceli bir şekilde öğreniyoruz.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk", "etiketler": ["çocuk", "çocuk videoları", "eğitici", "Türkçe", "renk karıştırma", "mavi", "sarı", "yeşil"]},
-    {"tarih": "2026-12-18", "tip": "short", "isim": "20261218_s4_miyav", "konu": "hayvan sesi tahmini: miyav, kedi", "dosya": "bekleyen/20261218-s4_miyav.mp4", "hedef_saat": "14:00", "baslik": "Miyav diyen kim? Kutunun içinde ne var? #Shorts", "aciklama": "Kutunun içinden gelen miyav sesinin kime ait olduğunu buluyoruz: bir kedi! Hayvan sesleri eğlenceyle öğreniliyor.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk", "etiketler": ["çocuk", "çocuk videoları", "eğitici", "Türkçe", "kedi", "hayvan sesleri", "miyav"]},
-    {"tarih": "2026-12-18", "tip": "short", "isim": "20261218_s5_farkli", "konu": "tek farklı olanı bul (turuncu balık)", "dosya": "bekleyen/20261218-s5_farkli.mp4", "hedef_saat": "17:00", "baslik": "Hangi balık farklı? Dikkatli bak! #Shorts", "aciklama": "Dört balıktan biri farklı renkte. Dikkatle bakıp farklı olanı buluyoruz.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk", "etiketler": ["çocuk", "çocuk videoları", "eğitici", "Türkçe", "dikkat", "farklı olanı bul", "balık", "renkler"]},
-    {"tarih": "2026-12-18", "tip": "short", "isim": "20261218_s6_elyikama", "konu": "el yıkama adımları: ıslat, köpürt, ovala, durula", "dosya": "bekleyen/20261218-s6_elyikama.mp4", "hedef_saat": "18:30", "baslik": "Ellerimizi nasıl yıkarız? Islat, köpürt, ovala, durula! #Shorts", "aciklama": "Tavşan Pamuk ile el yıkama adımlarını öğreniyoruz: ıslat, sabunla köpürt, ovala ve durula.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk", "etiketler": ["çocuk", "çocuk videoları", "eğitici", "Türkçe", "el yıkama", "temizlik", "hijyen", "alışkanlık"]},
-    {"tarih": "2026-12-18", "tip": "short", "isim": "20261218_s7_gece", "konu": "iyi geceler, uyku öncesi mini hikâye", "dosya": "bekleyen/20261218-s7_gece.mp4", "hedef_saat": "21:00", "baslik": "İyi geceler Pamuk! Uyku zamanı geldi mi? #Shorts", "aciklama": "Tavşan Pamuk uykuya dalıyor. Uyku öncesi sakin bir iyi geceler videosu.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk", "etiketler": ["çocuk", "çocuk videoları", "eğitici", "Türkçe", "iyi geceler", "uyku", "uyku vakti"]}
-  ]
+ "kanal": "Pamuk ve Maviş (@PamukveMavis), kanal kimliği UCELqLezPjYqWxdw2mc_9OGA",
+ "windsor_youtube_hesap_id": "220475",
+ "yayinlanan": [
+  {
+   "tarih": "2026-12-18",
+   "tip": "uzun",
+   "konu": "renkler (kırmızı, mavi, sarı, yeşil, turuncu), balon, elma, yaprak, havuç",
+   "video_id": "GPqVU-Rz7Iw"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "uzun",
+   "konu": "sayılar 1-10 (balık Maviş, deniz)",
+   "video_id": "tmKdkSM7CSI"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "uzun",
+   "konu": "şekiller: daire, kare, üçgen, yıldız (ev sahnesi)",
+   "video_id": "pt0xPm47FuY"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "short",
+   "konu": "hangi balon mavi/sarı",
+   "video_id": "hQIIRScaKAo"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "short",
+   "konu": "dalda kaç kuş var (3 kuş)",
+   "video_id": "tffGRVELU84"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "short",
+   "konu": "Pamuk nerede, saklambaç",
+   "video_id": "3A-X56u22A4"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "uzun",
+   "konu": "hava durumu: güneşli, bulutlu, yağmurlu, karlı",
+   "video_id": "rNqsMZPUQm4"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "uzun",
+   "konu": "zıt anlamlar: büyük-küçük, uzun-kısa, yukarı-aşağı, hızlı-yavaş",
+   "video_id": "ii-JVSiMwdk"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "uzun",
+   "konu": "yeni renkler: mor, pembe, kahverengi",
+   "video_id": "p_Xar7MWSQU"
+  }
+ ],
+ "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
+ "bekleyen_not": "2026-12-18: 7 Short (20261218_s1..s7) hazir, gecici/ altinda, yeni sesle. YouTube kanal limiti: son 24 saatte en fazla ~10 yukleme ('Gunluk yukleme sinirina ulasildi'); 17 Ara 22:12-22:33 UTC'de 7 + 18 Ara'da 3 yukleme yapildi, 7 Short reddedildi. Ilk slotlar 19 Ara ~01:15 Istanbul'da acilir. Windsor ucretsiz deneme: gunde 1 youtube_upload_video (Pasifik gece yarisi = 11:00 Istanbul sifirlanir); ucretli plan 100/gun. Yukleme yontemi (Windsor haric): kullanicinin PC'sinde YouTube Studio'da yukleme penceresi acik iken sayfa icinde JS ile dosyayi raw.githubusercontent.com'dan fetch edip input[type=file]'a DataTransfer ile ver (calisti), sonra Windsor youtube_update_video_details ile baslik/aciklama/etiket/public.",
+ "bekleyen": [
+  {
+   "tarih": "2026-12-18",
+   "tip": "short",
+   "isim": "20261218_s1_zipla",
+   "konu": "zıpla ve say, bir-beş",
+   "dosya": "gecici/20261218_s1_zipla.mp4",
+   "baslik": "Pamuk kaç kere zıpladı? Birlikte sayalım! #Shorts",
+   "aciklama": "Tavşan Pamuk zıplıyor, biz de bir, iki, üç, dört, beş diye sayıyoruz. Birden beşe kadar sayma pekişiyor.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
+   "etiketler": [
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe",
+    "sayılar",
+    "sayma",
+    "zıplama"
+   ],
+   "not": "yeni ses (yazgi female-01) ile uretildi"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "short",
+   "isim": "20261218_s2_cicek",
+   "konu": "hangi çiçek büyük (büyük-küçük)",
+   "dosya": "gecici/20261218_s2_cicek.mp4",
+   "baslik": "Hangi çiçek daha büyük? Büyük mü küçük mü? #Shorts",
+   "aciklama": "Büyük ve küçük çiçeği karşılaştırıyoruz. Hangisi daha büyük, hangisi daha küçük? Büyük-küçük kavramı pekişiyor.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
+   "etiketler": [
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe",
+    "büyük küçük",
+    "çiçek",
+    "karşılaştırma"
+   ],
+   "not": "yeni ses (yazgi female-01) ile uretildi"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "short",
+   "isim": "20261218_s3_karisim",
+   "konu": "renk karıştırma: mavi + sarı = yeşil",
+   "dosya": "gecici/20261218_s3_karisim.mp4",
+   "baslik": "Mavi ile sarıyı karıştırırsak ne olur? #Shorts",
+   "aciklama": "Mavi ve sarı renk birleşince yeşil oluyor! Renk karıştırmayı eğlenceli bir şekilde öğreniyoruz.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
+   "etiketler": [
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe",
+    "renk karıştırma",
+    "mavi",
+    "sarı",
+    "yeşil"
+   ],
+   "not": "yeni ses (yazgi female-01) ile uretildi"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "short",
+   "isim": "20261218_s4_miyav",
+   "konu": "hayvan sesi tahmini: miyav, kedi",
+   "dosya": "gecici/20261218_s4_miyav.mp4",
+   "baslik": "Miyav diyen kim? Kutunun içinde ne var? #Shorts",
+   "aciklama": "Kutunun içinden gelen miyav sesinin kime ait olduğunu buluyoruz: bir kedi! Hayvan sesleri eğlenceyle öğreniliyor.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
+   "etiketler": [
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe",
+    "kedi",
+    "hayvan sesleri",
+    "miyav"
+   ],
+   "not": "yeni ses (yazgi female-01) ile uretildi"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "short",
+   "isim": "20261218_s5_farkli",
+   "konu": "tek farklı olanı bul (turuncu balık)",
+   "dosya": "gecici/20261218_s5_farkli.mp4",
+   "baslik": "Hangi balık farklı? Dikkatli bak! #Shorts",
+   "aciklama": "Dört balıktan biri farklı renkte. Dikkatle bakıp farklı olanı buluyoruz.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
+   "etiketler": [
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe",
+    "dikkat",
+    "farklı olanı bul",
+    "balık",
+    "renkler"
+   ],
+   "not": "yeni ses (yazgi female-01) ile uretildi"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "short",
+   "isim": "20261218_s6_elyikama",
+   "konu": "el yıkama adımları: ıslat, köpürt, ovala, durula",
+   "dosya": "gecici/20261218_s6_elyikama.mp4",
+   "baslik": "Ellerimizi nasıl yıkarız? Islat, köpürt, ovala, durula! #Shorts",
+   "aciklama": "Tavşan Pamuk ile el yıkama adımlarını öğreniyoruz: ıslat, sabunla köpürt, ovala ve durula.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
+   "etiketler": [
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe",
+    "el yıkama",
+    "temizlik",
+    "hijyen",
+    "alışkanlık"
+   ],
+   "not": "yeni ses (yazgi female-01) ile uretildi"
+  },
+  {
+   "tarih": "2026-12-18",
+   "tip": "short",
+   "isim": "20261218_s7_gece",
+   "konu": "iyi geceler, uyku öncesi mini hikâye",
+   "dosya": "gecici/20261218_s7_gece.mp4",
+   "baslik": "İyi geceler Pamuk! Uyku zamanı geldi mi? #Shorts",
+   "aciklama": "Tavşan Pamuk uykuya dalıyor. Uyku öncesi sakin bir iyi geceler videosu.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
+   "etiketler": [
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe",
+    "iyi geceler",
+    "uyku",
+    "uyku vakti"
+   ],
+   "not": "yeni ses (yazgi female-01) ile uretildi"
+  }
+ ]
 }

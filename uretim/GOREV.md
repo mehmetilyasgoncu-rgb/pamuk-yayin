@@ -34,7 +34,7 @@ EPISODES = [ ("20261219_u1_isim", [Scene(...), Scene(...)], 1280, 720, seed), ..
 
 Bilinen tuzaklar (çözülmüş): cairocffi `text_extents` bir demettir (`[4]` genişlik); çizimlerde şeffaf renk için 8 haneli hex kullanılır; sparkle'lar nesnelerin ÜSTÜNE değil altına/yanına; nesne ve yazı üst üste binmesin; sayaç göstergeleri doğru sayıyı göstersin; etiketler diğer nesnelerin arkasında kalmasın; sayıların hepsi kareye sığsın.
 
-**Ses:** kit.py'deki `VOICE = "fettah"` (Piper tr_TR-fettah-medium, dişil aralık, medyan F0 ~195 Hz) kullanılır, hız 0.92, perde hilesi YOK (pitch=1.0). Kullanıcı eski erkek sesi robotik buldu, o sesleri (fahrettin, dfki) ve perde kaydırmayı geri getirme. Sesi dinleyemezsin ama üretimden sonra F0 ölçümünün 170–230 Hz aralığında olduğunu doğrulayabilirsin.
+**Ses:** kit.py'deki `VOICE = "yazgi:female-01"` (yazgı-tts-1, Apache-2.0, 24 kHz, kullanıcının A olarak seçtiği genç/parlak kadın sesi) kullanılır. Ağırlıklar `/home/claude/yz_model/` (config.json, model.pt 225 MB, codec.pt 388 MB, voices/female-01.npz) içinde olmalı; kod `pip install "yazgi-tts[hub] @ https://huggingface.co/erkamk/yazgi-tts-1/resolve/main/dist/yazgi_tts-0.1.0-py3-none-any.whl"` ile kurulur. Ağırlıklar yoksa `huggingface_hub.snapshot_download("erkamk/yazgi-tts-1", local_dir="/home/claude/yz_model", allow_patterns=["config.json","model.pt","codec.pt","voices/female-01.npz"])` dene (us.aws.cdn.hf.co izinli değilse 403 alır). **İndiremezsen video ÜRETME**, raporda söyle. Eski Piper sesleri (fettah, fahrettin, dfki) kullanıcı tarafından REDDEDİLDİ: asla geri dönme, perde hilesi yapma. Sesi dinleyemezsin; F0 ~190–210 Hz, ses seviyesi ortalama -17/-18 dB olmalı.
 
 ## 3. Üret ve KONTROL ET (kapı: kontrolü geçmeyen yayına çıkmaz)
 ```
@@ -54,6 +54,7 @@ Her bölüm için:
 - Etiketler: çocuk, çocuk videoları, eğitici, Türkçe, <konuya özgü 3–5 etiket>.
 
 ## 5. Yükle (Windsor, hesap id 220475)
+**SINIRLAR (18 Ara 2026):** Windsor ücretsiz deneme günde yalnızca 1 `youtube_upload_video` izin verir; YouTube'un kendi kanal limiti son 24 saatte ~10 yükleme. Bu yüzden günde 3+7 yüklemenin tamamı otonom yapılamaz: ilk yüklemeyi Windsor ile yap, hata alırsan adım 4'teki gibi `bekleyen`e yaz ve DUR. Kullanıcı ücretli Windsor planı almayacağını söyledi.
 1. Final mp4'leri depoya `gecici/YYYYMMDD-isim.mp4` olarak kopyala, tek commit, `git push origin HEAD` (push başarısızsa 30 sn bekleyip bir kez daha dene).
 2. Her dosya için `youtube_upload_video` çağır: `video_url` = `https://raw.githubusercontent.com/mehmetilyasgoncu-rgb/pamuk-yayin/main/gecici/<dosya>.mp4`, `made_for_kids` = true, `privacy_status` = "private", `publish_at` = aşağıdaki yayın saati (UTC ISO 8601), `category_id` = "27", başlık/açıklama/etiketler. Dönen video_id'yi sakla.
 3. **Yayın saatleri (Europe/Istanbul, UTC+3):** uzun: 09:30, 15:30, 19:30. Short: 08:00, 11:00, 12:30, 14:00, 17:00, 18:30, 21:00. Saat yükleme anından en az 20 dk sonra olmalı; geçtiyse aynı slotu ertesi güne al (+24 saat). Aynı anda iki video aynı slota konmaz.
