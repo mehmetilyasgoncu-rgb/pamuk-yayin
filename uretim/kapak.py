@@ -14,7 +14,10 @@ voice = tts_lines(sorted({ln for sc in scenes for ln in sc.lines}))
 tl, _ = build_timeline(scenes, voice)
 f = Frame(W, H); _, dur, cues = tl[idx]
 f.c.set_source_rgba(0, 0, 0, 1); f.c.paint()
-scenes[idx].draw(f, t, dur, cues)
+if hasattr(mod, 'COVERS') and isim in mod.COVERS:
+    mod.COVERS[isim](f)
+else:
+    scenes[idx].draw(f, t, dur, cues)
 c = f.c
 rainbow_text(c, satir1, W / 2, 120 if satir2 else 135, 104, ["#FF4D6D", "#FF9F1C", "#F5C400", "#2EC27E", "#2E9BFF", "#9B5DE5"], "#FFFFFF", 12)
 if satir2:

@@ -180,7 +180,7 @@ def sparkles(f, t, cx, cy, r, n=8, color="#FFE066", size=14, seed=1):
             star(f.c, cx + math.cos(ang) * rad, cy + math.sin(ang) * rad, sz, color, t * 2)
 
 # ---------- characters & objects ----------
-def bunny(f, x, y, s=1.0, t=0.0, hop=0.0, wave=0.0, mouth=0.0, happy=True, body="#FFFFFF", look=0.0, hold=None):
+def bunny(f, x, y, s=1.0, t=0.0, hop=0.0, wave=0.0, mouth=0.0, happy=True, body="#FFFFFF", look=0.0, hold=None, closed=False):
     """feet at (x,y); about 300*s tall"""
     c = f.c; c.save(); c.translate(x, y); c.scale(s, s)
     out = "#E3E3EE"
@@ -203,7 +203,7 @@ def bunny(f, x, y, s=1.0, t=0.0, hop=0.0, wave=0.0, mouth=0.0, happy=True, body=
     ell(c, -32, -8, 17, 8, "#FFD1DC"); ell(c, 32, -8, 17, 8, "#FFD1DC")
     ell(c, 0, -172, 62, 54, body, 1, out, 3)
     ell(c, -37, -156, 12, 8, "#FFB0C3", 0.85); ell(c, 37, -156, 12, 8, "#FFB0C3", 0.85)
-    blink = (t % 3.3) < 0.13
+    blink = closed or (t % 3.3) < 0.13
     for sx in (-1, 1):
         ex = sx * 23 + look
         if blink:
@@ -515,3 +515,140 @@ def rainbow_text(c, s, x, y, size, colors, outline="#FFFFFF", ow=8):
         if ch == " ":
             continue
         text(c, ch, x0 + adv, y, size, colors[k % len(colors)], outline, ow, align="l"); k += 1
+
+
+# ---------- yeni nesneler (2026-12-18): kalp, uzum, kurabiye, kutuk, semsiye, kar tanesi, damla, kardan adam, kedi, gri bulut ----------
+def cloud_c(c, x, y, s=1.0, color="#FFFFFF", a=0.95):
+    for dx, dy, r in ((-50, 6, 34), (-12, -12, 44), (32, -2, 38), (66, 10, 28)):
+        ell(c, x + dx * s, y + dy * s, r * s, r * s * 0.85, color, a)
+    rrect(c, x - 78 * s, y + 6 * s, 170 * s, 30 * s, 15 * s, color, a)
+
+def heart(c, x, y, s=1.0, color="#FF6B8B", t=0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    c.new_path(); c.move_to(0, 46)
+    c.curve_to(-96, -14, -62, -84, 0, -36)
+    c.curve_to(62, -84, 96, -14, 0, 46); c.close_path()
+    col(c, color); c.fill_preserve(); col(c, "#00000030"); c.set_line_width(3); c.stroke()
+    ell(c, -34, -36, 11, 16, "#FFFFFF", 0.45)
+    c.restore()
+
+def grapes(c, x, y, s=1.0, color="#8B3FD9", t=0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    col(c, "#6B4423"); c.set_line_width(8); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.new_path(); c.move_to(0, -66); c.curve_to(2, -86, 8, -98, 16, -106); c.stroke()
+    c.save(); c.translate(40, -100); c.rotate(-0.4); ell(c, 0, 0, 30, 13, "#4CAF50", 1, "#2E8A3E", 3); c.restore()
+    for r, n in enumerate((4, 3, 2, 1)):
+        for i in range(n):
+            gx = (i - (n - 1) / 2) * 46; gy = -48 + r * 40
+            ell(c, gx, gy, 25, 25, mixc(color, "#FFFFFF", 0.14 * ((i + r) % 2)), 1, "#00000030", 3)
+            ell(c, gx - 8, gy - 9, 6, 8, "#FFFFFF", 0.5)
+    c.restore()
+
+def cookie(c, x, y, s=1.0, t=0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    ell(c, 0, 0, 80, 80, "#B07A45", 1, "#7A4E24", 4)
+    ell(c, -8, -8, 62, 62, "#C58F55", 0.6)
+    for cx_, cy_, r in ((-30, -28, 10), (14, -42, 9), (40, -6, 10), (-44, 14, 9), (2, 10, 11), (-8, 48, 9), (34, 36, 10)):
+        ell(c, cx_, cy_, r, r * 0.85, "#4A2A12", 1)
+    c.restore()
+
+def logw(c, x, y, s=1.0, t=0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    rrect(c, -70, -20, 140, 105, 14, "#8B5A2B", 1, "#5A3A1A", 4)
+    col(c, "#6B4423"); c.set_line_width(4)
+    for lx in (-42, -10, 22, 50):
+        c.move_to(lx, 0); c.line_to(lx + 4, 72)
+    c.stroke()
+    ell(c, 0, -20, 70, 30, "#C58F55", 1, "#5A3A1A", 4)
+    for rx in (52, 36, 20, 7):
+        ell(c, 0, -20, rx, rx * 0.43, "#00000000", 0, "#8B5A2B", 3)
+    c.restore()
+
+def umbrella(c, x, y, s=1.0, color="#E8283C", rot=0.0, pole=140, t=0):
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s)
+    col(c, "#6B4423"); c.set_line_width(8); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.new_path(); c.move_to(0, -10); c.line_to(0, pole); c.arc(-16, pole, 16, 0, math.pi); c.stroke()
+    c.new_path(); c.move_to(-120, 0); c.arc(0, 0, 120, math.pi, 2 * math.pi)
+    for i in range(4):
+        c.arc(120 - 30 - 60 * i, 0, 30, 0, math.pi)
+    c.close_path()
+    col(c, color); c.fill_preserve(); col(c, "#00000030"); c.set_line_width(4); c.stroke()
+    col(c, "#FFFFFF", 0.4); c.set_line_width(4)
+    c.new_path(); c.move_to(0, -118); c.line_to(0, 0)
+    for ex in (-60, 60):
+        c.move_to(0, -118); c.curve_to(ex * 0.9, -90, ex, -40, ex, 0)
+    c.stroke()
+    c.restore()
+
+def snowflake(c, x, y, r, rot=0.0, color="#FFFFFF", lw=None):
+    c.save(); c.translate(x, y); c.rotate(rot)
+    col(c, color); c.set_line_width(lw or max(2.0, r * 0.14)); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for i in range(6):
+        c.save(); c.rotate(i * math.pi / 3)
+        c.move_to(0, 0); c.line_to(0, -r)
+        c.move_to(0, -r * 0.55); c.line_to(-r * 0.25, -r * 0.8)
+        c.move_to(0, -r * 0.55); c.line_to(r * 0.25, -r * 0.8)
+        c.stroke(); c.restore()
+    c.restore()
+
+def raindrop(c, x, y, s=1.0, color="#4DA3FF", a=1.0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    c.new_path(); c.move_to(0, -26); c.curve_to(6, -10, 14, 0, 14, 8); c.arc(0, 8, 14, 0, math.pi); c.curve_to(-14, 0, -6, -10, 0, -26); c.close_path()
+    col(c, color, a); c.fill(); ell(c, -5, 6, 3.5, 5.5, "#FFFFFF", 0.6 * a); c.restore()
+
+def snowman(c, x, y, s=1.0, t=0, scarf="#E8283C"):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    col(c, "#8B5A2B"); c.set_line_width(7); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.move_to(-46, -140); c.line_to(-100, -176); c.move_to(46, -140); c.line_to(100, -170 + math.sin(t * 3) * 6); c.stroke()
+    ell(c, 0, -52, 70, 66, "#FFFFFF", 1, "#B7CBE0", 4)
+    ell(c, 0, -142, 52, 50, "#FFFFFF", 1, "#B7CBE0", 4)
+    ell(c, 0, -216, 40, 38, "#FFFFFF", 1, "#B7CBE0", 4)
+    for by in (-150, -128, -106): ell(c, 0, by, 6, 6, "#2B2B3A")
+    for sx in (-1, 1): ell(c, sx * 14, -224, 4.5, 5.5, "#2B2B3A")
+    poly(c, [(0, -216), (36, -210), (0, -205)], "#FF8A1F")
+    col(c, "#2B2B3A"); c.set_line_width(3); c.arc(0, -204, 14, 0.4, math.pi - 0.4); c.stroke()
+    rrect(c, -48, -190, 96, 20, 10, scarf); rrect(c, 20, -182, 22, 54, 8, scarf)
+    rrect(c, -26, -278, 52, 38, 4, "#3B3B4F"); rrect(c, -40, -248, 80, 10, 4, "#3B3B4F")
+    c.restore()
+
+def cat(f, x, y, s=1.0, t=0.0, color="#FFAA3C", mouth=0.0, closed=False):
+    c = f.c; c.save(); c.translate(x, y); c.scale(s, s)
+    out = "#00000026"; dark = mixc(color, "#000000", 0.22)
+    ell(c, 0, -2, 70, 12, "#000000", 0.14)
+    col(c, color); c.set_line_width(26); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.new_path(); c.move_to(48, -40); c.curve_to(112, -34 + math.sin(t * 4) * 8, 124, -110, 88, -132 + math.sin(t * 4) * 10); c.stroke()
+    ell(c, 0, -52, 58, 52, color, 1, out, 3)
+    ell(c, 0, -40, 32, 34, mixc(color, "#FFFFFF", 0.65))
+    for sx in (-1, 1):
+        ell(c, sx * 28, -8, 24, 14, color, 1, out, 3)
+    for sx in (-1, 1):
+        poly(c, [(sx * 18, -182), (sx * 68, -158), (sx * 56, -236)], color, 1, out, 3)
+        poly(c, [(sx * 28, -186), (sx * 58, -170), (sx * 52, -216)], "#FFB6C8")
+    ell(c, 0, -142, 64, 54, color, 1, out, 3)
+    col(c, dark); c.set_line_width(5); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for dx in (-14, 0, 14):
+        c.move_to(dx, -194); c.line_to(dx * 0.8, -176)
+    c.stroke()
+    ell(c, 0, -122, 30, 20, mixc(color, "#FFFFFF", 0.7))
+    for sx in (-1, 1): ell(c, sx * 42, -126, 11, 7, "#FF9DB5", 0.8)
+    blink = closed or (t % 3.1) < 0.13
+    for sx in (-1, 1):
+        ex = sx * 25
+        if blink:
+            col(c, "#2B2B3A"); c.set_line_width(4); c.arc(ex, -150, 9, 0.2, math.pi - 0.2); c.stroke()
+        else:
+            ell(c, ex, -150, 10, 12, "#2B2B3A"); ell(c, ex + 3, -154, 3.4, 3.4, "#FFFFFF")
+    poly(c, [(-8, -134), (8, -134), (0, -124)], "#FF7FA3")
+    col(c, "#2B2B3A"); c.set_line_width(3)
+    if mouth > 0.05:
+        ell(c, 0, -109, 12 + 3 * mouth, 4 + 11 * mouth, "#C23B5A", 1, "#2B2B3A", 3)
+    else:
+        c.move_to(0, -124); c.line_to(0, -118)
+        c.arc(-9, -118, 9, 0, 1.9); c.stroke()
+        c.arc(9, -118, 9, math.pi - 1.9, math.pi); c.stroke()
+    col(c, "#2B2B3A", 0.5); c.set_line_width(2.5)
+    for sx in (-1, 1):
+        for k, (dy, ey) in enumerate(((-128, -140), (-122, -122), (-116, -104))):
+            c.move_to(sx * 44, dy); c.line_to(sx * 96, ey)
+    c.stroke()
+    c.restore()
