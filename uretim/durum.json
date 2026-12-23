@@ -79,30 +79,39 @@
    "tip": "short",
    "konu": "hayvan sesi tahmini: miyav, kedi — 23 Ara 08:00 İstanbul'da yayınlanacak (zamanlı, özel)",
    "video_id": "wdCCp8qokg8"
+  },
+  {
+   "tarih": "2026-12-24",
+   "tip": "short",
+   "konu": "tek farklı olanı bul (turuncu balık) — 24 Ara 08:00 İstanbul'da yayınlanacak (zamanlı, özel)",
+   "video_id": "AemXycxi0o0"
   }
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
  "bekleyen_not": "2026-12-18: 7 Short (20261218_s1..s7) hazir, gecici/ altinda, yeni sesle. YouTube kanal limiti: son 24 saatte en fazla ~10 yukleme ('Gunluk yukleme sinirina ulasildi'); 17 Ara 22:12-22:33 UTC'de 7 + 18 Ara'da 3 yukleme yapildi, 7 Short reddedildi. Ilk slotlar 19 Ara ~01:15 Istanbul'da acilir. Windsor ucretsiz deneme: gunde 1 youtube_upload_video (Pasifik gece yarisi = 11:00 Istanbul sifirlanir); ucretli plan 100/gun. Yukleme yontemi (Windsor haric): kullanicinin PC'sinde YouTube Studio'da yukleme penceresi acik iken sayfa icinde JS ile dosyayi raw.githubusercontent.com'dan fetch edip input[type=file]'a DataTransfer ile ver (calisti), sonra Windsor youtube_update_video_details ile baslik/aciklama/etiket/public.",
  "bekleyen": [
   {
-   "tarih": "2026-12-18",
-   "tip": "short",
-   "isim": "20261218_s5_farkli",
-   "konu": "tek farklı olanı bul (turuncu balık)",
-   "dosya": "gecici/20261218_s5_farkli.mp4",
-   "baslik": "Hangi balık farklı? Dikkatli bak! #Shorts",
-   "aciklama": "Dört balıktan biri farklı renkte. Dikkatle bakıp farklı olanı buluyoruz.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
+   "tarih": "2026-12-24",
+   "tip": "uzun",
+   "isim": "20261224_u1_uyku",
+   "konu": "konuşmasız uyku müziği (ay, yıldızlar, Maviş, yatak odası), 2 dk 40 sn",
+   "dosya": "gecici/20261224_u1_uyku.mp4",
+   "kapak": "bekleyen/kapaklar/20261224_u1_uyku.png",
+   "baslik": "Uyku Müziği | Pamuk ve Maviş ile Sakin Gece | Çocuklar ve Bebekler İçin",
+   "aciklama": "Pamuk ve Maviş ile sakin bir uyku vakti. Ay yükseliyor, yıldızlar parlıyor; Pamuk ve Maviş yavaş yavaş uykuya dalıyor. Yatmadan önce çocuklarla birlikte izleyebileceğiniz, konuşmasız ve yumuşak müzikli bir video.\n\nBu videoda konuşma yoktur; müzik bilgisayar tarafından üretilmiştir.\n\n#uykumüziği #çocuk #iyigeceler",
    "etiketler": [
+    "Pamuk ve Maviş",
+    "uyku müziği",
+    "çocuklar için uyku müziği",
+    "bebek uyku müziği",
+    "uyku vakti",
+    "iyi geceler",
+    "sakin müzik",
     "çocuk",
     "çocuk videoları",
-    "eğitici",
-    "Türkçe",
-    "dikkat",
-    "farklı olanı bul",
-    "balık",
-    "renkler"
+    "Türkçe"
    ],
-   "not": "yeni ses (yazgi female-01) ile uretildi"
+   "not": "konuşmasız, ses modeli gerekmez; ses -19.5 LUFS (uyku için kısık). Yükleyince kapak: bekleyen/kapaklar/20261224_u1_uyku.png -> kapaklar/<video_id>.png"
   },
   {
    "tarih": "2026-12-18",
@@ -148,5 +157,6 @@
  "son_calisma_20_aralik": "2026-12-20 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s1 Windsor ile yuklendi: noNTP9eyWOg, 20 Ara 08:00 Istanbul'a zamanlandi. s2 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 6 Short (s2..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s2'den baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
  "son_calisma_21_aralik": "2026-12-21 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s2 Windsor ile yuklendi: 9lUWa6Xmquk, 21 Ara 08:00 Istanbul'a zamanlandi. s3 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 5 Short (s3..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s3'ten baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (21 Ara icin 11:00 slotu bos kaldi ama s3 yuklenemedi; en az 20 dk sonrasi kurali).",
  "son_calisma_22_aralik": "2026-12-22 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s3 Windsor ile yuklendi: gpLh6TVVv70, 22 Ara 08:00 Istanbul'a zamanlandi. s4 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 4 Short (s4..s7) hala bekliyor, gecici/ altinda. Sonraki calismada once bekleyenler s4'ten baslayarak yuklensin; yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
- "son_calisma_23_aralik": "2026-12-23 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403; config.json geldi, model.pt/codec.pt/voices yok) -> yeni video URETILMEDI. (2) Bekleyen s4 Windsor ile yuklendi: wdCCp8qokg8, 23 Ara 08:00 Istanbul'a zamanlandi. s5 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 3 Short (s5..s7) hala bekliyor, gecici/ altinda. Sonraki calismada once bekleyenler s5'ten baslayarak yuklensin; yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi)."
+ "son_calisma_23_aralik": "2026-12-23 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403; config.json geldi, model.pt/codec.pt/voices yok) -> yeni video URETILMEDI. (2) Bekleyen s4 Windsor ile yuklendi: wdCCp8qokg8, 23 Ara 08:00 Istanbul'a zamanlandi. s5 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 3 Short (s5..s7) hala bekliyor, gecici/ altinda. Sonraki calismada once bekleyenler s5'ten baslayarak yuklensin; yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
+ "son_calisma_24_aralik": "2026-12-24 01:27 Istanbul (kullanici canli yazdi: 'izlenme yok, kendini gelistir, sorma, yukle'): (1) s5 Windsor ile yuklendi: AemXycxi0o0, 24 Ara 08:00 Istanbul. Windsor sayaci Pasifik gunu basina 1; 05:20 kosusu ayni Pasifik gunune dusunce 0 kalir. (2) Kanal analizi: 14 video herkese acik, toplam izlenme ~30 (0-13/video), trafik yalniz kanal sayfasi ve ilgili videolar; arama/Shorts akisi yok -> kesfedilme sorunu. (3) yz_model ag izni hala yok -> sesli video uretilemedi; bunun yerine konusmasiz 'uyku muzigi' uzun videosu (ep_20261224.py) uretilip kuyrugun BASINA alindi. (4) Kuyruk: once uyku muzigi (uzun), sonra s6, s7 shortlari."
 }

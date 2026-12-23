@@ -17,7 +17,7 @@ voice = tts_lines(sorted({ln for sc in scenes for ln in sc.lines}))
 tl, total = build_timeline(scenes, voice)
 ims = []
 for i, (t0, dur, cues) in enumerate(tl):
-    pts = [dur * 0.25, dur * 0.60, min(dur - 0.05, cues[-1] + cues.lens[-1] + 0.8)][:per]
+    pts = [dur * 0.25, dur * 0.60, (min(dur - 0.05, cues[-1] + cues.lens[-1] + 0.8) if len(cues) else dur * 0.85)][:per]
     for k, t in enumerate(pts):
         p = f"/home/claude/work/_k{i}_{k}.png"
         still(scenes, voice, i, t, p, W, H); ims.append(Image.open(p).convert("RGB"))

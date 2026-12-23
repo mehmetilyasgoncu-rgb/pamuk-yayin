@@ -2,6 +2,29 @@
 
 Hedef: her gün **3 uzun video (55–90 sn, 1280x720)** ve **7 Shorts (12–40 sn, 720x1280)** üret, kontrol et, YouTube'a Windsor ile yükle, yayın saatlerini güne yay. Hepsi Türkçe, 2–6 yaş çocuklara yönelik, sakin ve neşeli. Kullanıcı (Mehmet İlyas) bunu açıkça ve süreklilik arz edecek şekilde istedi; yayın izni budur. Bilgisayarına dosya yazma, silme yok. Hiçbir dosya kullanıcının bilgisayarına inmez.
 
+## 0a. GÜNCEL KURALLAR (24 Aralık 2026, kullanıcı geri bildirimi: "izlenme yok, her gün kendini geliştir, sormadan devam et, video yükle")
+Bu bölüm aşağıdaki maddelerle çakışırsa **bu bölüm geçerlidir**. Kullanıcı yayın ve iyileştirme için sürekli onay verdi; soru sorma.
+
+**Teşhis (Windsor `get_data`, hesap 220475):** 14 video herkese açık ama toplam izlenme ~30 (video başına 0–13). Trafik yalnızca kanal sayfası ve "ilgili videolar"; arama ve Shorts akışından hiç yok. Yani sorun yayında değil **keşfedilmede**: yeni kanal, 55–90 sn'lik çok kısa videolar, her gün ayrı konu, izlenme sinyali yok. 18–23 Aralık arası günde yalnızca 1 video çıktı.
+
+**Yükleme kapasitesi gerçeği:** Windsor ücretsiz plan = günde 1 `youtube_upload_video` (sayaç Pasifik gece yarısı = 11:00 İstanbul'da sıfırlanır; 05:20 çalışması her Pasifik gününe bir kez düşer). Kapasite günde 1 olduğu sürece:
+1. **Günlük üretim hedefi 1 video (3+7 değil).** Kuyrukta (`bekleyen`) zaten 3+ video varsa yeni üretme; kaliteyi artırmaya zaman ayır. 3 uzun + 7 short hedefi, ücretli plan alınınca veya limit kalkınca geri gelir.
+2. **Yükleme önceliği:** `bekleyen` listesindeki sıraya göre (en başta uzun video); ilk yüklemeyi dene, limit hatası gelirse tek deneme yeter, DUR.
+3. Yükleme yaptığın gün aynı Pasifik gününde ikinci kez deneme (zaten reddeder).
+
+**Kalite hedefi (izlenme için):**
+- Uzun video artık **2–4 dakika** (eski 55–90 sn kuralı kalktı; izlenme süresi ve öneri için). Sesli videoda iki ilgili konuyu birleştir veya bir tekerleme/şarkı bölümü ekle; konuşmasız videoda sakin müzik + animasyon.
+- Başlık: arama niyetli, `Pamuk ve Maviş` hem başlıkta hem ilk etiket olarak geçsin. Açıklama ilk satırda konuyu söylesin. Kapak resmi (uzun) zorunlu, kapak okunaklı ve renkli olsun.
+- Her çalışmada `get_data` ile (alanlar: `video_title, published_at, video_view_count, video_like_count`, + `traffic_source, views`) izlenmeye bak; hangi tür (renk/sayı/uyku/short) daha çok izleniyorsa yeni üretimde o yöne ağırlık ver; bulguyu `durum.json` > `izlenme_notu` alanına 2–3 satır yaz.
+- Her çalışmada bir şeyi iyileştir (ör. yeni çizim nesnesi, yeni sahne düzeni, daha iyi müzik) ve ne yaptığını raporda tek satırla söyle.
+
+**Ses modeli yoksa (us.aws.cdn.hf.co 403):** Sesli video ÜRETME (Piper'a dönme yok, perde hilesi yok), ama günü boş geçirme: **konuşmasız uzun video** üret (`ep_20261224.py` şablonu: `Scene([], draw, lead=0, tail=0, min_dur=...)`, `kit.MUSIC_BPM=54`, `kit.MUSIC_MEL=0.62`). Her gün yeni tema ve yeni sahne düzeni (ör. yağmurlu gece, orman uykusu, deniz altı, kar yağışı, çiftlik gecesi), aynı kalıp tekrarlanmasın. Ses seviyesini uyku için kıs: üretimden sonra `ffmpeg -i f.mp4 -af loudnorm=I=-19.5:TP=-2:LRA=7 -c:v copy -c:a aac -b:a 128k -ar 44100 -movflags +faststart yeni.mp4` (ortalama −17…−19 dB, tepe ≤ −1 dB). Açıklamaya "Bu videoda konuşma yoktur; müzik bilgisayar tarafından üretilmiştir." yaz. Kare kontrolü: `kontrol.py` (boş cue desteklenir) veya sahne başına 3 kare. Kapak: `ep_*.py` içinde `COVERS = {isim: fn}` ile özel kapak çiz, `kapak.py` ile üret.
+
+**Kullanıcının yapması gerekenler (raporda her gün tek satırda hatırlat, ses modeli gelene kadar):**
+1. claude.ai > Ayarlar > Yetenekler > izinli alan adlarına `us.aws.cdn.hf.co` (ve gerekirse `*.hf.co`) ekle. Bu olmadan yazgı sesi inmiyor, sesli video yok.
+2. Günde 1'den fazla yükleme için Windsor ücretli plan (kullanıcı istemedi) ya da başka yükleme yolu.
+3. Kanalı aile/arkadaş/ebeveyn gruplarında paylaşmak ilk izlenme sinyalini verir (yeni kanal için en etkili tek şey).
+
 ## 0. Hazırlık
 1. `mcp__claude-code-remote__add_repo` ile `mehmetilyasgoncu-rgb/pamuk-yayin` (access: push) ekle, **tek** `git clone --depth 1 https://github.com/mehmetilyasgoncu-rgb/pamuk-yayin /home/claude/pamuk-yayin` yap (zaman aşımı 10 dk), `register_repo_root` çağır. Klasör zaten varsa `git pull`.
 2. `cd /home/claude/pamuk-yayin && git config user.email pamuk@example.com && git config user.name "Pamuk Yayin"`

@@ -334,7 +334,11 @@ def synth_boing(dur=0.3):
 
 SFX = {"pop": synth_pop, "ding": synth_ding, "boing": synth_boing}
 
-def music_bed(dur, seed, root=261.63, bpm=96):
+MUSIC_BPM = 96   # konusmasiz/uyku videolari icin ep dosyasinda kit.MUSIC_BPM = 54 gibi yavaslatilabilir
+MUSIC_MEL = 0.75  # melodi nota olasiligi (azaltinca daha sakin)
+
+def music_bed(dur, seed, root=261.63, bpm=None):
+    bpm = bpm or MUSIC_BPM
     rng = random.Random(seed); n = int(dur * SR); out = np.zeros(n, np.float32)
     beat = 60.0 / bpm; scale = [0, 2, 4, 7, 9, 12, 14]
     chords = [(0, 4, 7), (-3, 0, 4), (5, 9, 12), (-5, -1, 2)]
@@ -350,7 +354,7 @@ def music_bed(dur, seed, root=261.63, bpm=96):
                 env = np.minimum(1, tl / 0.3) * np.exp(-tl * 0.5)
                 out[i0:i0 + len(tl)] += (np.sin(2 * np.pi * fq * tl) * env * 0.05).astype(np.float32)
         # melody
-        if rng.random() < 0.75:
+        if rng.random() < MUSIC_MEL:
             idx = max(0, min(len(scale) - 1, idx + rng.choice([-2, -1, -1, 0, 1, 1, 2])))
             fq = root * 2 ** (scale[idx] / 12)
             i0 = int(tt * SR); L = int(beat * 0.9 * SR)
