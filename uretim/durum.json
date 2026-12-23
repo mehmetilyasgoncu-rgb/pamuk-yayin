@@ -85,100 +85,35 @@
    "tip": "short",
    "konu": "tek farklı olanı bul (turuncu balık) — 24 Ara 08:00 İstanbul'da yayınlanacak (zamanlı, özel)",
    "video_id": "AemXycxi0o0"
+  },
+  {
+   "tarih": "2026-12-24",
+   "tip": "uzun",
+   "konu": "yer kavramları: içinde, üstünde, altında, yanında, arkasında + tekerleme (sesli, 1 dk 59 sn) — 24 Ara 09:30 İstanbul'da yayınlanacak (zamanlı, özel; Studio ile yüklendi)",
+   "video_id": "AzY5wUClK_s"
+  },
+  {
+   "tarih": "2026-12-24",
+   "tip": "short",
+   "konu": "el yıkama adımları: ıslat, köpürt, ovala, durula — 24 Ara 12:30 İstanbul'da yayınlanacak (zamanlı, özel; Studio ile yüklendi)",
+   "video_id": "QMRH23XDAsY"
+  },
+  {
+   "tarih": "2026-12-24",
+   "tip": "uzun",
+   "konu": "konuşmasız uyku müziği (ay, yıldızlar, Maviş, yatak odası), 2 dk 40 sn — 24 Ara 19:30 İstanbul'da yayınlanacak (zamanlı, özel; Studio ile yüklendi)",
+   "video_id": "pIBKah-Q3Y0"
+  },
+  {
+   "tarih": "2026-12-24",
+   "tip": "short",
+   "konu": "iyi geceler, uyku öncesi mini hikâye — 24 Ara 21:00 İstanbul'da yayınlanacak (zamanlı, özel; Studio ile yüklendi)",
+   "video_id": "vwlntChXnlI"
   }
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
  "bekleyen_not": "2026-12-18: 7 Short (20261218_s1..s7) hazir, gecici/ altinda, yeni sesle. YouTube kanal limiti: son 24 saatte en fazla ~10 yukleme ('Gunluk yukleme sinirina ulasildi'); 17 Ara 22:12-22:33 UTC'de 7 + 18 Ara'da 3 yukleme yapildi, 7 Short reddedildi. Ilk slotlar 19 Ara ~01:15 Istanbul'da acilir. Windsor ucretsiz deneme: gunde 1 youtube_upload_video (Pasifik gece yarisi = 11:00 Istanbul sifirlanir); ucretli plan 100/gun. Yukleme yontemi (Windsor haric): kullanicinin PC'sinde YouTube Studio'da yukleme penceresi acik iken sayfa icinde JS ile dosyayi raw.githubusercontent.com'dan fetch edip input[type=file]'a DataTransfer ile ver (calisti), sonra Windsor youtube_update_video_details ile baslik/aciklama/etiket/public.",
- "bekleyen": [
-  {
-   "tarih": "2026-12-24",
-   "tip": "uzun",
-   "isim": "20261224_u2_nerede",
-   "konu": "yer kavramları: içinde, üstünde, altında, yanında, arkasında + tekerleme (sesli, 1 dk 59 sn)",
-   "dosya": "gecici/20261224_u2_nerede.mp4",
-   "kapak": "bekleyen/kapaklar/20261224_u2_nerede.png",
-   "altyazi": "gecici/20261224_u2_nerede.srt",
-   "baslik": "Nerede? İçinde, Üstünde, Altında, Yanında, Arkasında | Çocuklar İçin Yer Kavramları",
-   "aciklama": "Tavşan Pamuk ile nesnelerin nerede olduğunu öğreniyoruz: elma kutunun içinde, kedi masanın üstünde, havuç masanın altında, Pamuk evin yanında ve çalının arkasında! Sonda üç küçük soru ve bir tekerleme var. 2-5 yaş çocukları için yer ve yön kavramları.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#çocuk #eğitici #Türkçe",
-   "etiketler": [
-    "Pamuk ve Maviş",
-    "nerede",
-    "içinde üstünde altında",
-    "yer kavramları",
-    "yön kavramları",
-    "çocuklar için eğitici",
-    "okul öncesi",
-    "tekerleme",
-    "çocuk",
-    "çocuk videoları",
-    "eğitici",
-    "Türkçe"
-   ],
-   "not": "sesli (yazgi female-01, medyan F0 204 Hz), ses -17.8 dB ort / -1.5 dB tepe. Ses/telaffuz dinlenemedi."
-  },
-  {
-   "tarih": "2026-12-24",
-   "tip": "uzun",
-   "isim": "20261224_u1_uyku",
-   "konu": "konuşmasız uyku müziği (ay, yıldızlar, Maviş, yatak odası), 2 dk 40 sn",
-   "dosya": "gecici/20261224_u1_uyku.mp4",
-   "kapak": "bekleyen/kapaklar/20261224_u1_uyku.png",
-   "baslik": "Uyku Müziği | Pamuk ve Maviş ile Sakin Gece | Çocuklar ve Bebekler İçin",
-   "aciklama": "Pamuk ve Maviş ile sakin bir uyku vakti. Ay yükseliyor, yıldızlar parlıyor; Pamuk ve Maviş yavaş yavaş uykuya dalıyor. Yatmadan önce çocuklarla birlikte izleyebileceğiniz, konuşmasız ve yumuşak müzikli bir video.\n\nBu videoda konuşma yoktur; müzik bilgisayar tarafından üretilmiştir.\n\n#uykumüziği #çocuk #iyigeceler",
-   "etiketler": [
-    "Pamuk ve Maviş",
-    "uyku müziği",
-    "çocuklar için uyku müziği",
-    "bebek uyku müziği",
-    "uyku vakti",
-    "iyi geceler",
-    "sakin müzik",
-    "çocuk",
-    "çocuk videoları",
-    "Türkçe"
-   ],
-   "not": "konuşmasız, ses modeli gerekmez; ses -19.5 LUFS (uyku için kısık). Yükleyince kapak: bekleyen/kapaklar/20261224_u1_uyku.png -> kapaklar/<video_id>.png"
-  },
-  {
-   "tarih": "2026-12-18",
-   "tip": "short",
-   "isim": "20261218_s6_elyikama",
-   "konu": "el yıkama adımları: ıslat, köpürt, ovala, durula",
-   "dosya": "gecici/20261218_s6_elyikama.mp4",
-   "baslik": "Ellerimizi nasıl yıkarız? Islat, köpürt, ovala, durula! #Shorts",
-   "aciklama": "Tavşan Pamuk ile el yıkama adımlarını öğreniyoruz: ıslat, sabunla köpürt, ovala ve durula.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
-   "etiketler": [
-    "çocuk",
-    "çocuk videoları",
-    "eğitici",
-    "Türkçe",
-    "el yıkama",
-    "temizlik",
-    "hijyen",
-    "alışkanlık"
-   ],
-   "not": "yeni ses (yazgi female-01) ile uretildi"
-  },
-  {
-   "tarih": "2026-12-18",
-   "tip": "short",
-   "isim": "20261218_s7_gece",
-   "konu": "iyi geceler, uyku öncesi mini hikâye",
-   "dosya": "gecici/20261218_s7_gece.mp4",
-   "baslik": "İyi geceler Pamuk! Uyku zamanı geldi mi? #Shorts",
-   "aciklama": "Tavşan Pamuk uykuya dalıyor. Uyku öncesi sakin bir iyi geceler videosu.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
-   "etiketler": [
-    "çocuk",
-    "çocuk videoları",
-    "eğitici",
-    "Türkçe",
-    "iyi geceler",
-    "uyku",
-    "uyku vakti"
-   ],
-   "not": "yeni ses (yazgi female-01) ile uretildi"
-  }
- ],
+ "bekleyen": [],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
  "son_calisma_20_aralik": "2026-12-20 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s1 Windsor ile yuklendi: noNTP9eyWOg, 20 Ara 08:00 Istanbul'a zamanlandi. s2 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 6 Short (s2..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s2'den baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
  "son_calisma_21_aralik": "2026-12-21 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s2 Windsor ile yuklendi: 9lUWa6Xmquk, 21 Ara 08:00 Istanbul'a zamanlandi. s3 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 5 Short (s3..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s3'ten baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (21 Ara icin 11:00 slotu bos kaldi ama s3 yuklenemedi; en az 20 dk sonrasi kurali).",
