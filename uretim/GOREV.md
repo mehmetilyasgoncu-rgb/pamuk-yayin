@@ -24,8 +24,12 @@ Bu bölüm aşağıdaki maddelerle çakışırsa **bu bölüm geçerlidir**. Kul
 
 **Ses modeli yoksa (us.aws.cdn.hf.co 403):** Sesli video ÜRETME (Piper'a dönme yok, perde hilesi yok), ama günü boş geçirme: **konuşmasız uzun video** üret (`ep_20261224.py` şablonu: `Scene([], draw, lead=0, tail=0, min_dur=...)`, `kit.MUSIC_BPM=54`, `kit.MUSIC_MEL=0.62`). Her gün yeni tema ve yeni sahne düzeni (ör. yağmurlu gece, orman uykusu, deniz altı, kar yağışı, çiftlik gecesi), aynı kalıp tekrarlanmasın. Ses seviyesini uyku için kıs: üretimden sonra `ffmpeg -i f.mp4 -af loudnorm=I=-19.5:TP=-2:LRA=7 -c:v copy -c:a aac -b:a 128k -ar 44100 -movflags +faststart yeni.mp4` (ortalama −17…−19 dB, tepe ≤ −1 dB). Açıklamaya "Bu videoda konuşma yoktur; müzik bilgisayar tarafından üretilmiştir." yaz. Kare kontrolü: `kontrol.py` (boş cue desteklenir) veya sahne başına 3 kare. Kapak: `ep_*.py` içinde `COVERS = {isim: fn}` ile özel kapak çiz, `kapak.py` ile üret.
 
+**Yükleme yolları (kullanıcı 24 Aralık: "ilk seferki gibi, birlikte günlük yükleyelim"):**
+- Oturum kullanıcının bilgisayarına bağlıysa (`mcp__remote-devices__*` araçları var): final mp4/kapakları masaüstü/bağlı klasöre yaz, YouTube Studio yükleme penceresine tarayıcıdan dosyayı ver (raw.githubusercontent.com'dan fetch + `input[type=file]` DataTransfer yöntemi, daha önce çalıştı), sonra başlık/açıklama/etiket/kapak/yayın saatini Windsor `youtube_update_video_details` ve `youtube_update_video_thumbnail` ile gir. Bu yolda Windsor'un günde-1 yükleme sınırı yok (YouTube kanal limiti ~10/24 saat). Kullanıcı yalnızca kısayola basar; metin yazmasına gerek yok.
+- Bağlı değilse (zamanlanmış bulut çalışması): önce Windsor ile 1 yükleme dene; ayrıca bekleyen videoları `SendUserFile` ile kullanıcıya gönder ve `yukleme_notlari.md` ekle. Kullanıcı dosyayı Studio'ya bırakırsa metadata'yı yine Windsor update ile ben girerim.
+
 **Kullanıcının yapması gerekenler (raporda her gün tek satırda hatırlat, ses modeli gelene kadar):**
-1. claude.ai > Ayarlar > Yetenekler > izinli alan adlarına `us.aws.cdn.hf.co` (ve gerekirse `*.hf.co`) ekle. Bu olmadan yazgı sesi inmiyor, sesli video yok.
+1. (24 Aralık'ta YAPILDI, `us.aws.cdn.hf.co` izinli; ses modeli iniyor.) Yeni oturumda inmezse claude.ai > Settings > Capabilities > izinli alan adlarını kontrol et.
 2. Günde 1'den fazla yükleme için Windsor ücretli plan (kullanıcı istemedi) ya da başka yükleme yolu.
 3. Kanalı aile/arkadaş/ebeveyn gruplarında paylaşmak ilk izlenme sinyalini verir (yeni kanal için en etkili tek şey).
 
