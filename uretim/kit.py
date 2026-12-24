@@ -671,3 +671,152 @@ def cat(f, x, y, s=1.0, t=0.0, color="#FFAA3C", mouth=0.0, closed=False):
             c.move_to(sx * 44, dy); c.line_to(sx * 96, ey)
     c.stroke()
     c.restore()
+
+
+# ---------- yeni nesneler (2026-12-24 c): muz (soyulabilir), cilek, portakal, karpuz, meyve suyu bardagi, sepet, tabak ----------
+def banana(c, x, y, s=1.0, rot=0.0, peel=0.0, t=0):
+    """yarim ay muz; peel 0..1: sapin ucundan kabuk acilir"""
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s)
+    def body():
+        c.new_path(); c.move_to(-70, -36)
+        c.curve_to(-60, 64, 50, 90, 90, -18)
+        c.curve_to(96, -22, 98, -30, 92, -34)
+        c.curve_to(52, 20, -20, 30, -52, -44)
+        c.close_path()
+    body()
+    if peel > 0.02:
+        col(c, "#FFF3C9"); c.fill_preserve(); col(c, "#D9B84A"); c.set_line_width(4); c.stroke()
+        # kabuk dilimleri (yaprak gibi) sap ucundan acilir
+        for k, a0 in enumerate((-0.2, 0.55, 1.3)):
+            c.save(); c.translate(-60, -36); c.rotate(lerp(0.55, 1.9 + 0.5 * k, ease_io(peel)))
+            ell(c, 40, 0, 46, 14, "#FFE14D", 1, "#C99A00", 3)
+            c.restore()
+    else:
+        g = cairo.LinearGradient(0, -40, 0, 70)
+        g.add_color_stop_rgb(0, *rgb("#FFEB7A")); g.add_color_stop_rgb(1, *rgb("#FFD21F"))
+        c.set_source(g); c.fill_preserve(); col(c, "#C99A00"); c.set_line_width(4); c.stroke()
+        col(c, "#FFFFFF", 0.5); c.set_line_width(7); c.set_line_cap(cairo.LINE_CAP_ROUND)
+        c.new_path(); c.move_to(-44, 6); c.curve_to(-20, 44, 24, 54, 58, 28); c.stroke()
+        col(c, "#C99A00", 0.55); c.set_line_width(3)
+        c.new_path(); c.move_to(-38, -14); c.curve_to(-10, 20, 30, 28, 70, 0); c.stroke()
+        # sap ve uc
+        col(c, "#7A5A1E"); c.set_line_width(14); c.new_path(); c.move_to(-66, -36); c.line_to(-78, -54); c.stroke()
+        ell(c, 92, -26, 7, 6, "#6B4A1A")
+    c.restore()
+
+def strawberry(c, x, y, s=1.0, t=0, crown=True):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    c.new_path(); c.move_to(0, -44)
+    c.curve_to(58, -62, 82, -4, 44, 38); c.curve_to(26, 60, 10, 74, 0, 74)
+    c.curve_to(-10, 74, -26, 60, -44, 38); c.curve_to(-82, -4, -58, -62, 0, -44); c.close_path()
+    g = cairo.RadialGradient(-22, -16, 6, 0, 10, 92)
+    g.add_color_stop_rgb(0, *rgb("#FF8794")); g.add_color_stop_rgb(1, *rgb("#E8203C"))
+    c.set_source(g); c.fill_preserve(); col(c, "#00000030"); c.set_line_width(3); c.stroke()
+    ell(c, -34, -16, 9, 18, "#FFFFFF", 0.38)
+    for sx, sy in ((-30, -18), (0, -24), (30, -18), (-40, 10), (-14, 2), (14, 2), (40, 10), (-26, 32), (0, 26), (26, 32), (-10, 52), (10, 52)):
+        ell(c, sx, sy, 4, 6.5, "#FFE9A0", 1)
+    if crown:
+        for ang in (-1.15, -0.6, 0, 0.6, 1.15):
+            c.save(); c.translate(0, -44); c.rotate(ang); ell(c, 0, -13, 10, 24, "#3FB950", 1, "#2C8F3C", 2.5); c.restore()
+        col(c, "#2C8F3C"); c.set_line_width(7); c.set_line_cap(cairo.LINE_CAP_ROUND)
+        c.new_path(); c.move_to(0, -44); c.line_to(2, -66); c.stroke()
+    c.restore()
+
+def orange(c, x, y, s=1.0, t=0, leafy=True, sx=1.0, sy=1.0):
+    c.save(); c.translate(x, y); c.scale(s * sx, s * sy)
+    rgrad_ell(c, 0, 0, 64, 62, "#FFD08A", "#FF8A1F")
+    ell(c, 0, 0, 64, 62, "#00000000", 0, "#D86E00", 3)
+    for dx, dy in ((-30, -10), (10, -30), (34, 8), (-12, 24), (24, 36), (-40, 22), (0, 0)):
+        ell(c, dx, dy, 2.6, 2.2, "#D86E00", 0.4)
+    ell(c, -26, -26, 9, 15, "#FFFFFF", 0.42)
+    if leafy:
+        ell(c, 0, -62, 6, 6, "#6B4423")
+        c.save(); c.translate(16, -66); c.rotate(-0.4); ell(c, 0, 0, 28, 12, "#4CAF50", 1, "#2E8A3E", 3); c.restore()
+    c.restore()
+
+def watermelon_slice(c, x, y, s=1.0, rot=0.0):
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s)
+    for r, color, ln in ((100, "#2E9E4A", "#1F7A36"), (90, "#E8F5D0", None), (80, "#FF5A66", None)):
+        c.new_path(); c.arc(0, -30, r, 0, math.pi); c.close_path()
+        col(c, color); c.fill_preserve() if ln else c.fill()
+        if ln:
+            col(c, ln); c.set_line_width(4); c.stroke()
+    ell(c, -40, 0, 22, 8, "#FFFFFF", 0.22)
+    for sx_, sy_ in ((-48, 6), (-20, 34), (10, 10), (30, 30), (55, 8), (-8, 38), (-52, -14), (36, -8)):
+        c.save(); c.translate(sx_, sy_); c.rotate(0.3); ell(c, 0, 0, 5, 9, "#2B2B3A"); c.restore()
+    c.restore()
+
+def watermelon_whole(c, x, y, s=1.0, sx=1.0, sy=1.0):
+    c.save(); c.translate(x, y); c.scale(s * sx, s * sy)
+    rgrad_ell(c, 0, 0, 108, 88, "#6FD07F", "#2E9E4A")
+    c.save(); c.new_path(); c.save(); c.scale(108, 88); c.arc(0, 0, 1, 0, 2 * math.pi); c.restore(); c.clip()
+    col(c, "#1F7A36", 0.55); c.set_line_width(9); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for dx in (-72, -36, 0, 36, 72):
+        c.new_path(); c.move_to(dx * 0.8, -88); c.curve_to(dx * 1.5, -30, dx * 1.5, 30, dx * 0.8, 88); c.stroke()
+    c.restore()
+    ell(c, 0, 0, 108, 88, "#00000000", 0, "#1F7A36", 3)
+    ell(c, -44, -36, 18, 9, "#FFFFFF", 0.4)
+    c.restore()
+
+def juice_glass(c, x, y, s=1.0, fill=0.0, color="#FF9F1C", t=0):
+    """(x,y) = camin tabani ortasi; yukseklik ~100*s"""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    col(c, "#E8283C"); c.set_line_width(7); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.new_path(); c.move_to(14, -60); c.line_to(36, -132); c.stroke()
+    def gl():
+        c.new_path(); c.move_to(-46, -100); c.line_to(46, -100); c.line_to(36, -8)
+        c.curve_to(36, 4, -36, 4, -36, -8); c.close_path()
+    c.save(); gl(); c.clip()
+    top = -100 + (1 - clamp(fill)) * 96
+    g = cairo.LinearGradient(0, top, 0, 0)
+    g.add_color_stop_rgb(0, *rgb("#FFC24D")); g.add_color_stop_rgb(1, *rgb(color))
+    c.set_source(g); c.rectangle(-60, top, 120, 110); c.fill()
+    col(c, "#FFFFFF", 0.35); c.rectangle(-60, top, 120, 4); c.fill()
+    c.restore()
+    gl(); col(c, "#BFE3FF", 0.22); c.fill_preserve(); col(c, "#FFFFFF", 0.85); c.set_line_width(4); c.stroke()
+    col(c, "#FFFFFF", 0.7); c.set_line_width(5); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.new_path(); c.move_to(-34, -86); c.line_to(-28, -30); c.stroke()
+    c.restore()
+
+def basket_back(c, x, y, s=1.0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    col(c, "#9A6430"); c.set_line_width(14); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.new_path(); c.move_to(-112, -66); c.curve_to(-120, -190, 120, -190, 112, -66); c.stroke()
+    ell(c, 0, -70, 128, 24, "#6B4220")
+    c.restore()
+
+def basket_front(c, x, y, s=1.0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    c.new_path(); c.move_to(-130, -70); c.line_to(130, -70); c.line_to(100, -8)
+    c.curve_to(96, 4, -96, 4, -100, -8); c.close_path()
+    col(c, "#D9A15B"); c.fill_preserve(); col(c, "#9A6430"); c.set_line_width(4); c.stroke()
+    c.save(); c.new_path(); c.move_to(-130, -70); c.line_to(130, -70); c.line_to(100, -8); c.curve_to(96, 4, -96, 4, -100, -8); c.close_path(); c.clip()
+    col(c, "#B87C3C", 0.7); c.set_line_width(4)
+    for yy in (-52, -34, -16):
+        c.new_path(); c.move_to(-140, yy); c.line_to(140, yy); c.stroke()
+    for xx in range(-120, 130, 30):
+        c.new_path(); c.move_to(xx, -70); c.line_to(xx * 0.78, 0); c.stroke()
+    c.restore()
+    rrect(c, -136, -82, 272, 20, 10, "#C28A4E", 1, "#9A6430", 4)
+    c.restore()
+
+def plate(c, x, y, s=1.0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    ell(c, 0, 8, 190, 46, "#000000", 0.12)
+    ell(c, 0, 0, 190, 46, "#FFFFFF", 1, "#DADFF0", 4)
+    ell(c, 0, 2, 140, 30, "#F1F4FF", 1, "#E2E7F5", 3)
+    c.restore()
+
+def orange_half(c, x, y, s=1.0, rot=0.0):
+    """ortadan kesilmis portakal (kesit yuzu)"""
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s)
+    ell(c, 0, 0, 66, 64, "#FF9F2E", 1, "#D86E00", 3)
+    ell(c, 0, 0, 58, 56, "#FFF1D0")
+    ell(c, 0, 0, 50, 48, "#FFB13B")
+    col(c, "#FFF1D0"); c.set_line_width(4)
+    for i in range(8):
+        a = i * math.pi / 4
+        c.new_path(); c.move_to(0, 0); c.line_to(math.cos(a) * 50, math.sin(a) * 48); c.stroke()
+    ell(c, 0, 0, 6, 6, "#FFF1D0")
+    ell(c, -20, -22, 8, 12, "#FFFFFF", 0.35)
+    c.restore()
