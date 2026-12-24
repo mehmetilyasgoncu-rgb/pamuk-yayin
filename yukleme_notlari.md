@@ -1,3 +1,5 @@
+> **GÜNCEL (24 Ara 19:47):** Bu video yüklendi: https://youtu.be/__sLKvOT840 (25 Ara 09:30'a zamanlı). Aşağıdaki notlar arşivdir.
+
 # Yükleme notları — 24 Aralık 2026 (05:20 koşusu)
 
 Bekleyen video: `bekleyen/20261224_u3_meyveler.mp4` (1280x720, 2 dk 10 sn, sesli). Kapak: `bekleyen/kapaklar/20261224_u3_meyveler.png`.
