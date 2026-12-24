@@ -119,7 +119,116 @@
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
  "bekleyen_not": "2026-12-18: 7 Short (20261218_s1..s7) hazir, gecici/ altinda, yeni sesle. YouTube kanal limiti: son 24 saatte en fazla ~10 yukleme ('Gunluk yukleme sinirina ulasildi'); 17 Ara 22:12-22:33 UTC'de 7 + 18 Ara'da 3 yukleme yapildi, 7 Short reddedildi. Ilk slotlar 19 Ara ~01:15 Istanbul'da acilir. Windsor ucretsiz deneme: gunde 1 youtube_upload_video (Pasifik gece yarisi = 11:00 Istanbul sifirlanir); ucretli plan 100/gun. Yukleme yontemi (Windsor haric): kullanicinin PC'sinde YouTube Studio'da yukleme penceresi acik iken sayfa icinde JS ile dosyayi raw.githubusercontent.com'dan fetch edip input[type=file]'a DataTransfer ile ver (calisti), sonra Windsor youtube_update_video_details ile baslik/aciklama/etiket/public.",
- "bekleyen": [],
+ "bekleyen": [
+  {
+   "tarih": "2026-12-24",
+   "tip": "uzun",
+   "isim": "20261224_u4_ciftlik",
+   "konu": "çiftlik hayvanları ve sesleri: inek, koyun, ördek, horoz, kedi + tahmin + tekrar",
+   "dosya": "gecici/20261224_u4_ciftlik.mp4",
+   "baslik": "Çiftlik Hayvanları ve Sesleri | İnek, Koyun, Ördek, Horoz | Pamuk ve Maviş",
+   "aciklama": "Tavşan Pamuk ile çiftlik hayvanlarını ve seslerini öğreniyoruz: inek, koyun, ördek, horoz ve kedi. Sonda 'Bu ses kimin?' oyunu ve tekrar bölümü var. 2-5 yaş için.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#çocuk #eğitici #hayvansesleri",
+   "etiketler": [
+    "Pamuk ve Maviş",
+    "hayvan sesleri",
+    "çiftlik hayvanları",
+    "inek",
+    "koyun",
+    "ördek",
+    "horoz",
+    "okul öncesi",
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe"
+   ],
+   "kapak": "bekleyen/kapaklar/20261224_u4_ciftlik.png"
+  },
+  {
+   "tarih": "2026-12-24",
+   "tip": "uzun",
+   "isim": "20261224_u5_tasitlar",
+   "konu": "taşıtlar: araba, otobüs, tren, gemi, uçak + quiz",
+   "dosya": "gecici/20261224_u5_tasitlar.mp4",
+   "baslik": "Taşıtları Öğreniyoruz | Araba, Otobüs, Tren, Gemi, Uçak | Pamuk ve Maviş",
+   "aciklama": "Tavşan Pamuk ile taşıtları öğreniyoruz: araba, otobüs, tren, gemi ve uçak. Vagonları sayıyoruz, sonda 'Hangisi uçar, hangisi yüzer?' soruları var. 2-5 yaş için.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#çocuk #eğitici #taşıtlar",
+   "etiketler": [
+    "Pamuk ve Maviş",
+    "taşıtlar",
+    "araba",
+    "otobüs",
+    "tren",
+    "uçak",
+    "gemi",
+    "okul öncesi",
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe"
+   ],
+   "kapak": "bekleyen/kapaklar/20261224_u5_tasitlar.png"
+  },
+  {
+   "tarih": "2026-12-24",
+   "tip": "short",
+   "isim": "20261224_s8_kedi",
+   "konu": "Kedi nerede? kutu içinde, raf üstünde, masa altında",
+   "dosya": "gecici/20261224_s8_kedi.mp4",
+   "baslik": "Kedi nerede? İçinde mi, üstünde mi, altında mı? #Shorts",
+   "aciklama": "Kedi saklandı! Kutunun içinde, rafın üstünde, masanın altında: yer kavramlarını oyunla öğreniyoruz.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
+   "etiketler": [
+    "Pamuk ve Maviş",
+    "nerede",
+    "saklambaç",
+    "yer kavramları",
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe"
+   ]
+  },
+  {
+   "tarih": "2026-12-24",
+   "tip": "short",
+   "isim": "20261224_s9_mavis",
+   "konu": "Maviş nerede? kaya arkasında, sandık içinde, kabuk üstünde",
+   "dosya": "gecici/20261224_s9_mavis.mp4",
+   "baslik": "Maviş nerede? Denizde bulabilir misin? #Shorts",
+   "aciklama": "Balık Maviş saklandı! Kayanın arkasında mı, sandığın içinde mi, kabuğun üstünde mi? Birlikte bulalım.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
+   "etiketler": [
+    "Pamuk ve Maviş",
+    "nerede",
+    "saklambaç",
+    "yer kavramları",
+    "balık",
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe"
+   ]
+  },
+  {
+   "tarih": "2026-12-24",
+   "tip": "short",
+   "isim": "20261224_s10_ses",
+   "konu": "Bu ses kimin? inek, ördek, koyun",
+   "dosya": "gecici/20261224_s10_ses.mp4",
+   "baslik": "Bu ses kimin? Möö, vak vak, meee! #Shorts",
+   "aciklama": "Kapının arkasındaki kim? Sesi dinle, hayvanı tahmin et: inek, ördek, koyun.\n\nBu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n\n#Shorts #çocuk",
+   "etiketler": [
+    "Pamuk ve Maviş",
+    "hayvan sesleri",
+    "tahmin oyunu",
+    "inek",
+    "ördek",
+    "koyun",
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe"
+   ]
+  }
+ ],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
  "son_calisma_20_aralik": "2026-12-20 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s1 Windsor ile yuklendi: noNTP9eyWOg, 20 Ara 08:00 Istanbul'a zamanlandi. s2 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 6 Short (s2..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s2'den baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
  "son_calisma_21_aralik": "2026-12-21 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s2 Windsor ile yuklendi: 9lUWa6Xmquk, 21 Ara 08:00 Istanbul'a zamanlandi. s3 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 5 Short (s3..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s3'ten baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (21 Ara icin 11:00 slotu bos kaldi ama s3 yuklenemedi; en az 20 dk sonrasi kurali).",

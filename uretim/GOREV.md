@@ -35,6 +35,13 @@ Bu bölüm aşağıdaki maddelerle çakışırsa **bu bölüm geçerlidir**. Kul
 2. Günde 1'den fazla yükleme için Windsor ücretli plan (kullanıcı istemedi) ya da başka yükleme yolu.
 3. Kanalı aile/arkadaş/ebeveyn gruplarında paylaşmak ilk izlenme sinyalini verir (yeni kanal için en etkili tek şey).
 
+## 0b. GÜNLÜK HEDEF 5 VİDEO (24 Aralık 20:00, kullanıcı: "günlük 5 video falan yüklemem lazım")
+Bu bölüm 0a ve aşağıdaki maddelerdeki üretim sayısı ve kuyruk sınırıyla çakışırsa **bu bölüm geçerlidir**.
+- Her gün **2 uzun (1,5-3 dk) + 3 Short** üret, hepsi `bekleyen` listesine tam başlık/açıklama/etiketle girsin (mp4: `gecici/`, kapak: `bekleyen/kapaklar/`).
+- `bekleyen` içinde 5 veya daha fazla video varsa yeni üretme.
+- Sabah koşusu Windsor ile yalnız 1 video yükler; kalanları kullanıcı "yükle" dediğinde sohbetten YouTube Studio ile birlikte yüklenir.
+- 'Nerede?' videosu ilk günde 142 izlenme aldı: yer bulma / saklambaç oyunlarına ara ara devam et, ama aynı düzeni kopyalama.
+
 ## 0. Hazırlık
 1. `mcp__claude-code-remote__add_repo` ile `mehmetilyasgoncu-rgb/pamuk-yayin` (access: push) ekle, **tek** `git clone --depth 1 https://github.com/mehmetilyasgoncu-rgb/pamuk-yayin /home/claude/pamuk-yayin` yap (zaman aşımı 10 dk), `register_repo_root` çağır. Klasör zaten varsa `git pull`.
 2. `cd /home/claude/pamuk-yayin && git config user.email pamuk@example.com && git config user.name "Pamuk Yayin"`
