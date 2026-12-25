@@ -2,6 +2,9 @@
 
 Hedef: her gün **3 uzun video (55–90 sn, 1280x720)** ve **7 Shorts (12–40 sn, 720x1280)** üret, kontrol et, YouTube'a Windsor ile yükle, yayın saatlerini güne yay. Hepsi Türkçe, 2–6 yaş çocuklara yönelik, sakin ve neşeli. Kullanıcı (Mehmet İlyas) bunu açıkça ve süreklilik arz edecek şekilde istedi; yayın izni budur. Bilgisayarına dosya yazma, silme yok. Hiçbir dosya kullanıcının bilgisayarına inmez.
 
+## BUGÜNE ÖZEL (yalnız 25 Aralık 2026)
+Bugünün 4 uzun + 1 Short'unu kullanıcının isteğiyle canlı sohbet üretiyor. 25 Aralık koşusunda **yeni video üretme ve yükleme**; yalnız kısa raporda bunu söyle. 26 Aralık'tan itibaren bu bölüm geçersiz.
+
 ## 0a. GÜNCEL KURALLAR (24 Aralık 2026, kullanıcı geri bildirimi: "izlenme yok, her gün kendini geliştir, sormadan devam et, video yükle")
 Bu bölüm aşağıdaki maddelerle çakışırsa **bu bölüm geçerlidir**. Kullanıcı yayın ve iyileştirme için sürekli onay verdi; soru sorma.
 
