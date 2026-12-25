@@ -172,6 +172,86 @@
    "onerilen_yayin": "25 Ara 15:30 veya 19:30 İstanbul (uyku videosu akşam iyi)"
   },
   {
+   "tarih": "2026-12-25",
+   "dosya": "gecici/20261225_u1_sebze.mp4",
+   "tip": "uzun",
+   "konu": "sebze çorbası: havuç, domates, patates, mısır, bezelye (4 dk 22 sn)",
+   "baslik": "Sebze Çorbası | Sebzeleri Öğreniyorum | Pamuk ve Maviş",
+   "aciklama": "Tavşan Pamuk bahçeden havuç, domates, patates, mısır ve bezelye topluyor, sayıyor ve çorba hazırlıyor. Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.",
+   "etiketler": [
+    "Pamuk ve Maviş",
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe",
+    "okul öncesi",
+    "sebzeler",
+    "sebzeleri öğreniyorum",
+    "sayı sayma"
+   ],
+   "kapak": "bekleyen/kapaklar/20261225_u1_sebze.png"
+  },
+  {
+   "tarih": "2026-12-25",
+   "dosya": "gecici/20261225_u2_duygular.mp4",
+   "tip": "uzun",
+   "konu": "duygular: mutlu, üzgün, şaşkın, kızgın, uykulu (3 dk 40 sn)",
+   "baslik": "Duygularım | Mutlu, Üzgün, Şaşkın, Kızgın | Pamuk ve Maviş",
+   "aciklama": "Pamuk ile duyguları tanıyalım: mutlu, üzgün, şaşkın, kızgın ve uykulu. Kızınca birlikte sakince nefes alalım. Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.",
+   "etiketler": [
+    "Pamuk ve Maviş",
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe",
+    "okul öncesi",
+    "duygular",
+    "duyguları öğreniyorum",
+    "nefes egzersizi"
+   ],
+   "kapak": "bekleyen/kapaklar/20261225_u2_duygular.png"
+  },
+  {
+   "tarih": "2026-12-25",
+   "dosya": "gecici/20261225_u3_mevsimler.mp4",
+   "tip": "uzun",
+   "konu": "dört mevsim: ilkbahar, yaz, sonbahar, kış (3 dk 44 sn)",
+   "baslik": "Dört Mevsim | İlkbahar, Yaz, Sonbahar, Kış | Pamuk ve Maviş",
+   "aciklama": "Bir ağaç mevsimlerle nasıl değişir? Pamuk ile ilkbahar, yaz, sonbahar ve kışı öğreniyoruz. Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.",
+   "etiketler": [
+    "Pamuk ve Maviş",
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe",
+    "okul öncesi",
+    "mevsimler",
+    "dört mevsim",
+    "doğa"
+   ],
+   "kapak": "bekleyen/kapaklar/20261225_u3_mevsimler.png"
+  },
+  {
+   "tarih": "2026-12-25",
+   "dosya": "gecici/20261225_u4_sabah.mp4",
+   "tip": "uzun",
+   "konu": "sabah rutini: uyanma, yüz yıkama, diş fırçalama, giyinme, kahvaltı, toplanma (3 dk 24 sn)",
+   "baslik": "Günaydın Pamuk! | Sabah Rutini ve Diş Fırçalama | Pamuk ve Maviş",
+   "aciklama": "Pamuk ile sabah rutini: uyanıyoruz, yüzümüzü yıkıyoruz, dişlerimizi fırçalıyoruz, giyiniyoruz ve kahvaltı yapıyoruz. Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.",
+   "etiketler": [
+    "Pamuk ve Maviş",
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe",
+    "okul öncesi",
+    "sabah rutini",
+    "diş fırçalama",
+    "günlük alışkanlıklar"
+   ],
+   "kapak": "bekleyen/kapaklar/20261225_u4_sabah.png"
+  },
+  {
    "dosya": "gecici/20261225_s11_dis.mp4",
    "tip": "short",
    "konu": "diş fırçalama şarkısı (ritimli, 22 sn)",
@@ -221,6 +301,25 @@
     "çocuk şarkıları",
     "Shorts"
    ]
+  },
+  {
+   "tarih": "2026-12-25",
+   "dosya": "gecici/20261225_s1_golge.mp4",
+   "tip": "short",
+   "konu": "bu gölge kimin? havuç, kaplumbağa, kelebek, Pamuk (26 sn)",
+   "baslik": "Bu gölge kimin? Tahmin et! #Shorts",
+   "aciklama": "Gölgeye bak, kim olduğunu tahmin et!\n#Shorts #çocuk\n Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.",
+   "etiketler": [
+    "Pamuk ve Maviş",
+    "çocuk",
+    "çocuk videoları",
+    "eğitici",
+    "Türkçe",
+    "okul öncesi",
+    "gölge oyunu",
+    "tahmin oyunu",
+    "Shorts"
+   ]
   }
  ],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
@@ -233,5 +332,6 @@
  "son_calisma_24_aralik_0520": "2026-12-24 05:20 İstanbul: yz_model indi (hf CDN izinli), sesli uzun video 'Meyveler' üretildi (2 dk 10 sn, 12.5 MB, ort -17.6 dB, tepe -1.4 dB, 45 cümle) ve kapağı yapıldı. Windsor youtube_upload_video: 'daily limit 1/day, 0 remain' (s5 aynı Pasifik gününde yüklenmişti) -> video bekleyen/ altına alındı. Sayaç 24 Ara 11:00 İstanbul'da sıfırlanır; bir sonraki koşu önce bekleyeni yüklesin (raw: .../main/bekleyen/20261224_u3_meyveler.mp4), kapak: bekleyen/kapaklar/20261224_u3_meyveler.png -> youtube_update_video_thumbnail. İyileştirme: soyulabilen muz, portakal suyu doldurma, sepete düşen meyveler, renk kartı şarkısı, yeni nesneler kit.py'de. Cihaz/tarayıcı aracı yoktu; masaüstüne yazılamadı.",
  "son_calisma_24_aralik_akşam": "2026-12-24 19:47 İstanbul (kullanıcı 'hadi yükleyek' dedi): Windsor sayacı sıfırlanmıştı; Meyveler videosu yüklendi (__sLKvOT840), 25 Ara 09:30'a zamanlandı, kapak uygulandı. Kuyruk boş.",
  "son_calisma_24_aralik_gece": "2026-12-25 04:50: kullanıcı isteğiyle 6 video (Meyveler + 5) 25 Ara 05:00 İstanbul'a zamanlandı. Tekrar yükleme.",
- "son_calisma_25_aralik": "2026-12-25 05:25 (kullanıcı canlı: 'daha güzel videolar üret, yükle'): üretilenler bekleyen listesinde (1 uzun uyku + 3 şarkı short). Windsor sayacı 11:00 İstanbul'da sıfırlanır; önce uyku videosu yüklenecek. Kullanıcı 'Defne ile Tav Tav' ve CoComelon örnek verdi; telifli karakter kopyalanmaz, özgün Pamuk/Maviş şarkıları yapıldı. Pollo AI bağlayıcısı kullanıcı tarafından bağlanabilir (mcp.pollo.ai/mcp); bağlanırsa kredi maliyeti için onay iste. Teknik: kit.py'ye ambient sesler (rain/waves/wind/crickets), davul ritmi (kit.RHYTHM), Scene(ambient=...) eklendi. Hata notu: cairo scale(0) çizimi Pool'u kilitler; popk k>0.03 kontrolü şart."
+ "son_calisma_25_aralik": "2026-12-25 05:25 (kullanıcı canlı: 'daha güzel videolar üret, yükle'): üretilenler bekleyen listesinde (1 uzun uyku + 3 şarkı short). Windsor sayacı 11:00 İstanbul'da sıfırlanır; önce uyku videosu yüklenecek. Kullanıcı 'Defne ile Tav Tav' ve CoComelon örnek verdi; telifli karakter kopyalanmaz, özgün Pamuk/Maviş şarkıları yapıldı. Pollo AI bağlayıcısı kullanıcı tarafından bağlanabilir (mcp.pollo.ai/mcp); bağlanırsa kredi maliyeti için onay iste. Teknik: kit.py'ye ambient sesler (rain/waves/wind/crickets), davul ritmi (kit.RHYTHM), Scene(ambient=...) eklendi. Hata notu: cairo scale(0) çizimi Pool'u kilitler; popk k>0.03 kontrolü şart.",
+ "son_calisma_25_aralik_sinema": "2026-12-25 06:30 (kullanıcı canlı sohbet: 'daha güzel videolar üret'): sinema.py motoruyla 4 uzun + 1 short üretildi, bekleyen listesine eklendi (ep_sn1225a..e). Henüz yüklenmedi."
 }

@@ -52,6 +52,10 @@ Bu bölüm 0a ve aşağıdaki maddelerdeki üretim sayısı, süre ve kuyruk sı
 - Telifli kanal/karakter (CoComelon vb.) taklit edilmez; aynı tür özgün karakterlerle yapılır.
 - Çizimde ölçek 0 verme (`popk` başında 0 olur): `if k > 0.03:` koşulu koy, yoksa render takılır.
 
+## 0d. SİNEMA MOTORU (25 Aralık, daha kaliteli animasyon)
+- Uzun videoları `uretim/sinema.py` ile yap (kamera yakınlaşma, katmanlı arka plan, geçişler, ruh halli Pamuk, sesle ağız hareketi). Örnekler: `ep_sn1225a.py` … `ep_sn1225d.py`; Short örneği `ep_sn1225e.py`.
+- Önce `python3 on.py ep_adı 0,1,2` ile kareleri kontrol et, sonra `python3 calistir.py ep_adı`. TTS ile render'ı aynı anda çalıştırma (çok yavaşlıyor).
+
 ## 0. Hazırlık
 1. `mcp__claude-code-remote__add_repo` ile `mehmetilyasgoncu-rgb/pamuk-yayin` (access: push) ekle, **tek** `git clone --depth 1 https://github.com/mehmetilyasgoncu-rgb/pamuk-yayin /home/claude/pamuk-yayin` yap (zaman aşımı 10 dk), `register_repo_root` çağır. Klasör zaten varsa `git pull`.
 2. `cd /home/claude/pamuk-yayin && git config user.email pamuk@example.com && git config user.name "Pamuk Yayin"`

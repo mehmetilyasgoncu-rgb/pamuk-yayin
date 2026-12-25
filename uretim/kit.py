@@ -505,6 +505,12 @@ def build_timeline(scenes, voice):
 
 _G = {}
 def _render_scene(args):
+    try:
+        return _render_scene_ic(args)
+    except Exception as e:
+        raise RuntimeError('sahne %d: %r' % (args[0], e))
+
+def _render_scene_ic(args):
     idx, path, W, H = args
     scenes, tl = _G["scenes"], _G["tl"]
     sc = scenes[idx]; _, dur, cues = tl[idx]
@@ -618,6 +624,8 @@ def cloud_c(c, x, y, s=1.0, color="#FFFFFF", a=0.95):
     rrect(c, x - 78 * s, y + 6 * s, 170 * s, 30 * s, 15 * s, color, a)
 
 def heart(c, x, y, s=1.0, color="#FF6B8B", t=0):
+    if s <= 0.02:
+        return
     c.save(); c.translate(x, y); c.scale(s, s)
     c.new_path(); c.move_to(0, 46)
     c.curve_to(-96, -14, -62, -84, 0, -36)
