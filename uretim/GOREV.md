@@ -46,6 +46,12 @@ Bu bölüm 0a ve aşağıdaki maddelerdeki üretim sayısı, süre ve kuyruk sı
 - Sabah koşusu Windsor ile yalnız 1 video (uzun) yükler; kalanları kullanıcı "yükle" dediğinde sohbetten YouTube Studio ile birlikte yüklenir.
 - 'Nerede?' videosu ilk günde 142 izlenme aldı: yer bulma / saklambaç oyunlarına ara ara devam et, ama aynı düzeni kopyalama.
 
+## 0c. KALİTE ve YÖN (25 Aralık)
+- Veri: konuşmasız uyku müziği (640 izlenme) ve "Nerede?" (210) öne çıktı; uyku videolarını uzat (6+ dk) ve arka plan sesi ekle (`Scene(..., ambient=["rain","crickets"])`, ör. `ep_20261225.py`); uykuda `loudnorm=I=-19.5`.
+- Şarkı Shorts formatı: `ep_20261225b.py` (100 BPM, her satır 1 ölçü, kelime parlatma, `kit.RHYTHM=True`). Çıktıda tepe 0 dB gelirse `alimiter=limit=0.85` uygula.
+- Telifli kanal/karakter (CoComelon vb.) taklit edilmez; aynı tür özgün karakterlerle yapılır.
+- Çizimde ölçek 0 verme (`popk` başında 0 olur): `if k > 0.03:` koşulu koy, yoksa render takılır.
+
 ## 0. Hazırlık
 1. `mcp__claude-code-remote__add_repo` ile `mehmetilyasgoncu-rgb/pamuk-yayin` (access: push) ekle, **tek** `git clone --depth 1 https://github.com/mehmetilyasgoncu-rgb/pamuk-yayin /home/claude/pamuk-yayin` yap (zaman aşımı 10 dk), `register_repo_root` çağır. Klasör zaten varsa `git pull`.
 2. `cd /home/claude/pamuk-yayin && git config user.email pamuk@example.com && git config user.name "Pamuk Yayin"`

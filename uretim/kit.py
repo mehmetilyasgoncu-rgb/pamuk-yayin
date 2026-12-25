@@ -334,6 +334,72 @@ def synth_boing(dur=0.3):
 
 SFX = {"pop": synth_pop, "ding": synth_ding, "boing": synth_boing}
 
+AMBIENT_VOL = 0.55
+
+def synth_ambient(kind, dur, seed=1):
+    """sakin arka plan sesleri (uyku videolari icin): rain, waves, wind, crickets"""
+    from scipy.signal import butter, sosfilt
+    n = int(dur * SR); rng = np.random.default_rng(seed); tt = np.arange(n) / SR
+    def nz(lo, hi, order=2):
+        x = rng.standard_normal(n).astype(np.float32)
+        if lo is None:
+            sos = butter(order, hi, btype="low", fs=SR, output="sos")
+        else:
+            sos = butter(order, [lo, hi], btype="band", fs=SR, output="sos")
+        return sosfilt(sos, x).astype(np.float32)
+    if kind == "rain":
+        y = nz(1400, 7500) * (0.85 + 0.15 * np.sin(2 * np.pi * 0.11 * tt + rng.random() * 6))
+        y += nz(300, 900) * 0.25
+        out = y / (np.sqrt(np.mean(y ** 2)) + 1e-6) * 0.045
+    elif kind == "waves":
+        env = 0.35 + 0.65 * (0.5 + 0.5 * np.sin(2 * np.pi * tt / 9.0 + rng.random() * 6)) ** 2
+        y = nz(None, 700) * env
+        out = y / (np.sqrt(np.mean(y ** 2)) + 1e-6) * 0.05
+    elif kind == "wind":
+        env = 0.4 + 0.6 * (0.5 + 0.5 * np.sin(2 * np.pi * tt / 13.0 + rng.random() * 6))
+        y = nz(None, 420) * env
+        out = y / (np.sqrt(np.mean(y ** 2)) + 1e-6) * 0.04
+    elif kind == "crickets":
+        out = np.zeros(n, np.float32)
+        t0 = 0.0
+        while t0 < dur - 0.3:
+            for k in range(3):
+                i0 = int((t0 + k * 0.085) * SR); L = int(0.05 * SR)
+                if i0 + L < n:
+                    tl = np.arange(L) / SR
+                    out[i0:i0 + L] += (np.sin(2 * np.pi * 4300 * tl) * np.sin(np.pi * tl / 0.05) * 0.018).astype(np.float32)
+            t0 += 0.55 + rng.random() * 0.6 + (1.8 if rng.random() < 0.25 else 0)
+    else:
+        raise ValueError(kind)
+    f = int(min(1.5, dur / 3) * SR)
+    out[:f] *= np.linspace(0, 1, f); out[-f:] *= np.linspace(1, 0, f)
+    return out.astype(np.float32)
+
+RHYTHM = False    # True: sarki/tekerleme videolarinda davul (kick, pop, hat) ekler (ep dosyasinda kit.RHYTHM = True)
+PERC_VOL = 0.55
+
+def rhythm_track(total, bpm):
+    from scipy.signal import butter, sosfilt
+    n = int(total * SR); out = np.zeros(n, np.float32); beat = 60.0 / bpm
+    rng = np.random.default_rng(3)
+    L = int(0.22 * SR); tl = np.arange(L) / SR
+    kick = (np.sin(2 * np.pi * np.cumsum(46 + 95 * np.exp(-tl * 30)) / SR) * np.exp(-tl * 14) * 0.9).astype(np.float32)
+    hat_n = rng.standard_normal(int(0.06 * SR)).astype(np.float32)
+    hat = sosfilt(butter(2, 6500, btype="high", fs=SR, output="sos"), hat_n).astype(np.float32) * np.exp(-np.arange(len(hat_n)) / SR * 70) * 0.12
+    snare_n = rng.standard_normal(int(0.12 * SR)).astype(np.float32)
+    snare = sosfilt(butter(2, [1500, 5500], btype="band", fs=SR, output="sos"), snare_n).astype(np.float32) * np.exp(-np.arange(len(snare_n)) / SR * 30) * 0.30
+    k = 0; tt = 0.0
+    while tt < total - 0.3:
+        i0 = int(tt * SR)
+        if k % 2 == 0:
+            out[i0:i0 + L] += kick[:max(0, n - i0)][:L] if False else kick[:min(L, n - i0)]
+        else:
+            m = min(len(snare), n - i0); out[i0:i0 + m] += snare[:m]
+        h0 = int((tt + beat / 2) * SR); m = min(len(hat), max(0, n - h0))
+        if m > 0: out[h0:h0 + m] += hat[:m]
+        tt += beat; k += 1
+    return out
+
 MUSIC_BPM = 96   # konusmasiz/uyku videolari icin ep dosyasinda kit.MUSIC_BPM = 54 gibi yavaslatilabilir
 MUSIC_MEL = 0.75  # melodi nota olasiligi (azaltinca daha sakin)
 
@@ -417,7 +483,8 @@ def tts_lines(texts, cache="/home/claude/work/tts_cache", speed=0.92, pitch=1.0)
 
 # ---------- scenes ----------
 class Scene:
-    def __init__(self, lines, draw, gaps=None, lead=0.5, tail=0.7, sfx=None, min_dur=0.0, name=""):
+    def __init__(self, lines, draw, gaps=None, lead=0.5, tail=0.7, sfx=None, min_dur=0.0, name="", ambient=None):
+        self.ambient = ambient   # "rain" | "waves" | "crickets" | "wind" | liste; uyku videolarinda arka plan sesi
         self.lines, self.draw, self.lead, self.tail = lines, draw, lead, tail
         self.gaps = gaps if gaps is not None else [0.35] * len(lines)
         self.sfx = sfx or []   # (cue_index or float seconds, name)
@@ -496,9 +563,17 @@ def build(name, scenes, W, H, seed, outdir="/home/claude/work/out", music_vol=0.
         for ln, cu in zip(sc.lines, cues):
             s = voice[ln]; i0 = int((t0 + cu) * SR); mix[i0:i0 + len(s)] += s * 0.95
             srt.append(f"{k}\n{srt_time(t0 + cu)} --> {srt_time(t0 + cu + len(s) / SR)}\n{ln}\n"); k += 1
+        amb = getattr(sc, "ambient", None)
+        if amb:
+            for kk, kind in enumerate([amb] if isinstance(amb, str) else list(amb)):
+                a = synth_ambient(kind, dur + 1.0, seed=seed * 7 + kk + int(t0))
+                i0 = int(t0 * SR); a = a[:max(0, n - i0)]
+                mix[i0:i0 + len(a)] += a * AMBIENT_VOL
         for when, nm in sc.sfx:
             tm = cues[when] if isinstance(when, int) else when
             fx = SFX[nm](); i0 = int((t0 + tm) * SR); mix[i0:i0 + len(fx)] += fx[:max(0, n - i0)] * 0.8
+    if RHYTHM:
+        mix += rhythm_track(total + 1, MUSIC_BPM)[:n] * PERC_VOL
     pk = np.abs(mix).max()
     if pk > 0.95:
         mix *= 0.95 / pk
