@@ -119,31 +119,31 @@
   {
    "tarih": "2026-12-24",
    "tip": "uzun",
-   "konu": "çiftlik hayvanları ve sesleri: inek, koyun, ördek, horoz, kedi + tahmin + tekrar — Studio ile yüklendi, GİZLİ; yayın saati kullanıcı onayı bekliyor (tekrar yükleme)",
+   "konu": "çiftlik hayvanları ve sesleri: inek, koyun, ördek, horoz, kedi + tahmin + tekrar — 25 Ara 12:30 İstanbul'da yayınlanacak (zamanlı, özel; Studio ile yüklendi, Windsor ile zamanlandı)",
    "video_id": "UQHoE-0GIOw"
   },
   {
    "tarih": "2026-12-24",
    "tip": "uzun",
-   "konu": "taşıtlar: araba, otobüs, tren, gemi, uçak + quiz — Studio ile yüklendi, GİZLİ; yayın saati kullanıcı onayı bekliyor (tekrar yükleme)",
+   "konu": "taşıtlar: araba, otobüs, tren, gemi, uçak + quiz — 25 Ara 17:00 İstanbul'da yayınlanacak (zamanlı, özel; Studio ile yüklendi, Windsor ile zamanlandı)",
    "video_id": "unltcmReBY0"
   },
   {
    "tarih": "2026-12-24",
    "tip": "short",
-   "konu": "Kedi nerede? kutu içinde, raf üstünde, masa altında — Studio ile yüklendi, GİZLİ; yayın saati kullanıcı onayı bekliyor (tekrar yükleme)",
+   "konu": "Kedi nerede? kutu içinde, raf üstünde, masa altında — 25 Ara 11:00 İstanbul'da yayınlanacak (zamanlı, özel; Studio ile yüklendi, Windsor ile zamanlandı)",
    "video_id": "VOkcAzCvr_k"
   },
   {
    "tarih": "2026-12-24",
    "tip": "short",
-   "konu": "Maviş nerede? kaya arkasında, sandık içinde, kabuk üstünde — Studio ile yüklendi, GİZLİ; yayın saati kullanıcı onayı bekliyor (tekrar yükleme)",
+   "konu": "Maviş nerede? kaya arkasında, sandık içinde, kabuk üstünde — 25 Ara 19:00 İstanbul'da yayınlanacak (zamanlı, özel; Studio ile yüklendi, Windsor ile zamanlandı)",
    "video_id": "YanE7R2wRSw"
   },
   {
    "tarih": "2026-12-24",
    "tip": "short",
-   "konu": "Bu ses kimin? inek, ördek, koyun — Studio ile yüklendi, GİZLİ; yayın saati kullanıcı onayı bekliyor (tekrar yükleme)",
+   "konu": "Bu ses kimin? inek, ördek, koyun — 25 Ara 15:00 İstanbul'da yayınlanacak (zamanlı, özel; Studio ile yüklendi, Windsor ile zamanlandı)",
    "video_id": "Q-qfLl26Ny0"
   }
  ],
@@ -159,5 +159,5 @@
  "izlenme_notu": "24 Ara 05:20: 18 videoda toplam ~50 izlenme (en çok: Renkler uzun 13, 'Hangi çiçek daha büyük' short 10, Hava durumu uzun 6; son 6 video henüz zamanlı/özel, 0). Trafik kaynağı bu çalışmada okunamadı (Windsor günlük API kotası dolu). Sinyal çok zayıf ama renk ve 'hangisi büyük' tipi quiz biraz önde; yeni videoda renk eşleştirme + quiz + sayma + şarkı birleştirildi (meyveler). Sonraki koşuda traffic_source ve views ile tekrar bak.",
  "son_calisma_24_aralik_0520": "2026-12-24 05:20 İstanbul: yz_model indi (hf CDN izinli), sesli uzun video 'Meyveler' üretildi (2 dk 10 sn, 12.5 MB, ort -17.6 dB, tepe -1.4 dB, 45 cümle) ve kapağı yapıldı. Windsor youtube_upload_video: 'daily limit 1/day, 0 remain' (s5 aynı Pasifik gününde yüklenmişti) -> video bekleyen/ altına alındı. Sayaç 24 Ara 11:00 İstanbul'da sıfırlanır; bir sonraki koşu önce bekleyeni yüklesin (raw: .../main/bekleyen/20261224_u3_meyveler.mp4), kapak: bekleyen/kapaklar/20261224_u3_meyveler.png -> youtube_update_video_thumbnail. İyileştirme: soyulabilen muz, portakal suyu doldurma, sepete düşen meyveler, renk kartı şarkısı, yeni nesneler kit.py'de. Cihaz/tarayıcı aracı yoktu; masaüstüne yazılamadı.",
  "son_calisma_24_aralik_akşam": "2026-12-24 19:47 İstanbul (kullanıcı 'hadi yükleyek' dedi): Windsor sayacı sıfırlanmıştı; Meyveler videosu yüklendi (__sLKvOT840), 25 Ara 09:30'a zamanlandı, kapak uygulandı. Kuyruk boş.",
- "son_calisma_24_aralik_gece": "2026-12-24: 5 yeni video (2 uzun + 3 Short) Studio ile GİZLİ yüklendi. Henüz zamanlanmadı; kullanıcı onayı olmadan yayınlama. Kuyruk boş."
+ "son_calisma_24_aralik_gece": "2026-12-25 04:47: 24 Aralık akşamı Studio ile yüklenen 5 video kullanıcı onayıyla 25 Ara 11:00/12:30/15:00/17:00/19:00 İstanbul'a zamanlandı. Tekrar yükleme."
 }
