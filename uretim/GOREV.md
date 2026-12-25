@@ -35,11 +35,12 @@ Bu bölüm aşağıdaki maddelerle çakışırsa **bu bölüm geçerlidir**. Kul
 2. Günde 1'den fazla yükleme için Windsor ücretli plan (kullanıcı istemedi) ya da başka yükleme yolu.
 3. Kanalı aile/arkadaş/ebeveyn gruplarında paylaşmak ilk izlenme sinyalini verir (yeni kanal için en etkili tek şey).
 
-## 0b. GÜNLÜK HEDEF 5 VİDEO (24 Aralık 20:00, kullanıcı: "günlük 5 video falan yüklemem lazım")
-Bu bölüm 0a ve aşağıdaki maddelerdeki üretim sayısı ve kuyruk sınırıyla çakışırsa **bu bölüm geçerlidir**.
-- Her gün **2 uzun (1,5-3 dk) + 3 Short** üret, hepsi `bekleyen` listesine tam başlık/açıklama/etiketle girsin (mp4: `gecici/`, kapak: `bekleyen/kapaklar/`).
+## 0b. GÜNLÜK HEDEF: 4 UZUN + 1 SHORT (25 Aralık, kullanıcı: "uzun videolara ağırlık ver, 4 uzun 1 short olsun")
+Bu bölüm 0a ve aşağıdaki maddelerdeki üretim sayısı, süre ve kuyruk sınırıyla çakışırsa **bu bölüm geçerlidir**.
+- Her gün **4 uzun (2-4 dk) + 1 Short** üret, hepsi `bekleyen` listesine tam başlık/açıklama/etiketle girsin (mp4: `gecici/`, kapak: `bekleyen/kapaklar/`). Listede uzun videolar önde olsun.
+- 4 uzun videonun konusu ve sahne düzeni birbirinden farklı olsun.
 - `bekleyen` içinde 5 veya daha fazla video varsa yeni üretme.
-- Sabah koşusu Windsor ile yalnız 1 video yükler; kalanları kullanıcı "yükle" dediğinde sohbetten YouTube Studio ile birlikte yüklenir.
+- Sabah koşusu Windsor ile yalnız 1 video (uzun) yükler; kalanları kullanıcı "yükle" dediğinde sohbetten YouTube Studio ile birlikte yüklenir.
 - 'Nerede?' videosu ilk günde 142 izlenme aldı: yer bulma / saklambaç oyunlarına ara ara devam et, ama aynı düzeni kopyalama.
 
 ## 0. Hazırlık
