@@ -145,183 +145,65 @@
    "tip": "short",
    "konu": "Bu ses kimin? inek, ördek, koyun — 25 Ara 05:00 İstanbul'da yayınlanacak (kullanıcı isteğiyle hepsi aynı saate alındı)",
    "video_id": "Q-qfLl26Ny0"
+  },
+  {
+   "tarih": "2026-12-25",
+   "tip": "uzun",
+   "konu": "konuşmasız uyku müziği 2: yağmurlu gece (sömine, orman, kağıt tekne, kutup ışıkları), 6 dk 30 sn, yağmur/dalga/rüzgâr sesli — herkese açık",
+   "video_id": "QIIE12aVM4o"
+  },
+  {
+   "tarih": "2026-12-26",
+   "tip": "uzun",
+   "konu": "sebze çorbası: havuç, domates, patates, mısır, bezelye (4 dk 22 sn) — herkese açık",
+   "video_id": "Sv7hpvHg3BU"
+  },
+  {
+   "tarih": "2026-12-26",
+   "tip": "uzun",
+   "konu": "duygular: mutlu, üzgün, şaşkın, kızgın, uykulu (3 dk 40 sn) — herkese açık",
+   "video_id": "5HSw6GEKttQ"
+  },
+  {
+   "tarih": "2026-12-26",
+   "tip": "uzun",
+   "konu": "dört mevsim: ilkbahar, yaz, sonbahar, kış (3 dk 44 sn) — herkese açık",
+   "video_id": "TOMEk8RZLbg"
+  },
+  {
+   "tarih": "2026-12-26",
+   "tip": "uzun",
+   "konu": "sabah rutini: uyanma, yüz yıkama, diş fırçalama, giyinme, kahvaltı, toplanma (3 dk 24 sn) — herkese açık",
+   "video_id": "nUF9L4svR10"
+  },
+  {
+   "tarih": "2026-12-25",
+   "tip": "short",
+   "konu": "diş fırçalama şarkısı (ritimli, 22 sn) — herkese açık",
+   "video_id": "HJJVwMqFNjU"
+  },
+  {
+   "tarih": "2026-12-25",
+   "tip": "short",
+   "konu": "banyo şarkısı (ritimli, 22 sn) — herkese açık",
+   "video_id": "obnsJAARDuo"
+  },
+  {
+   "tarih": "2026-12-25",
+   "tip": "short",
+   "konu": "oyuncak toplama şarkısı (ritimli, 22 sn) — herkese açık",
+   "video_id": "MEeo09ddkx4"
+  },
+  {
+   "tarih": "2026-12-26",
+   "tip": "short",
+   "konu": "bu gölge kimin? havuç, kaplumbağa, kelebek, Pamuk (26 sn) — herkese açık",
+   "video_id": "78JGkqSBEWk"
   }
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
  "bekleyen_not": "2026-12-18: 7 Short (20261218_s1..s7) hazir, gecici/ altinda, yeni sesle. YouTube kanal limiti: son 24 saatte en fazla ~10 yukleme ('Gunluk yukleme sinirina ulasildi'); 17 Ara 22:12-22:33 UTC'de 7 + 18 Ara'da 3 yukleme yapildi, 7 Short reddedildi. Ilk slotlar 19 Ara ~01:15 Istanbul'da acilir. Windsor ucretsiz deneme: gunde 1 youtube_upload_video (Pasifik gece yarisi = 11:00 Istanbul sifirlanir); ucretli plan 100/gun. Yukleme yontemi (Windsor haric): kullanicinin PC'sinde YouTube Studio'da yukleme penceresi acik iken sayfa icinde JS ile dosyayi raw.githubusercontent.com'dan fetch edip input[type=file]'a DataTransfer ile ver (calisti), sonra Windsor youtube_update_video_details ile baslik/aciklama/etiket/public.",
- "bekleyen": [
-  {
-   "dosya": "gecici/20261225_u6_yagmurlu_gece.mp4",
-   "tip": "uzun",
-   "konu": "konuşmasız uyku müziği 2: yağmurlu gece (sömine, orman, kağıt tekne, kutup ışıkları), 6 dk 30 sn, yağmur/dalga/rüzgâr sesli",
-   "baslik": "Yağmurlu Gece Uyku Müziği | Bebekler ve Çocuklar İçin Rahatlatıcı | Pamuk ve Maviş",
-   "aciklama": "Yağmur sesi, sömine ışığı ve sakin müzikle bebekler ve çocuklar için 6,5 dakikalık uyku videosu. Tavşan Pamuk ve Balık Maviş geceye veda ediyor.\n\nBu videoda konuşma yoktur; müzik ve ses efektleri bilgisayar tarafından üretilmiştir.",
-   "etiketler": [
-    "Pamuk ve Maviş",
-    "çocuk",
-    "çocuk videoları",
-    "eğitici",
-    "Türkçe",
-    "uyku müziği",
-    "bebekler için uyku müziği",
-    "yağmur sesi",
-    "ninni",
-    "rahatlatıcı müzik"
-   ],
-   "kapak": "bekleyen/kapaklar/20261225_u6_yagmurlu_gece.png",
-   "onerilen_yayin": "25 Ara 15:30 veya 19:30 İstanbul (uyku videosu akşam iyi)"
-  },
-  {
-   "tarih": "2026-12-25",
-   "dosya": "gecici/20261225_u1_sebze.mp4",
-   "tip": "uzun",
-   "konu": "sebze çorbası: havuç, domates, patates, mısır, bezelye (4 dk 22 sn)",
-   "baslik": "Sebze Çorbası | Sebzeleri Öğreniyorum | Pamuk ve Maviş",
-   "aciklama": "Tavşan Pamuk bahçeden havuç, domates, patates, mısır ve bezelye topluyor, sayıyor ve çorba hazırlıyor. Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.",
-   "etiketler": [
-    "Pamuk ve Maviş",
-    "çocuk",
-    "çocuk videoları",
-    "eğitici",
-    "Türkçe",
-    "okul öncesi",
-    "sebzeler",
-    "sebzeleri öğreniyorum",
-    "sayı sayma"
-   ],
-   "kapak": "bekleyen/kapaklar/20261225_u1_sebze.png"
-  },
-  {
-   "tarih": "2026-12-25",
-   "dosya": "gecici/20261225_u2_duygular.mp4",
-   "tip": "uzun",
-   "konu": "duygular: mutlu, üzgün, şaşkın, kızgın, uykulu (3 dk 40 sn)",
-   "baslik": "Duygularım | Mutlu, Üzgün, Şaşkın, Kızgın | Pamuk ve Maviş",
-   "aciklama": "Pamuk ile duyguları tanıyalım: mutlu, üzgün, şaşkın, kızgın ve uykulu. Kızınca birlikte sakince nefes alalım. Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.",
-   "etiketler": [
-    "Pamuk ve Maviş",
-    "çocuk",
-    "çocuk videoları",
-    "eğitici",
-    "Türkçe",
-    "okul öncesi",
-    "duygular",
-    "duyguları öğreniyorum",
-    "nefes egzersizi"
-   ],
-   "kapak": "bekleyen/kapaklar/20261225_u2_duygular.png"
-  },
-  {
-   "tarih": "2026-12-25",
-   "dosya": "gecici/20261225_u3_mevsimler.mp4",
-   "tip": "uzun",
-   "konu": "dört mevsim: ilkbahar, yaz, sonbahar, kış (3 dk 44 sn)",
-   "baslik": "Dört Mevsim | İlkbahar, Yaz, Sonbahar, Kış | Pamuk ve Maviş",
-   "aciklama": "Bir ağaç mevsimlerle nasıl değişir? Pamuk ile ilkbahar, yaz, sonbahar ve kışı öğreniyoruz. Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.",
-   "etiketler": [
-    "Pamuk ve Maviş",
-    "çocuk",
-    "çocuk videoları",
-    "eğitici",
-    "Türkçe",
-    "okul öncesi",
-    "mevsimler",
-    "dört mevsim",
-    "doğa"
-   ],
-   "kapak": "bekleyen/kapaklar/20261225_u3_mevsimler.png"
-  },
-  {
-   "tarih": "2026-12-25",
-   "dosya": "gecici/20261225_u4_sabah.mp4",
-   "tip": "uzun",
-   "konu": "sabah rutini: uyanma, yüz yıkama, diş fırçalama, giyinme, kahvaltı, toplanma (3 dk 24 sn)",
-   "baslik": "Günaydın Pamuk! | Sabah Rutini ve Diş Fırçalama | Pamuk ve Maviş",
-   "aciklama": "Pamuk ile sabah rutini: uyanıyoruz, yüzümüzü yıkıyoruz, dişlerimizi fırçalıyoruz, giyiniyoruz ve kahvaltı yapıyoruz. Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.",
-   "etiketler": [
-    "Pamuk ve Maviş",
-    "çocuk",
-    "çocuk videoları",
-    "eğitici",
-    "Türkçe",
-    "okul öncesi",
-    "sabah rutini",
-    "diş fırçalama",
-    "günlük alışkanlıklar"
-   ],
-   "kapak": "bekleyen/kapaklar/20261225_u4_sabah.png"
-  },
-  {
-   "dosya": "gecici/20261225_s11_dis.mp4",
-   "tip": "short",
-   "konu": "diş fırçalama şarkısı (ritimli, 22 sn)",
-   "baslik": "Dişlerimizi nasıl fırçalarız? Diş fırçalama şarkısı #Shorts",
-   "aciklama": "Pamuk ile diş fırçalama adımları: macun sık, aşağı yukarı, dön, köpürt, çalkala. Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n#Shorts #çocuk #çocukşarkıları",
-   "etiketler": [
-    "Pamuk ve Maviş",
-    "çocuk",
-    "çocuk videoları",
-    "eğitici",
-    "Türkçe",
-    "diş fırçalama",
-    "çocuk şarkıları",
-    "Shorts"
-   ]
-  },
-  {
-   "dosya": "gecici/20261225_s12_banyo.mp4",
-   "tip": "short",
-   "konu": "banyo şarkısı (ritimli, 22 sn)",
-   "baslik": "Banyo zamanı! Köpük köpük, şırıl şırıl banyo şarkısı #Shorts",
-   "aciklama": "Pamuk ve ördeği ile banyo şarkısı: elleri ve kolları yıka, duş al, havluya sarıl. Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n#Shorts #çocuk #çocukşarkıları",
-   "etiketler": [
-    "Pamuk ve Maviş",
-    "çocuk",
-    "çocuk videoları",
-    "eğitici",
-    "Türkçe",
-    "banyo şarkısı",
-    "çocuk şarkıları",
-    "Shorts"
-   ]
-  },
-  {
-   "dosya": "gecici/20261225_s13_oyuncak.mp4",
-   "tip": "short",
-   "konu": "oyuncak toplama şarkısı (ritimli, 22 sn)",
-   "baslik": "Oyuncakları toplayalım! Toplama şarkısı #Shorts",
-   "aciklama": "Pamuk ile oyuncakları kutuya toplama şarkısı: top, küpler, araba ve ördek. Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.\n#Shorts #çocuk #çocukşarkıları",
-   "etiketler": [
-    "Pamuk ve Maviş",
-    "çocuk",
-    "çocuk videoları",
-    "eğitici",
-    "Türkçe",
-    "oyuncak toplama",
-    "çocuk şarkıları",
-    "Shorts"
-   ]
-  },
-  {
-   "tarih": "2026-12-25",
-   "dosya": "gecici/20261225_s1_golge.mp4",
-   "tip": "short",
-   "konu": "bu gölge kimin? havuç, kaplumbağa, kelebek, Pamuk (26 sn)",
-   "baslik": "Bu gölge kimin? Tahmin et! #Shorts",
-   "aciklama": "Gölgeye bak, kim olduğunu tahmin et!\n#Shorts #çocuk\n Bu videodaki seslendirme yapay zekâ ile hazırlanmıştır.",
-   "etiketler": [
-    "Pamuk ve Maviş",
-    "çocuk",
-    "çocuk videoları",
-    "eğitici",
-    "Türkçe",
-    "okul öncesi",
-    "gölge oyunu",
-    "tahmin oyunu",
-    "Shorts"
-   ]
-  }
- ],
+ "bekleyen": [],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
  "son_calisma_20_aralik": "2026-12-20 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s1 Windsor ile yuklendi: noNTP9eyWOg, 20 Ara 08:00 Istanbul'a zamanlandi. s2 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 6 Short (s2..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s2'den baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
  "son_calisma_21_aralik": "2026-12-21 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s2 Windsor ile yuklendi: 9lUWa6Xmquk, 21 Ara 08:00 Istanbul'a zamanlandi. s3 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 5 Short (s3..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s3'ten baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (21 Ara icin 11:00 slotu bos kaldi ama s3 yuklenemedi; en az 20 dk sonrasi kurali).",
@@ -333,5 +215,6 @@
  "son_calisma_24_aralik_akşam": "2026-12-24 19:47 İstanbul (kullanıcı 'hadi yükleyek' dedi): Windsor sayacı sıfırlanmıştı; Meyveler videosu yüklendi (__sLKvOT840), 25 Ara 09:30'a zamanlandı, kapak uygulandı. Kuyruk boş.",
  "son_calisma_24_aralik_gece": "2026-12-25 04:50: kullanıcı isteğiyle 6 video (Meyveler + 5) 25 Ara 05:00 İstanbul'a zamanlandı. Tekrar yükleme.",
  "son_calisma_25_aralik": "2026-12-25 05:25 (kullanıcı canlı: 'daha güzel videolar üret, yükle'): üretilenler bekleyen listesinde (1 uzun uyku + 3 şarkı short). Windsor sayacı 11:00 İstanbul'da sıfırlanır; önce uyku videosu yüklenecek. Kullanıcı 'Defne ile Tav Tav' ve CoComelon örnek verdi; telifli karakter kopyalanmaz, özgün Pamuk/Maviş şarkıları yapıldı. Pollo AI bağlayıcısı kullanıcı tarafından bağlanabilir (mcp.pollo.ai/mcp); bağlanırsa kredi maliyeti için onay iste. Teknik: kit.py'ye ambient sesler (rain/waves/wind/crickets), davul ritmi (kit.RHYTHM), Scene(ambient=...) eklendi. Hata notu: cairo scale(0) çizimi Pool'u kilitler; popk k>0.03 kontrolü şart.",
- "son_calisma_25_aralik_sinema": "2026-12-25 06:30 (kullanıcı canlı sohbet: 'daha güzel videolar üret'): sinema.py motoruyla 4 uzun + 1 short üretildi, bekleyen listesine eklendi (ep_sn1225a..e). Henüz yüklenmedi."
+ "son_calisma_25_aralik_sinema": "2026-12-25 06:30 (kullanıcı canlı sohbet: 'daha güzel videolar üret'): sinema.py motoruyla 4 uzun + 1 short üretildi, bekleyen listesine eklendi (ep_sn1225a..e). Henüz yüklenmedi.",
+ "son_calisma_26_aralik_gece": "2026-12-26 02:30 İstanbul (kullanıcı canlı): 4 uzun + 1 short Studio'dan herkese açık yayınlandı; 25 Aralık'ın diğer 4 videosu zaten yayındaydı. Kullanıcı 10 dk uyku sesi videosu istedi (ep_sn1226u)."
 }
