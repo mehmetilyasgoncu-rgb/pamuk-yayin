@@ -211,6 +211,12 @@
    "tip": "uzun",
    "konu": "Hayvanat Bahçesi: aslan, fil, zürafa, maymun, penguen (3:31) — 26 Ara 09:30 İstanbul'a zamanlı",
    "video_id": "pWdYmMz8AvE"
+  },
+  {
+   "tarih": "2026-12-26",
+   "tip": "uzun",
+   "konu": "Otobüsün Tekeri Dönüyor — kullanıcının verdiği 16 sn çocuk şarkısı videosu, 26 Ara 18:30 İstanbul'a zamanlı",
+   "video_id": "InhTiRmn7vY"
   }
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
@@ -220,24 +226,24 @@
    "dosya": "gecici/20261226_u2_vucudumuz.mp4",
    "kapak": "bekleyen/kapaklar/20261226_u2_vucudumuz.png",
    "tip": "uzun",
-   "oneri": "26 Ara 15:30"
+   "oneri": "27 Ara 09:30"
   },
   {
    "dosya": "gecici/20261226_u3_meslekler.mp4",
    "kapak": "bekleyen/kapaklar/20261226_u3_meslekler.png",
    "tip": "uzun",
-   "oneri": "26 Ara 19:30"
+   "oneri": "27 Ara 15:30"
   },
   {
    "dosya": "gecici/20261226_u4_denizalti.mp4",
    "kapak": "bekleyen/kapaklar/20261226_u4_denizalti.png",
    "tip": "uzun",
-   "oneri": "27 Ara 09:30"
+   "oneri": "27 Ara 19:30"
   },
   {
    "dosya": "gecici/20261226_s1_say.mp4",
    "tip": "short",
-   "oneri": "26 Ara 17:00"
+   "oneri": "27 Ara 12:30"
   }
  ],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
@@ -253,5 +259,5 @@
  "son_calisma_25_aralik": "2026-12-25 05:25 (kullanıcı canlı: 'daha güzel videolar üret, yükle'): üretilenler bekleyen listesinde (1 uzun uyku + 3 şarkı short). Windsor sayacı 11:00 İstanbul'da sıfırlanır; önce uyku videosu yüklenecek. Kullanıcı 'Defne ile Tav Tav' ve CoComelon örnek verdi; telifli karakter kopyalanmaz, özgün Pamuk/Maviş şarkıları yapıldı. Pollo AI bağlayıcısı kullanıcı tarafından bağlanabilir (mcp.pollo.ai/mcp); bağlanırsa kredi maliyeti için onay iste. Teknik: kit.py'ye ambient sesler (rain/waves/wind/crickets), davul ritmi (kit.RHYTHM), Scene(ambient=...) eklendi. Hata notu: cairo scale(0) çizimi Pool'u kilitler; popk k>0.03 kontrolü şart.",
  "son_calisma_25_aralik_sinema": "2026-12-25 06:30 (kullanıcı canlı sohbet: 'daha güzel videolar üret'): sinema.py motoruyla 4 uzun + 1 short üretildi, bekleyen listesine eklendi (ep_sn1225a..e). Henüz yüklenmedi.",
  "son_calisma_26_aralik_gece": "2026-12-26 02:30 İstanbul (kullanıcı canlı): 4 uzun + 1 short Studio'dan herkese açık yayınlandı; 25 Aralık'ın diğer 4 videosu zaten yayındaydı. Kullanıcı 10 dk uyku sesi videosu istedi (ep_sn1226u).",
- "son_calisma_26_aralik_0520": "2026-12-26 05:20 İstanbul: yeni hayvan kütüphanesi (hayvan.py, 10 özgün hayvan) + denizaltı, yakın plan ve sokak düzenleriyle 4 uzun (Hayvanat Bahçesi 3:31, Vücudumuz 3:36, Meslekler 3:01, Deniz Altı 3:01) + 1 Short (Kaç tane? 0:20) üretildi; kare/ses seviyesi kontrolü geçti, ses dinlenemedi. Windsor ile Hayvanat Bahçesi yüklendi (pWdYmMz8AvE, 26 Ara 09:30'a zamanlı, kapak uygulandı). Kalan 3 uzun + 1 Short bekleyen/ listesinde, kullanıcıya SendUserFile ile gönderildi (bulut koşusunda yerel bilgisayar erişimi yoktu)."
+ "son_calisma_26_aralik_0520": "2026-12-26 05:20 İstanbul: yeni hayvan kütüphanesi (hayvan.py, 10 özgün hayvan) + denizaltı, yakın plan ve sokak düzenleriyle 4 uzun (Hayvanat Bahçesi 3:31, Vücudumuz 3:36, Meslekler 3:01, Deniz Altı 3:01) + 1 Short (Kaç tane? 0:20) üretildi; kare/ses seviyesi kontrolü geçti, ses dinlenemedi. Windsor ile Hayvanat Bahçesi yüklendi (pWdYmMz8AvE, 26 Ara 09:30'a zamanlı, kapak uygulandı). Kalan 3 uzun + 1 Short bekleyen/ listesinde, kullanıcıya SendUserFile ile gönderildi (bulut koşusunda yerel bilgisayar erişimi yoktu). 16:40: kullanıcı canlı 'otobus_sarkili.mp4 yükle' dedi; Windsor ile yüklendi (InhTiRmn7vY, 18:30'a zamanlı). Windsor sayacı bu Pasifik günü için doldu; sıfırlanma 27 Ara 11:00 İstanbul. Bekleyen 3 uzun + 1 Short için önerilen saatler: Vücudumuz ve Meslekler 27 Ara 09:30 / 15:30, Deniz Altı 27 Ara 19:30, Short uygun Short slotu."
 }
