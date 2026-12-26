@@ -15,4 +15,6 @@ if [ ! -f /home/claude/tts/vits-piper-tr_TR-fettah-medium/tr_TR-fettah-medium.on
   tar xjf /home/claude/tts/fah.tar.bz2 -C /home/claude/tts
 fi
 ls /home/claude/tts/vits-piper-tr_TR-fettah-medium | head -5
+# 3D motoru (three.js)
+(cd "$(dirname "$0")/k3d" && rm -f node_modules && npm i three --silent 2>&1 | tail -1)
 echo "kurulum tamam"

@@ -1,0 +1,11 @@
+<!doctype html><html><body style="margin:0;background:#000">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import {makeEngine} from './motor.js';
+const q=new URLSearchParams(location.search),W=+q.get('w')||1280,H=+q.get('h')||720;
+const mod=await import('./'+q.get('ep')+'.js');
+const eng=makeEngine(W,H,{aa:q.has('aa')?+q.get('aa'):1});
+window.loadScene=(name,params)=>eng.load(mod.scenes[name],params||{});
+window.drawFrame=(t,dur,cues,lens)=>eng.frame(t,dur,cues,lens);
+window.__eng=eng;window.__ready=true;
+</script></body></html>
