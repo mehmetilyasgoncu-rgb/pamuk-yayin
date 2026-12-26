@@ -14,3 +14,11 @@ Windsor ücretsiz plan günde 1 yükleme: bu koşuda limit dolu olduğu için y�
 
   2-6 yaş çocuklar için sakin ve neşeli, tamamen Türkçe eğitici video.
 - **Etiketler:** Pamuk ve Maviş, çocuk, çocuk videoları, eğitici, Türkçe, meyveler, meyve isimleri, çocuklar için meyveler, muz, çilek, portakal, üzüm, karpuz
+
+---
+
+# Yükleme notları — 26 Aralık 2026 (05:20 koşusu)
+
+Üretilen: 4 uzun + 1 Short. Tam başlık/açıklama/etiket: `bekleyen/20261226_metadata.json`. Videolar `gecici/`, kapaklar `bekleyen/kapaklar/`.
+Önerilen yayın (İstanbul): Hayvanat Bahçesi 26 Ara 09:30 (Windsor ile yüklendi), Vücudumuz 26 Ara 15:30, Meslekler 26 Ara 19:30, Deniz Altı 27 Ara 09:30, Short 26 Ara 17:00.
+Hepsi: çocuklara özel = evet, kategori 27, açıklamada yapay zekâ seslendirme notu var. Studio'dan yüklerseniz metadata'yı Windsor `youtube_update_video_details` ile girebilirim.

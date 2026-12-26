@@ -426,12 +426,12 @@ def scene(lines, fn, gaps=None, lead=0.6, tail=0.8, sfx=None, min_dur=0.0, wipe=
     s = [("0.02", None)]
     return kit.Scene(lines, draw, gaps, lead, tail, sfx or [], min_dur)
 
-def title_scene(title, sub_line, lines, pal="gun", accent="#5B3FA8", extra=None):
+def title_scene(title, sub_line, lines, pal="gun", accent="#5B3FA8", extra=None, sun_xy=(1120, 120)):
     """acilis: harfler ziplayarak gelir, Pamuk ve Tospik el sallar"""
     def fn(x):
         c, t = x.c, x.t
         camera(c, 1.10 - 0.10 * ease_io(seg(t, 0, 3.0)), W / 2, H * 0.62)
-        outdoor(c, t, pal)
+        outdoor(c, t, pal, sun_xy=sun_xy)
         flowers(c, t, ((90, 660, "#FF6B8B"), (200, 700, "#FFFFFF"), (1080, 665, "#C084FC"), (1190, 705, "#FF9F43")))
         butterfly(c, t, 250, 330, "#FF8FC0", 0.3); butterfly(c, t, 1010, 360, "#7FB8FF", 2.4)
         lift, sq = hop(t, 0.9, 80, 0.6, 2)
