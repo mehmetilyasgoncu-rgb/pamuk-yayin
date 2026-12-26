@@ -205,22 +205,53 @@
    "tip": "uzun",
    "konu": "10 dk uyku videosu: dalga sesi (deniz kıyısı, sualtı, bulutlar, kamp) — konuşmasız — herkese açık",
    "video_id": "FRe5x57BNyo"
+  },
+  {
+   "tarih": "2026-12-26",
+   "tip": "uzun",
+   "konu": "Hayvanat Bahçesi: aslan, fil, zürafa, maymun, penguen (3:31) — 26 Ara 09:30 İstanbul'a zamanlı",
+   "video_id": "pWdYmMz8AvE"
   }
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
- "bekleyen_not": "2026-12-18: 7 Short (20261218_s1..s7) hazir, gecici/ altinda, yeni sesle. YouTube kanal limiti: son 24 saatte en fazla ~10 yukleme ('Gunluk yukleme sinirina ulasildi'); 17 Ara 22:12-22:33 UTC'de 7 + 18 Ara'da 3 yukleme yapildi, 7 Short reddedildi. Ilk slotlar 19 Ara ~01:15 Istanbul'da acilir. Windsor ucretsiz deneme: gunde 1 youtube_upload_video (Pasifik gece yarisi = 11:00 Istanbul sifirlanir); ucretli plan 100/gun. Yukleme yontemi (Windsor haric): kullanicinin PC'sinde YouTube Studio'da yukleme penceresi acik iken sayfa icinde JS ile dosyayi raw.githubusercontent.com'dan fetch edip input[type=file]'a DataTransfer ile ver (calisti), sonra Windsor youtube_update_video_details ile baslik/aciklama/etiket/public.",
- "bekleyen": [],
+ "bekleyen_not": "Tam başlık/açıklama/etiket: bekleyen/20261226_metadata.json. Windsor günde 1 yükleme (sayaç 11:00 İstanbul'da sıfırlanır); sıradaki koşu bekleyenleri sırayla yüklesin (Vücudumuz'dan başlayarak), kapak: bekleyen/kapaklar/<ad>.png -> kapaklar/<video_id>.png -> youtube_update_video_thumbnail. Eski notlar için son_calisma_* alanlarına bakın.",
+ "bekleyen": [
+  {
+   "dosya": "gecici/20261226_u2_vucudumuz.mp4",
+   "kapak": "bekleyen/kapaklar/20261226_u2_vucudumuz.png",
+   "tip": "uzun",
+   "oneri": "26 Ara 15:30"
+  },
+  {
+   "dosya": "gecici/20261226_u3_meslekler.mp4",
+   "kapak": "bekleyen/kapaklar/20261226_u3_meslekler.png",
+   "tip": "uzun",
+   "oneri": "26 Ara 19:30"
+  },
+  {
+   "dosya": "gecici/20261226_u4_denizalti.mp4",
+   "kapak": "bekleyen/kapaklar/20261226_u4_denizalti.png",
+   "tip": "uzun",
+   "oneri": "27 Ara 09:30"
+  },
+  {
+   "dosya": "gecici/20261226_s1_say.mp4",
+   "tip": "short",
+   "oneri": "26 Ara 17:00"
+  }
+ ],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
  "son_calisma_20_aralik": "2026-12-20 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s1 Windsor ile yuklendi: noNTP9eyWOg, 20 Ara 08:00 Istanbul'a zamanlandi. s2 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 6 Short (s2..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s2'den baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
  "son_calisma_21_aralik": "2026-12-21 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s2 Windsor ile yuklendi: 9lUWa6Xmquk, 21 Ara 08:00 Istanbul'a zamanlandi. s3 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 5 Short (s3..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s3'ten baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (21 Ara icin 11:00 slotu bos kaldi ama s3 yuklenemedi; en az 20 dk sonrasi kurali).",
  "son_calisma_22_aralik": "2026-12-22 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s3 Windsor ile yuklendi: gpLh6TVVv70, 22 Ara 08:00 Istanbul'a zamanlandi. s4 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 4 Short (s4..s7) hala bekliyor, gecici/ altinda. Sonraki calismada once bekleyenler s4'ten baslayarak yuklensin; yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
  "son_calisma_23_aralik": "2026-12-23 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403; config.json geldi, model.pt/codec.pt/voices yok) -> yeni video URETILMEDI. (2) Bekleyen s4 Windsor ile yuklendi: wdCCp8qokg8, 23 Ara 08:00 Istanbul'a zamanlandi. s5 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 3 Short (s5..s7) hala bekliyor, gecici/ altinda. Sonraki calismada once bekleyenler s5'ten baslayarak yuklensin; yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
  "son_calisma_24_aralik": "2026-12-24 01:27 Istanbul (kullanici canli yazdi: 'izlenme yok, kendini gelistir, sorma, yukle'): (1) s5 Windsor ile yuklendi: AemXycxi0o0, 24 Ara 08:00 Istanbul. Windsor sayaci Pasifik gunu basina 1; 05:20 kosusu ayni Pasifik gunune dusunce 0 kalir. (2) Kanal analizi: 14 video herkese acik, toplam izlenme ~30 (0-13/video), trafik yalniz kanal sayfasi ve ilgili videolar; arama/Shorts akisi yok -> kesfedilme sorunu. (3) yz_model ag izni hala yok -> sesli video uretilemedi; bunun yerine konusmasiz 'uyku muzigi' uzun videosu (ep_20261224.py) uretilip kuyrugun BASINA alindi. (4) Kuyruk: once uyku muzigi (uzun), sonra s6, s7 shortlari. (5) Kullanici hf CDN iznini ekledi: ses modeli indi, test sesi calisti. (6) Kullanici videolarin bilgisayara kaydedilip birlikte Studio'dan yuklenmesini istedi; bu bulut oturumunda cihaz/tarayici araci yok -> uyku videosu + s6 + s7 + notlar SendUserFile ile gonderildi. Siradaki sesli video fikri GOREV.md'de ('Nerede?').",
- "izlenme_notu": "25 Ara 04:45: 'Uyku Müziği' (konuşmasız, 2:40) 640 izlenme, 'Nerede?' 210; diğerleri 0-16. Kazanan: uyku müziği ve yer bulma oyunları. Bu yüzden 6,5 dk yağmurlu uyku videosu yapıldı ve şarkı Shorts denendi. Trafik: ilgili videolar 17, kanal 13, arama 3.",
+ "izlenme_notu": "26 Ara 05:45 (son 30 gün): en çok izlenen 'Meyveler' 743, 'Uyku Müziği' 712, 'Taşıtlar' 640, 'Yağmurlu Gece' 599, 'Çiftlik Hayvanları' 537, 'Nerede?' 212; Shorts 0-37. Kazanan tür: 'bir kategoriyi öğren' (meyve, taşıt, çiftlik) + konuşmasız uyku videoları. 25-26 Ara'da yüklenenler henüz 0-4 izlenme. Bu yüzden bugün hayvanlar, vücudumuz, meslekler, deniz altı (kategori öğrenme) yapıldı; sonraki günlerde uyku/ambient videoları ve yeni kategoriler (renkler/şekiller hariç, çoktan yapıldı) dengelensin.",
  "son_calisma_24_aralik_0520": "2026-12-24 05:20 İstanbul: yz_model indi (hf CDN izinli), sesli uzun video 'Meyveler' üretildi (2 dk 10 sn, 12.5 MB, ort -17.6 dB, tepe -1.4 dB, 45 cümle) ve kapağı yapıldı. Windsor youtube_upload_video: 'daily limit 1/day, 0 remain' (s5 aynı Pasifik gününde yüklenmişti) -> video bekleyen/ altına alındı. Sayaç 24 Ara 11:00 İstanbul'da sıfırlanır; bir sonraki koşu önce bekleyeni yüklesin (raw: .../main/bekleyen/20261224_u3_meyveler.mp4), kapak: bekleyen/kapaklar/20261224_u3_meyveler.png -> youtube_update_video_thumbnail. İyileştirme: soyulabilen muz, portakal suyu doldurma, sepete düşen meyveler, renk kartı şarkısı, yeni nesneler kit.py'de. Cihaz/tarayıcı aracı yoktu; masaüstüne yazılamadı.",
  "son_calisma_24_aralik_akşam": "2026-12-24 19:47 İstanbul (kullanıcı 'hadi yükleyek' dedi): Windsor sayacı sıfırlanmıştı; Meyveler videosu yüklendi (__sLKvOT840), 25 Ara 09:30'a zamanlandı, kapak uygulandı. Kuyruk boş.",
  "son_calisma_24_aralik_gece": "2026-12-25 04:50: kullanıcı isteğiyle 6 video (Meyveler + 5) 25 Ara 05:00 İstanbul'a zamanlandı. Tekrar yükleme.",
  "son_calisma_25_aralik": "2026-12-25 05:25 (kullanıcı canlı: 'daha güzel videolar üret, yükle'): üretilenler bekleyen listesinde (1 uzun uyku + 3 şarkı short). Windsor sayacı 11:00 İstanbul'da sıfırlanır; önce uyku videosu yüklenecek. Kullanıcı 'Defne ile Tav Tav' ve CoComelon örnek verdi; telifli karakter kopyalanmaz, özgün Pamuk/Maviş şarkıları yapıldı. Pollo AI bağlayıcısı kullanıcı tarafından bağlanabilir (mcp.pollo.ai/mcp); bağlanırsa kredi maliyeti için onay iste. Teknik: kit.py'ye ambient sesler (rain/waves/wind/crickets), davul ritmi (kit.RHYTHM), Scene(ambient=...) eklendi. Hata notu: cairo scale(0) çizimi Pool'u kilitler; popk k>0.03 kontrolü şart.",
  "son_calisma_25_aralik_sinema": "2026-12-25 06:30 (kullanıcı canlı sohbet: 'daha güzel videolar üret'): sinema.py motoruyla 4 uzun + 1 short üretildi, bekleyen listesine eklendi (ep_sn1225a..e). Henüz yüklenmedi.",
- "son_calisma_26_aralik_gece": "2026-12-26 02:30 İstanbul (kullanıcı canlı): 4 uzun + 1 short Studio'dan herkese açık yayınlandı; 25 Aralık'ın diğer 4 videosu zaten yayındaydı. Kullanıcı 10 dk uyku sesi videosu istedi (ep_sn1226u)."
+ "son_calisma_26_aralik_gece": "2026-12-26 02:30 İstanbul (kullanıcı canlı): 4 uzun + 1 short Studio'dan herkese açık yayınlandı; 25 Aralık'ın diğer 4 videosu zaten yayındaydı. Kullanıcı 10 dk uyku sesi videosu istedi (ep_sn1226u).",
+ "son_calisma_26_aralik_0520": "2026-12-26 05:20 İstanbul: yeni hayvan kütüphanesi (hayvan.py, 10 özgün hayvan) + denizaltı, yakın plan ve sokak düzenleriyle 4 uzun (Hayvanat Bahçesi 3:31, Vücudumuz 3:36, Meslekler 3:01, Deniz Altı 3:01) + 1 Short (Kaç tane? 0:20) üretildi; kare/ses seviyesi kontrolü geçti, ses dinlenemedi. Windsor ile Hayvanat Bahçesi yüklendi (pWdYmMz8AvE, 26 Ara 09:30'a zamanlı, kapak uygulandı). Kalan 3 uzun + 1 Short bekleyen/ listesinde, kullanıcıya SendUserFile ile gönderildi (bulut koşusunda yerel bilgisayar erişimi yoktu)."
 }
