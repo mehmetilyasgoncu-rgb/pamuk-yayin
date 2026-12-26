@@ -56,6 +56,14 @@ Bu bölüm 0a ve aşağıdaki maddelerdeki üretim sayısı, süre ve kuyruk sı
 - Uzun videoları `uretim/sinema.py` ile yap (kamera yakınlaşma, katmanlı arka plan, geçişler, ruh halli Pamuk, sesle ağız hareketi). Örnekler: `ep_sn1225a.py` … `ep_sn1225d.py`; Short örneği `ep_sn1225e.py`.
 - Önce `python3 on.py ep_adı 0,1,2` ile kareleri kontrol et, sonra `python3 calistir.py ep_adı`. TTS ile render'ı aynı anda çalıştırma (çok yavaşlıyor).
 
+
+## 0e. 3D MOTORU (26 Aralık, kullanıcı: "yeni içeriklerimizi 3D yapmaya çalış")
+- `uretim/k3d/` altında gerçek 3D motoru var (three.js, GPU'suz headless Chromium): Pamuk, Tospik, balon, çayır, ağaç, bulut, yıldız. Ses/TTS/zaman çizelgesi/müzik/altyazı eski düzenle aynı (`kit.py`). Örnek bölüm: `ep3d_balon.py` + `k3d/bolum_balon.js`; çalıştırma: `python3 calistir3d.py ep3d_balon`. Ayrıntı: `k3d/README.md`. Kurulum `kur.sh` içinde (`npm i three`).
+- Yeni uzun bölümleri mümkünse 3D yap (yeni konular için `bolum_<ad>.js` + `ep3d_<ad>.py` yaz; `motor.js`'e yeni nesne/karakter ekle). 2D motor (`sinema.py`) yedek olarak kalır.
+- **Süre:** makinede 2 çekirdek var; 30 kare/sn'de ~0,3 sn/kare/sayfa ⇒ 2 dk 10 sn'lik video ≈ 40 dk. Süre kısıtı için `K3D_STEP=2 python3 calistir3d.py ...` (15 kare/sn çizer, her kareyi ikiye katlar) ≈ 20 dk. 4 uzun videonun hepsini 3D yapmaya çalışma; günde 1-2 uzun 3D + gerisi 2D (0b sayısı korunur). 3D render'ı arka planda (`nohup`) başlat, bitene kadar `sleep` ile bekle; TTS ile aynı anda çalıştırma.
+- Kare kontrolü: `k3d/README.md`'deki tek kare komutuyla sahne başına bir kare çiz ve bak; bitince videodan `ffmpeg ... tile` ile temas levhası çıkar.
+- Bilinenler: kamerada `near=3` kullan (derinlik hassasiyeti; yoksa iç içe geçen parçalarda tırtıklı kenar çıkar); gölge haritası 1024; küçük süslerin (yanak, karın yaması) gölgesi kapalı. Kapak için bölüm JS'ine `kapak` sahnesi ekle ve `render3d.js ... <sahne> <saniye>` ile tek kare al (1280x720 JPEG, PNG'ye çevir, <2 MB).
+
 ## 0. Hazırlık
 1. `mcp__claude-code-remote__add_repo` ile `mehmetilyasgoncu-rgb/pamuk-yayin` (access: push) ekle, **tek** `git clone --depth 1 https://github.com/mehmetilyasgoncu-rgb/pamuk-yayin /home/claude/pamuk-yayin` yap (zaman aşımı 10 dk), `register_repo_root` çağır. Klasör zaten varsa `git pull`.
 2. `cd /home/claude/pamuk-yayin && git config user.email pamuk@example.com && git config user.name "Pamuk Yayin"`

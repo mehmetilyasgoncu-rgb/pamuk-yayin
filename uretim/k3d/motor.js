@@ -20,7 +20,7 @@ export function makePamuk({body='#FFFDF8',shirt=null,hat=null}={}){
   const root=new THREE.Group(), W=M(body,.5,0,{emissive:'#ffeef3',emissiveIntensity:.12}), PK=M('#ffb3c7',.5), BK=M('#16161f',.12,0,{clearcoat:1});
   const bodyG=new THREE.Group();bodyG.position.y=1.0;root.add(bodyG);
   mesh(SPH,shirt?M(shirt,.6):W,[0,0,0],[.95,1.05,.85],bodyG);
-  if(!shirt)mesh(SPH,M('#fff0f4',.55),[0,-.05,.55],[.6,.7,.3],bodyG);
+  if(!shirt){const bp=mesh(SPH,M('#fff0f4',.55),[0,-.05,.6],[.6,.7,.36],bodyG);bp.receiveShadow=false;bp.castShadow=false}
   const head=new THREE.Group();head.position.y=2.35;root.add(head);
   mesh(SPH,W,[0,0,0],[1.0,.9,.92],head);
   const ears=[],eyes=[];
@@ -29,7 +29,7 @@ export function makePamuk({body='#FFFDF8',shirt=null,hat=null}={}){
     mesh(SPH,W,[0,.9,0],[.26,.95,.2],piv);mesh(SPH,PK,[0,.9,.07],[.15,.78,.1],piv);ears.push(piv);
     const eg=new THREE.Group();eg.position.set(s*.36,.1,.82);head.add(eg);eyes.push(eg);
     mesh(SPH,BK,[0,0,0],[.13,.17,.08],eg);mesh(SPH,M('#fff'),[-.04*s,.07,.06],[.05,.05,.03],eg);
-    mesh(SPH,M('#ff9db8',.7),[s*.62,-.15,.7],[.2,.12,.07],head);
+    {const ch=mesh(SPH,M('#ff9db8',.7),[s*.62,-.15,.7],[.2,.12,.07],head);ch.receiveShadow=false;ch.castShadow=false}
   }
   mesh(SPH,PK,[0,-.07,.9],[.1,.075,.06],head);
   const smile=mesh(new THREE.TorusGeometry(.12,.025,8,24,Math.PI),BK,[0,-.17,.9],[1,1,1],head);smile.rotation.z=Math.PI;
@@ -63,7 +63,7 @@ export function makeTospik({shell='#3FAE8C'}={}){
   const root=new THREE.Group(),SK=M('#a8dd7a',.55),SH=M(shell,.35),DK=M('#2c8a6c',.4),BK=M('#16161f',.12,0,{clearcoat:1});
   const bodyG=new THREE.Group();bodyG.position.y=.9;root.add(bodyG);
   mesh(SPH,SH,[0,.25,0],[1.35,.95,1.2],bodyG);mesh(SPH,M('#f3e2a0',.6),[0,-.2,0],[1.25,.4,1.1],bodyG);
-  for(const [x,z] of [[0,0],[.6,.45],[-.6,.45],[.65,-.4],[-.65,-.4],[0,.8],[0,-.8]]){const sy=.25+.95*Math.sqrt(Math.max(.01,1-(x/1.35)**2-(z/1.2)**2));const sp=mesh(SPH,DK,[x,sy-.04,z],[.3,.1,.3],bodyG);sp.rotation.x=z*.5;sp.rotation.z=-x*.5}
+  for(const [x,z] of [[0,0],[.6,.45],[-.6,.45],[.65,-.4],[-.65,-.4],[0,.8],[0,-.8]]){const sy=.25+.95*Math.sqrt(Math.max(.01,1-(x/1.35)**2-(z/1.2)**2));const sp=mesh(SPH,DK,[x,sy-.04,z],[.3,.1,.3],bodyG);sp.receiveShadow=false;sp.castShadow=false;sp.rotation.x=z*.5;sp.rotation.z=-x*.5}
   const head=new THREE.Group();head.position.set(0,.5,1.35);root.add(head);
   mesh(SPH,SK,[0,.1,0],[.62,.55,.6],head);
   for(const s of[-1,1]){mesh(SPH,BK,[s*.25,.3,.5],[.09,.12,.06],head);mesh(SPH,M('#fff'),[s*.23,.34,.55],[.035,.035,.03],head);mesh(SPH,M('#ff9db8',.7),[s*.42,.0,.45],[.14,.09,.06],head)}
@@ -140,7 +140,7 @@ export function makeEngine(W,H,opt={}){
   const out=document.createElement('canvas');out.width=W;out.height=H;const og=out.getContext('2d');
   let cur=null,w=null;
   return {R,W,H,
-    load(sc,params={}){w={scene:new THREE.Scene(),cam:new THREE.PerspectiveCamera(30,W/H,.1,200),g,W,H,envTex,params,o:{}};sc.build(w,params);cur=sc},
+    load(sc,params={}){w={scene:new THREE.Scene(),cam:new THREE.PerspectiveCamera(30,W/H,3,140),g,W,H,envTex,params,o:{}};sc.build(w,params);cur=sc},
     frame(t,dur,cues,lens){g.clearRect(0,0,W,H);cur.frame(w,t,dur,cues,lens);R.render(w.scene,w.cam);
       og.drawImage(canvas,0,0);og.drawImage(ov,0,0);
       const fc=cur.fade||'#ffffff',a=Math.max(1-t/.45,(t-(dur-.35))/.35,0);if(a>0){og.globalAlpha=clamp(a);og.fillStyle=fc;og.fillRect(0,0,W,H);og.globalAlpha=1}

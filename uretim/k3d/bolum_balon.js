@@ -69,4 +69,11 @@ export const scenes={
    w.clouds.forEach((c,i)=>c.position.x+=.004*(i+1));
    camKeys(w,t,[{t:0,p:[0,3.0,15],l:[0,3.2,0],f:36},{t:dur,p:[0,3.8,17],l:[0,3.6,0],f:36}]);
    if(t>cu[1]){const k=pop(t,cu[1],.5);w.g.save();w.g.translate(w.W/2,110);w.g.scale(k,k);RT(w.g,'Hoşça Kal!',0,0,116,RAINBOW,16);w.g.restore()}}}
+,
+ kapak:{build(w){base(w,23);w.o.P=pam(w,-3.6,0,1.55,.2);const B=bundle(w,COL.kirmizi,5,.26);B.bs.forEach((b,i)=>b.position.y=-1.1+ (i%2)*.3);const cols=['kirmizi','mavi','sari','yesil','pembe'];
+   B.bs.forEach((b,i)=>b.traverse(c=>{if(c.isMesh&&c.userData.balloon)c.material=M(COL[cols[i]],.12,0,{clearcoat:1,clearcoatRoughness:.06})}));w.o.B=B;
+   w.o.ex=[];[['mavi',5.2,.6],['sari',7.6,1.4],['pembe',3.6,2.4],['yesil',9.4,.2]].forEach(([c,x,z],i)=>{const b=makeBalloon(COL[c],.5);b.position.set(x,.8+i*.5,z-2);b.rotation.z=(i%2?-1:1)*.1;w.scene.add(b)})},
+  frame(w,t,dur,cu,ln){const P=w.o.P;P.pose({t:1.2,mouth:.8,armA:[.4,2.1],look:.15,laugh:0});w.o.B.g.position.copy(handPos(P));sway(w.o.B,1.2,null);
+   camKeys(w,0,[{t:0,p:[0,4.2,16.5],l:[0,4.3,0],f:38}]);
+   RT(w.g,'Balonlarla Sayalım',w.W/2,82,100,RAINBOW,16);T(w.g,'1 · 2 · 3 · 4 · 5',w.W/2,172,58,'#1F5FA8','#fff',12)}}
 };
