@@ -64,6 +64,12 @@ Bu bölüm 0a ve aşağıdaki maddelerdeki üretim sayısı, süre ve kuyruk sı
 - Kare kontrolü: `k3d/README.md`'deki tek kare komutuyla sahne başına bir kare çiz ve bak; bitince videodan `ffmpeg ... tile` ile temas levhası çıkar.
 - Bilinenler: kamerada `near=3` kullan (derinlik hassasiyeti; yoksa iç içe geçen parçalarda tırtıklı kenar çıkar); gölge haritası 1024; küçük süslerin (yanak, karın yaması) gölgesi kapalı. Kapak için bölüm JS'ine `kapak` sahnesi ekle ve `render3d.js ... <sahne> <saniye>` ile tek kare al (1280x720 JPEG, PNG'ye çevir, <2 MB).
 
+## 0f. PARALEL ÜRETİM (28 Aralık, kullanıcı: "8 uzun video yap")
+- Çok sayıda video gerektiğinde işi alt-işçilere (fork) böl: her işçi kendi `ep_<tarih><harf>.py` ve `obj_<ad>.py` dosyasını yazar, ortak dosyalara (kit.py, sinema.py, ortak.py, calistir*.py) dokunmaz.
+- 2 çekirdek / 8 GB için kilitler: ilk TTS `flock /tmp/claude-0/tts.lock python3 /home/claude/scripts/pregen.py ep_adi` (önbelleğe yazar), render `flock /tmp/claude-0/render.lock python3 /home/claude/scripts/calistir.py ep_adi` (3D: `K3D_STEP=2 ... calistir3d.py`). Önizleme: `python3 /home/claude/scripts/onizle.py ep_adi [0,1,2|all] [kare] [genişlik]` (on.py/kontrol.py ortak dosya yazdığı için paralelde çakışır).
+- Ortam sıfırdan kurulurken `kur.sh` yetmez: ses modeli için `pip install "yazgi-tts[hub] @ https://huggingface.co/erkamk/yazgi-tts-1/resolve/main/dist/yazgi_tts-0.1.0-py3-none-any.whl"` ve `snapshot_download` (yukarıdaki 'Ses' bölümü) gerekir; 28 Aralık'ta ikisi de çalıştı.
+- Uyku videosunda sahne geçişleri yumuşak karartma olmalı (parlak flaş yok); açıklamaya "Bu videoda konuşma yoktur; müzik bilgisayar tarafından üretilmiştir." yazılır.
+
 ## 0. Hazırlık
 1. `mcp__claude-code-remote__add_repo` ile `mehmetilyasgoncu-rgb/pamuk-yayin` (access: push) ekle, **tek** `git clone --depth 1 https://github.com/mehmetilyasgoncu-rgb/pamuk-yayin /home/claude/pamuk-yayin` yap (zaman aşımı 10 dk), `register_repo_root` çağır. Klasör zaten varsa `git pull`.
 2. `cd /home/claude/pamuk-yayin && git config user.email pamuk@example.com && git config user.name "Pamuk Yayin"`

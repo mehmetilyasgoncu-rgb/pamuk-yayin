@@ -256,8 +256,65 @@
   }
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
- "bekleyen_not": "Tam başlık/açıklama/etiket: bekleyen/20261226_metadata.json. Windsor günde 1 yükleme (sayaç 11:00 İstanbul'da sıfırlanır); sıradaki koşu bekleyenleri sırayla yüklesin (Vücudumuz'dan başlayarak), kapak: bekleyen/kapaklar/<ad>.png -> kapaklar/<video_id>.png -> youtube_update_video_thumbnail. Eski notlar için son_calisma_* alanlarına bakın. 26 Ara 18:25: Windsor sayacı 16:40'ta otobüs videosuyla doldu; sayaç 27 Ara 11:00 İstanbul'da sıfırlanır, yani 27 Ara 05:20 koşusu da limitte kalır; kullanıcı Studio'dan yüklemezse 27 Ara 11:00'dan sonra sırayla yükle (önce 3D bölüm).",
- "bekleyen": [],
+ "bekleyen_not": "27 Ara: kullanıcı '8 uzun video yap' dedi; 8 uzun video üretildi, hepsi bekleyen listesinde, yüklenmedi. Tam başlık/açıklama/etiket: bekleyen/<ad>_metadata.json, kapak: bekleyen/kapaklar/<ad>.png -> kapaklar/<video_id>.png -> youtube_update_video_thumbnail. Windsor günde 1 yükleme (sayaç 11:00 İstanbul); fazlası için kullanıcıyla Studio (masaüstü uygulaması, klasör ekle, tarayıcı). Konuşmasız uyku videosunun açıklamasında yapay zekâ seslendirme notu YOKTUR (ses yok).",
+ "bekleyen": [
+  {
+   "dosya": "gecici/20261227_3d2_gece.mp4",
+   "kapak": "bekleyen/kapaklar/20261227_3d2_gece.png",
+   "tip": "uzun",
+   "oneri": "1. sıra: 3D Gece ve Gündüz (öncelikli, 3D); ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
+   "metadata": "bekleyen/20261227_3d2_gece_metadata.json"
+  },
+  {
+   "dosya": "gecici/20261227_u1_bocekler.mp4",
+   "kapak": "bekleyen/kapaklar/20261227_u1_bocekler.png",
+   "tip": "uzun",
+   "oneri": "2. sıra: Bahçedeki Böcekler; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
+   "metadata": "bekleyen/20261227_u1_bocekler_metadata.json"
+  },
+  {
+   "dosya": "gecici/20261227_u7_orman_uyku.mp4",
+   "kapak": "bekleyen/kapaklar/20261227_u7_orman_uyku.png",
+   "tip": "uzun",
+   "oneri": "3. sıra: Ormanda Uyku (konuşmasız, 7:40; uyku videoları iyi izleniyor); ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
+   "metadata": "bekleyen/20261227_u7_orman_uyku_metadata.json"
+  },
+  {
+   "dosya": "gecici/20261227_u3_gunler.mp4",
+   "kapak": "bekleyen/kapaklar/20261227_u3_gunler.png",
+   "tip": "uzun",
+   "oneri": "4. sıra: Haftanın Günleri; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
+   "metadata": "bekleyen/20261227_u3_gunler_metadata.json"
+  },
+  {
+   "dosya": "gecici/20261227_u2_nezaket.mp4",
+   "kapak": "bekleyen/kapaklar/20261227_u2_nezaket.png",
+   "tip": "uzun",
+   "oneri": "5. sıra: Sihirli Kelimeler; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
+   "metadata": "bekleyen/20261227_u2_nezaket_metadata.json"
+  },
+  {
+   "dosya": "gecici/20261227_u5_yeni_sekiller.mp4",
+   "kapak": "bekleyen/kapaklar/20261227_u5_yeni_sekiller.png",
+   "tip": "uzun",
+   "oneri": "6. sıra: Yeni Şekiller; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
+   "metadata": "bekleyen/20261227_u5_yeni_sekiller_metadata.json"
+  },
+  {
+   "dosya": "gecici/20261227_u4_sayilar11.mp4",
+   "kapak": "bekleyen/kapaklar/20261227_u4_sayilar11.png",
+   "tip": "uzun",
+   "oneri": "7. sıra: Sayılar 11-20; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
+   "metadata": "bekleyen/20261227_u4_sayilar11_metadata.json"
+  },
+  {
+   "dosya": "gecici/20261227_u6_zit2.mp4",
+   "kapak": "bekleyen/kapaklar/20261227_u6_zit2.png",
+   "tip": "uzun",
+   "oneri": "8. sıra: Zıt Anlamlar 2; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
+   "metadata": "bekleyen/20261227_u6_zit2_metadata.json"
+  }
+ ],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
  "son_calisma_20_aralik": "2026-12-20 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s1 Windsor ile yuklendi: noNTP9eyWOg, 20 Ara 08:00 Istanbul'a zamanlandi. s2 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 6 Short (s2..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s2'den baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
  "son_calisma_21_aralik": "2026-12-21 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s2 Windsor ile yuklendi: 9lUWa6Xmquk, 21 Ara 08:00 Istanbul'a zamanlandi. s3 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 5 Short (s3..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s3'ten baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (21 Ara icin 11:00 slotu bos kaldi ama s3 yuklenemedi; en az 20 dk sonrasi kurali).",
@@ -273,5 +330,6 @@
  "son_calisma_26_aralik_gece": "2026-12-26 02:30 İstanbul (kullanıcı canlı): 4 uzun + 1 short Studio'dan herkese açık yayınlandı; 25 Aralık'ın diğer 4 videosu zaten yayındaydı. Kullanıcı 10 dk uyku sesi videosu istedi (ep_sn1226u).",
  "son_calisma_26_aralik_0520": "2026-12-26 05:20 İstanbul: yeni hayvan kütüphanesi (hayvan.py, 10 özgün hayvan) + denizaltı, yakın plan ve sokak düzenleriyle 4 uzun (Hayvanat Bahçesi 3:31, Vücudumuz 3:36, Meslekler 3:01, Deniz Altı 3:01) + 1 Short (Kaç tane? 0:20) üretildi; kare/ses seviyesi kontrolü geçti, ses dinlenemedi. Windsor ile Hayvanat Bahçesi yüklendi (pWdYmMz8AvE, 26 Ara 09:30'a zamanlı, kapak uygulandı). Kalan 3 uzun + 1 Short bekleyen/ listesinde, kullanıcıya SendUserFile ile gönderildi (bulut koşusunda yerel bilgisayar erişimi yoktu). 16:40: kullanıcı canlı 'otobus_sarkili.mp4 yükle' dedi; Windsor ile yüklendi (InhTiRmn7vY, 18:30'a zamanlı). Windsor sayacı bu Pasifik günü için doldu; sıfırlanma 27 Ara 11:00 İstanbul. Bekleyen 3 uzun + 1 Short için önerilen saatler: Vücudumuz ve Meslekler 27 Ara 09:30 / 15:30, Deniz Altı 27 Ara 19:30, Short uygun Short slotu. 17:00-18:25: kullanıcı isteğiyle 3D motoru yazıldı (uretim/k3d, GOREV 0e) ve ilk 3D bölüm 'Balonlarla Sayalım' (2:11, Pamuk+Tospik, 1-5 sayma ve renkler) üretildi; kapak 3D. Windsor limiti nedeniyle yüklenemedi, bekleyen listesinin başında.",
  "son_calisma_27_aralik_0520": "2026-12-27 05:2x İstanbul: kuyrukta 5 video var (3D Balon, Vücudumuz, Meslekler, Deniz Altı, Short Say) -> GOREV 0b gereği yeni üretim yapılmadı. Windsor youtube_upload_video (3D 'Balonlarla Sayalım', 27 Ara 09:30'a zamanlı) tek kez denendi: 'daily upload limit 1/day, 0 remain' (26 Ara 16:40 otobüs videosu bu Pasifik gününü doldurdu). Tekrar denenmedi. Video bazlı get_data de 'daily YouTube API quota used up' verdi. Sayaç 27 Ara 11:00 İstanbul'da sıfırlanır; 28 Ara 05:20 koşusu ilk yüklemeyi yapabilir (önce 3D Balon). Kullanıcı isterse 27 Ara 11:00'dan sonra sohbetten 'yükle' demesi yeterli (metadata: bekleyen/20261226_3d1_metadata.json ve bekleyen/20261226_metadata.json). Dosyalar depoda gecici/ altında hazır; yeniden SendUserFile gönderilmedi (26 Ara'da gönderilmişti).",
- "son_calisma_27_aralik_canli": "2026-12-27 05:30 İstanbul (kullanıcı canlı: 'hepsini yükle'): kuyruktaki 5 video Studio'dan herkese açık yayınlandı. Kuyruk boş, sonraki koşu yeni üretim yapabilir."
+ "son_calisma_27_aralik_canli": "2026-12-27 05:30 İstanbul (kullanıcı canlı: 'hepsini yükle'): kuyruktaki 5 video Studio'dan herkese açık yayınlandı. Kuyruk boş, sonraki koşu yeni üretim yapabilir.",
+ "son_calisma_28_aralik_uretim": "2026-12-28 (kullanıcı canlı: 'yeni videolarımızı hazırla', '8 uzun video yap'): yz_model yeniden indirildi, 5 paralel işçiyle 8 uzun video üretildi: 3D Gece ve Gündüz (2:15), Böcekler (3:16), Sihirli Kelimeler (3:37), Haftanın Günleri (3:34), Sayılar 11-20 (4:05), Yeni Şekiller (2:59), Zıt Anlamlar 2 (3:06), Ormanda Uyku (7:40, konuşmasız). Hepsi 1280x720 h264/aac, ort -17.5…-18.4 dB, tepe -1.3…-3.4 dB; kare kontrolü yapıldı, ses/telaffuz dinlenemedi. Yeni modüller: obj_bocek/nezaket/gunler/sayilar/sekiller/zit/orman.py, ep_20261227a..g.py, ep3d_gece.py + k3d/bolum_gece.js; yardımcılar pregen.py (TTS önbelleği) ve onizle.py (işçi başına önizleme). Yükleme yapılmadı (kullanıcı onayı bekleniyor)."
 }
