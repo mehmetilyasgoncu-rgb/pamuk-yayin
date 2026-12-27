@@ -301,10 +301,16 @@
    "tip": "uzun",
    "konu": "Zıt Anlamlar 2 (3:06) — herkese açık",
    "video_id": "efKs7M6O450"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tip": "uzun",
+   "konu": "Karlı Gece, 10 dk uyku müziği — herkese açık",
+   "video_id": "dlX9w2yfwDU"
   }
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
- "bekleyen_not": "28 Ara: 8 uzun videonun 8'i de Studio'dan herkese açık yayınlandı. Tekrar yükleme.",
+ "bekleyen_not": "28 Ara: 8 uzun video + Karlı Gece uyku videosu herkese açık yayınlandı. Tekrar yükleme. Kapak bekliyor: dlX9w2yfwDU -> bekleyen/kapaklar/20261228_u1_karli_gece.png (Windsor kotası 11:00 İstanbul'da sıfırlanır).",
  "bekleyen": [],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
  "son_calisma_20_aralik": "2026-12-20 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s1 Windsor ile yuklendi: noNTP9eyWOg, 20 Ara 08:00 Istanbul'a zamanlandi. s2 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 6 Short (s2..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s2'den baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
