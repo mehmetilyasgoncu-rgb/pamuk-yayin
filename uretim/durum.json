@@ -217,42 +217,41 @@
    "tip": "uzun",
    "konu": "Otobüsün Tekeri Dönüyor — kullanıcının verdiği 16 sn çocuk şarkısı videosu — kullanıcı isteğiyle 26 Ara 16:45'te hemen herkese açık yapıldı",
    "video_id": "InhTiRmn7vY"
+  },
+  {
+   "tarih": "2026-12-27",
+   "tip": "uzun",
+   "konu": "3D: Balonlarla Sayalım (1-5 sayma ve renkler, 2:11) — herkese açık",
+   "video_id": "MToK1XeacQc"
+  },
+  {
+   "tarih": "2026-12-27",
+   "tip": "uzun",
+   "konu": "Vücudumuzu Tanıyoruz (3:36) — herkese açık",
+   "video_id": "WeCDDe0TmEU"
+  },
+  {
+   "tarih": "2026-12-27",
+   "tip": "uzun",
+   "konu": "Meslekler (3:01) — herkese açık",
+   "video_id": "vYVwdMKxWaA"
+  },
+  {
+   "tarih": "2026-12-27",
+   "tip": "uzun",
+   "konu": "Deniz Altı Hayvanları (3:01) — herkese açık",
+   "video_id": "1v5qDKVfw9c"
+  },
+  {
+   "tarih": "2026-12-27",
+   "tip": "short",
+   "konu": "Kaç deniz yıldızı var? (0:20) — herkese açık",
+   "video_id": "eJjSFzkf4Ag"
   }
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
  "bekleyen_not": "Tam başlık/açıklama/etiket: bekleyen/20261226_metadata.json. Windsor günde 1 yükleme (sayaç 11:00 İstanbul'da sıfırlanır); sıradaki koşu bekleyenleri sırayla yüklesin (Vücudumuz'dan başlayarak), kapak: bekleyen/kapaklar/<ad>.png -> kapaklar/<video_id>.png -> youtube_update_video_thumbnail. Eski notlar için son_calisma_* alanlarına bakın. 26 Ara 18:25: Windsor sayacı 16:40'ta otobüs videosuyla doldu; sayaç 27 Ara 11:00 İstanbul'da sıfırlanır, yani 27 Ara 05:20 koşusu da limitte kalır; kullanıcı Studio'dan yüklemezse 27 Ara 11:00'dan sonra sırayla yükle (önce 3D bölüm).",
- "bekleyen": [
-  {
-   "dosya": "gecici/20261226_3d1_balon.mp4",
-   "kapak": "bekleyen/kapaklar/20261226_3d1_balon.png",
-   "tip": "uzun",
-   "oneri": "28 Ara 09:30 (sonraki koşu yükler; kullanıcı Studio ile yüklerse 27 Ara 15:30), öncelikli 3D bölüm",
-   "metadata": "bekleyen/20261226_3d1_metadata.json"
-  },
-  {
-   "dosya": "gecici/20261226_u2_vucudumuz.mp4",
-   "kapak": "bekleyen/kapaklar/20261226_u2_vucudumuz.png",
-   "tip": "uzun",
-   "oneri": "sonraki uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)"
-  },
-  {
-   "dosya": "gecici/20261226_u3_meslekler.mp4",
-   "kapak": "bekleyen/kapaklar/20261226_u3_meslekler.png",
-   "tip": "uzun",
-   "oneri": "sonraki uygun uzun slot"
-  },
-  {
-   "dosya": "gecici/20261226_u4_denizalti.mp4",
-   "kapak": "bekleyen/kapaklar/20261226_u4_denizalti.png",
-   "tip": "uzun",
-   "oneri": "sonraki uygun uzun slot"
-  },
-  {
-   "dosya": "gecici/20261226_s1_say.mp4",
-   "tip": "short",
-   "oneri": "sonraki uygun Short slotu"
-  }
- ],
+ "bekleyen": [],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
  "son_calisma_20_aralik": "2026-12-20 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s1 Windsor ile yuklendi: noNTP9eyWOg, 20 Ara 08:00 Istanbul'a zamanlandi. s2 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 6 Short (s2..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s2'den baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
  "son_calisma_21_aralik": "2026-12-21 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s2 Windsor ile yuklendi: 9lUWa6Xmquk, 21 Ara 08:00 Istanbul'a zamanlandi. s3 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 5 Short (s3..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s3'ten baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (21 Ara icin 11:00 slotu bos kaldi ama s3 yuklenemedi; en az 20 dk sonrasi kurali).",
@@ -267,5 +266,6 @@
  "son_calisma_25_aralik_sinema": "2026-12-25 06:30 (kullanıcı canlı sohbet: 'daha güzel videolar üret'): sinema.py motoruyla 4 uzun + 1 short üretildi, bekleyen listesine eklendi (ep_sn1225a..e). Henüz yüklenmedi.",
  "son_calisma_26_aralik_gece": "2026-12-26 02:30 İstanbul (kullanıcı canlı): 4 uzun + 1 short Studio'dan herkese açık yayınlandı; 25 Aralık'ın diğer 4 videosu zaten yayındaydı. Kullanıcı 10 dk uyku sesi videosu istedi (ep_sn1226u).",
  "son_calisma_26_aralik_0520": "2026-12-26 05:20 İstanbul: yeni hayvan kütüphanesi (hayvan.py, 10 özgün hayvan) + denizaltı, yakın plan ve sokak düzenleriyle 4 uzun (Hayvanat Bahçesi 3:31, Vücudumuz 3:36, Meslekler 3:01, Deniz Altı 3:01) + 1 Short (Kaç tane? 0:20) üretildi; kare/ses seviyesi kontrolü geçti, ses dinlenemedi. Windsor ile Hayvanat Bahçesi yüklendi (pWdYmMz8AvE, 26 Ara 09:30'a zamanlı, kapak uygulandı). Kalan 3 uzun + 1 Short bekleyen/ listesinde, kullanıcıya SendUserFile ile gönderildi (bulut koşusunda yerel bilgisayar erişimi yoktu). 16:40: kullanıcı canlı 'otobus_sarkili.mp4 yükle' dedi; Windsor ile yüklendi (InhTiRmn7vY, 18:30'a zamanlı). Windsor sayacı bu Pasifik günü için doldu; sıfırlanma 27 Ara 11:00 İstanbul. Bekleyen 3 uzun + 1 Short için önerilen saatler: Vücudumuz ve Meslekler 27 Ara 09:30 / 15:30, Deniz Altı 27 Ara 19:30, Short uygun Short slotu. 17:00-18:25: kullanıcı isteğiyle 3D motoru yazıldı (uretim/k3d, GOREV 0e) ve ilk 3D bölüm 'Balonlarla Sayalım' (2:11, Pamuk+Tospik, 1-5 sayma ve renkler) üretildi; kapak 3D. Windsor limiti nedeniyle yüklenemedi, bekleyen listesinin başında.",
- "son_calisma_27_aralik_0520": "2026-12-27 05:2x İstanbul: kuyrukta 5 video var (3D Balon, Vücudumuz, Meslekler, Deniz Altı, Short Say) -> GOREV 0b gereği yeni üretim yapılmadı. Windsor youtube_upload_video (3D 'Balonlarla Sayalım', 27 Ara 09:30'a zamanlı) tek kez denendi: 'daily upload limit 1/day, 0 remain' (26 Ara 16:40 otobüs videosu bu Pasifik gününü doldurdu). Tekrar denenmedi. Video bazlı get_data de 'daily YouTube API quota used up' verdi. Sayaç 27 Ara 11:00 İstanbul'da sıfırlanır; 28 Ara 05:20 koşusu ilk yüklemeyi yapabilir (önce 3D Balon). Kullanıcı isterse 27 Ara 11:00'dan sonra sohbetten 'yükle' demesi yeterli (metadata: bekleyen/20261226_3d1_metadata.json ve bekleyen/20261226_metadata.json). Dosyalar depoda gecici/ altında hazır; yeniden SendUserFile gönderilmedi (26 Ara'da gönderilmişti)."
+ "son_calisma_27_aralik_0520": "2026-12-27 05:2x İstanbul: kuyrukta 5 video var (3D Balon, Vücudumuz, Meslekler, Deniz Altı, Short Say) -> GOREV 0b gereği yeni üretim yapılmadı. Windsor youtube_upload_video (3D 'Balonlarla Sayalım', 27 Ara 09:30'a zamanlı) tek kez denendi: 'daily upload limit 1/day, 0 remain' (26 Ara 16:40 otobüs videosu bu Pasifik gününü doldurdu). Tekrar denenmedi. Video bazlı get_data de 'daily YouTube API quota used up' verdi. Sayaç 27 Ara 11:00 İstanbul'da sıfırlanır; 28 Ara 05:20 koşusu ilk yüklemeyi yapabilir (önce 3D Balon). Kullanıcı isterse 27 Ara 11:00'dan sonra sohbetten 'yükle' demesi yeterli (metadata: bekleyen/20261226_3d1_metadata.json ve bekleyen/20261226_metadata.json). Dosyalar depoda gecici/ altında hazır; yeniden SendUserFile gönderilmedi (26 Ara'da gönderilmişti).",
+ "son_calisma_27_aralik_canli": "2026-12-27 05:30 İstanbul (kullanıcı canlı: 'hepsini yükle'): kuyruktaki 5 video Studio'dan herkese açık yayınlandı. Kuyruk boş, sonraki koşu yeni üretim yapabilir."
 }
