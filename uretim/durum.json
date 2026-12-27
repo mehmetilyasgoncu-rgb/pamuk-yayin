@@ -253,68 +253,59 @@
    "tip": "uzun",
    "konu": "Şekil Roketi (3:05) — herkese açık",
    "video_id": "wzYkndfHem8"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tip": "uzun",
+   "konu": "3D: Gece ve Gündüz (2:15) — herkese açık",
+   "video_id": "X7_IEhU3poY"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tip": "uzun",
+   "konu": "Bahçedeki Böcekler (3:16) — herkese açık",
+   "video_id": "9i39BCgpykE"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tip": "uzun",
+   "konu": "Ormanda Uyku Vakti (7:40, konuşmasız) — herkese açık",
+   "video_id": "WVFc7X4_Wno"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tip": "uzun",
+   "konu": "Haftanın Günleri (3:34) — herkese açık",
+   "video_id": "JHuW4PEh2jI"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tip": "uzun",
+   "konu": "Sihirli Kelimeler (3:37) — herkese açık",
+   "video_id": "InQfMWWi58o"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tip": "uzun",
+   "konu": "Yeni Şekiller (2:59) — herkese açık",
+   "video_id": "YeZUgjLar1c"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tip": "uzun",
+   "konu": "Sayılar 11-20 (4:05) — herkese açık",
+   "video_id": "x6tJJTGiwJ4"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tip": "uzun",
+   "konu": "Zıt Anlamlar 2 (3:06) — herkese açık",
+   "video_id": "efKs7M6O450"
   }
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
- "bekleyen_not": "27 Ara: kullanıcı '8 uzun video yap' dedi; 8 uzun video üretildi, hepsi bekleyen listesinde, yüklenmedi. Tam başlık/açıklama/etiket: bekleyen/<ad>_metadata.json, kapak: bekleyen/kapaklar/<ad>.png -> kapaklar/<video_id>.png -> youtube_update_video_thumbnail. Windsor günde 1 yükleme (sayaç 11:00 İstanbul); fazlası için kullanıcıyla Studio (masaüstü uygulaması, klasör ekle, tarayıcı). Konuşmasız uyku videosunun açıklamasında yapay zekâ seslendirme notu YOKTUR (ses yok).",
- "bekleyen": [
-  {
-   "dosya": "gecici/20261227_3d2_gece.mp4",
-   "kapak": "bekleyen/kapaklar/20261227_3d2_gece.png",
-   "tip": "uzun",
-   "oneri": "1. sıra: 3D Gece ve Gündüz (öncelikli, 3D); ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
-   "metadata": "bekleyen/20261227_3d2_gece_metadata.json"
-  },
-  {
-   "dosya": "gecici/20261227_u1_bocekler.mp4",
-   "kapak": "bekleyen/kapaklar/20261227_u1_bocekler.png",
-   "tip": "uzun",
-   "oneri": "2. sıra: Bahçedeki Böcekler; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
-   "metadata": "bekleyen/20261227_u1_bocekler_metadata.json"
-  },
-  {
-   "dosya": "gecici/20261227_u7_orman_uyku.mp4",
-   "kapak": "bekleyen/kapaklar/20261227_u7_orman_uyku.png",
-   "tip": "uzun",
-   "oneri": "3. sıra: Ormanda Uyku (konuşmasız, 7:40; uyku videoları iyi izleniyor); ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
-   "metadata": "bekleyen/20261227_u7_orman_uyku_metadata.json"
-  },
-  {
-   "dosya": "gecici/20261227_u3_gunler.mp4",
-   "kapak": "bekleyen/kapaklar/20261227_u3_gunler.png",
-   "tip": "uzun",
-   "oneri": "4. sıra: Haftanın Günleri; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
-   "metadata": "bekleyen/20261227_u3_gunler_metadata.json"
-  },
-  {
-   "dosya": "gecici/20261227_u2_nezaket.mp4",
-   "kapak": "bekleyen/kapaklar/20261227_u2_nezaket.png",
-   "tip": "uzun",
-   "oneri": "5. sıra: Sihirli Kelimeler; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
-   "metadata": "bekleyen/20261227_u2_nezaket_metadata.json"
-  },
-  {
-   "dosya": "gecici/20261227_u5_yeni_sekiller.mp4",
-   "kapak": "bekleyen/kapaklar/20261227_u5_yeni_sekiller.png",
-   "tip": "uzun",
-   "oneri": "6. sıra: Yeni Şekiller; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
-   "metadata": "bekleyen/20261227_u5_yeni_sekiller_metadata.json"
-  },
-  {
-   "dosya": "gecici/20261227_u4_sayilar11.mp4",
-   "kapak": "bekleyen/kapaklar/20261227_u4_sayilar11.png",
-   "tip": "uzun",
-   "oneri": "7. sıra: Sayılar 11-20; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
-   "metadata": "bekleyen/20261227_u4_sayilar11_metadata.json"
-  },
-  {
-   "dosya": "gecici/20261227_u6_zit2.mp4",
-   "kapak": "bekleyen/kapaklar/20261227_u6_zit2.png",
-   "tip": "uzun",
-   "oneri": "8. sıra: Zıt Anlamlar 2; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
-   "metadata": "bekleyen/20261227_u6_zit2_metadata.json"
-  }
- ],
+ "bekleyen_not": "28 Ara: 8 uzun videonun 8'i de Studio'dan herkese açık yayınlandı. Tekrar yükleme.",
+ "bekleyen": [],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
  "son_calisma_20_aralik": "2026-12-20 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s1 Windsor ile yuklendi: noNTP9eyWOg, 20 Ara 08:00 Istanbul'a zamanlandi. s2 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 6 Short (s2..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s2'den baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
  "son_calisma_21_aralik": "2026-12-21 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s2 Windsor ile yuklendi: 9lUWa6Xmquk, 21 Ara 08:00 Istanbul'a zamanlandi. s3 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 5 Short (s3..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s3'ten baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (21 Ara icin 11:00 slotu bos kaldi ama s3 yuklenemedi; en az 20 dk sonrasi kurali).",
