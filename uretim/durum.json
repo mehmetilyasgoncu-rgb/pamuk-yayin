@@ -313,6 +313,24 @@
    "tip": "uzun",
    "konu": "Renk Treni (Flow/Veo animasyon, renkler)",
    "video_id": "SKWdvZ4GLHU"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tip": "uzun",
+   "konu": "Trafik Işıkları (1:56, yeni ses: Nika)",
+   "video_id": "ys44K6Ge2qk"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tip": "uzun",
+   "konu": "Beş Duyumuz (2:20, yeni ses: Nika)",
+   "video_id": "JgxJLKp2zE8"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tip": "uzun",
+   "konu": "Sevimli Dinozorlar (2:13, yeni ses: Nika)",
+   "video_id": "e24AXJBp_jc"
   }
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
@@ -335,5 +353,6 @@
  "son_calisma_27_aralik_0520": "2026-12-27 05:2x İstanbul: kuyrukta 5 video var (3D Balon, Vücudumuz, Meslekler, Deniz Altı, Short Say) -> GOREV 0b gereği yeni üretim yapılmadı. Windsor youtube_upload_video (3D 'Balonlarla Sayalım', 27 Ara 09:30'a zamanlı) tek kez denendi: 'daily upload limit 1/day, 0 remain' (26 Ara 16:40 otobüs videosu bu Pasifik gününü doldurdu). Tekrar denenmedi. Video bazlı get_data de 'daily YouTube API quota used up' verdi. Sayaç 27 Ara 11:00 İstanbul'da sıfırlanır; 28 Ara 05:20 koşusu ilk yüklemeyi yapabilir (önce 3D Balon). Kullanıcı isterse 27 Ara 11:00'dan sonra sohbetten 'yükle' demesi yeterli (metadata: bekleyen/20261226_3d1_metadata.json ve bekleyen/20261226_metadata.json). Dosyalar depoda gecici/ altında hazır; yeniden SendUserFile gönderilmedi (26 Ara'da gönderilmişti).",
  "son_calisma_27_aralik_canli": "2026-12-27 05:30 İstanbul (kullanıcı canlı: 'hepsini yükle'): kuyruktaki 5 video Studio'dan herkese açık yayınlandı. Kuyruk boş, sonraki koşu yeni üretim yapabilir.",
  "son_calisma_28_aralik_uretim": "2026-12-28 (kullanıcı canlı: 'yeni videolarımızı hazırla', '8 uzun video yap'): yz_model yeniden indirildi, 5 paralel işçiyle 8 uzun video üretildi: 3D Gece ve Gündüz (2:15), Böcekler (3:16), Sihirli Kelimeler (3:37), Haftanın Günleri (3:34), Sayılar 11-20 (4:05), Yeni Şekiller (2:59), Zıt Anlamlar 2 (3:06), Ormanda Uyku (7:40, konuşmasız). Hepsi 1280x720 h264/aac, ort -17.5…-18.4 dB, tepe -1.3…-3.4 dB; kare kontrolü yapıldı, ses/telaffuz dinlenemedi. Yeni modüller: obj_bocek/nezaket/gunler/sayilar/sekiller/zit/orman.py, ep_20261227a..g.py, ep3d_gece.py + k3d/bolum_gece.js; yardımcılar pregen.py (TTS önbelleği) ve onizle.py (işçi başına önizleme). Yükleme yapılmadı (kullanıcı onayı bekleniyor).",
- "son_calisma_28_aralik_renk_treni": "2026-12-28 ~04:30 İstanbul (kullanıcı canlı: 'onun gibi bir video daha hazırlayıp yükle'): Renk Treni (1:07, 10 Veo 3.1 Lite klibi, AI Studio TTS 'Nika' sesi) Studio'dan herkese açık yayınlandı (SKWdvZ4GLHU). Flow'da 100 kredi harcandı, ~40 kaldı."
+ "son_calisma_28_aralik_renk_treni": "2026-12-28 ~04:30 İstanbul (kullanıcı canlı: 'onun gibi bir video daha hazırlayıp yükle'): Renk Treni (1:07, 10 Veo 3.1 Lite klibi, AI Studio TTS 'Nika' sesi) Studio'dan herkese açık yayınlandı (SKWdvZ4GLHU). Flow'da 100 kredi harcandı, ~40 kaldı.",
+ "son_calisma_28_aralik_nika": "3 uzun video (trafik isiklari, bes duyu, dinozorlar) Google AI Studio 'Nika' sesiyle uretildi, YouTube Studio'dan herkese acik yuklendi."
 }
