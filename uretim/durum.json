@@ -331,44 +331,41 @@
    "tip": "uzun",
    "konu": "Sevimli Dinozorlar (2:13, yeni ses: Nika)",
    "video_id": "e24AXJBp_jc"
+  },
+  {
+   "tarih": "2026-12-29",
+   "tip": "uzun",
+   "konu": "Müzik Aletleri (yeni ses)",
+   "video_id": "-kIAZTv87BM"
+  },
+  {
+   "tarih": "2026-12-29",
+   "tip": "uzun",
+   "konu": "Çöpleri Ayıralım / geri dönüşüm (yeni ses)",
+   "video_id": "HHFuLYvG3hU"
+  },
+  {
+   "tarih": "2026-12-29",
+   "tip": "uzun",
+   "konu": "Sırada Ne Var? desenler ve sıralama (yeni ses)",
+   "video_id": "6shWJFQJTaE"
+  },
+  {
+   "tarih": "2026-12-29",
+   "tip": "short",
+   "konu": "Bu yavru kimin? (yeni ses)",
+   "video_id": "e_a_7lP6Iy4"
   }
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
  "bekleyen_not": "29 Ara 01:30 (kullanıcı canlı): bekleyen 5 videonun sesi yeni sesle (Nika) değiştiriliyor. Bu not durdukça bekleyen videoları YÜKLEME. | 28 Ara: 8 uzun video + Karlı Gece uyku videosu herkese açık yayınlandı. Tekrar yükleme. Karlı Gece (dlX9w2yfwDU) kapağı 28 Ara 11:12'de Windsor ile takıldı.",
  "bekleyen": [
   {
-   "dosya": "gecici/20261228_u1_muzik.mp4",
-   "tip": "uzun",
-   "oneri": "1. sıra: Müzik Aletleri; ilk uygun uzun slot (09:30 / 15:30 / 19:30, yüklemeden ≥20 dk sonra)",
-   "metadata": "bekleyen/20261228_u1_muzik_metadata.json",
-   "kapak": "bekleyen/kapaklar/20261228_u1_muzik.png"
-  },
-  {
    "dosya": "gecici/20261228_3d1_uzay.mp4",
    "tip": "uzun",
    "oneri": "2. sıra: 3D Uzaya Yolculuk; sonraki uzun slot",
    "metadata": "bekleyen/20261228_3d1_uzay_metadata.json",
    "kapak": "bekleyen/kapaklar/20261228_3d1_uzay.png"
-  },
-  {
-   "dosya": "gecici/20261228_u3_geridonusum.mp4",
-   "tip": "uzun",
-   "oneri": "3. sıra: Çöpleri Ayıralım (geri dönüşüm); sonraki uzun slot",
-   "metadata": "bekleyen/20261228_u3_geridonusum_metadata.json",
-   "kapak": "bekleyen/kapaklar/20261228_u3_geridonusum.png"
-  },
-  {
-   "dosya": "gecici/20261228_u4_oruntu.mp4",
-   "tip": "uzun",
-   "oneri": "4. sıra: Sırada Ne Var? Desenler ve Sıralama; sonraki uzun slot",
-   "metadata": "bekleyen/20261228_u4_oruntu_metadata.json",
-   "kapak": "bekleyen/kapaklar/20261228_u4_oruntu.png"
-  },
-  {
-   "dosya": "gecici/20261228_s1_yavru.mp4",
-   "tip": "short",
-   "oneri": "5. sıra: Bu yavru kimin? (Short); uygun Short slotu (08:00, 11:00, 12:30, 14:00, 17:00, 18:30, 21:00)",
-   "metadata": "bekleyen/20261228_s1_yavru_metadata.json"
   }
  ],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
