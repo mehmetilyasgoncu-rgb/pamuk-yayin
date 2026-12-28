@@ -14,7 +14,7 @@ const srv=http.createServer((rq,rs)=>{let p=decodeURIComponent(rq.url.split('?')
     const t=+stillT;const d=await p.evaluate(([t,du,c,l])=>window.drawFrame(t,du,c,l),[t,s.dur,s.cues,s.lens]);fs.writeFileSync(outd+'/still.jpg',Buffer.from(d,'base64'));await b.close();srv.close();return}
   let next=0,errs=0;
   const worker=async()=>{const p=await mk();
-    while(true){const i=next++;if(i>=tl.length)break;const s=tl[i];const n=Math.round(s.dur*FPS);const tmp=`${outd}/s${String(i).padStart(2,'0')}.tmp.mp4`;
+    while(true){const i=next++;if(i>=tl.length)break;if(process.env.K3D_ONLY&&!process.env.K3D_ONLY.split(',').includes(String(i)))continue;const s=tl[i];const n=Math.round(s.dur*FPS);const tmp=`${outd}/s${String(i).padStart(2,'0')}.tmp.mp4`;
       const ff=cp.spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-c:v','mjpeg','-framerate',String(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p','-g','30','-r',String(FPS),tmp],{stdio:['pipe','inherit','inherit']});
       await p.evaluate(([n,pr])=>window.loadScene(n,pr),[s.js,s.params]);const t0=Date.now();
       for(let k=0;k<n;k+=STEP){const d=await p.evaluate(([t,du,c,l])=>window.drawFrame(t,du,c,l),[k/FPS,s.dur,s.cues,s.lens]);const buf=Buffer.from(d,'base64');
