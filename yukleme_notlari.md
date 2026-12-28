@@ -1,3 +1,7 @@
+> **GÜNCEL (28 Ara 06:10):** Kuyrukta 4 uzun + 1 Short var (`bekleyen/` ve `gecici/`). Windsor: "1 yükleme/gün, 0 kaldı" ve günlük API kotası dolu (11:00 İstanbul'da sıfırlanır), bu yüzden yüklenemedi. Tam başlık/açıklama/etiket: `bekleyen/<id>_metadata.json`, kapaklar `bekleyen/kapaklar/<id>.png`. Studio'dan yüklenirse metadata'yı Windsor `youtube_update_video_details` ile girebilirim. Hepsi: çocuklara özel = evet, kategori 27, açıklamada yapay zekâ seslendirme notu var.
+> Sıra ve önerilen yayın (İstanbul): 1) `20261228_u1_muzik` Müzik Aletleri (3:55) 28 Ara 15:30; 2) `20261228_3d1_uzay` 3D Uzaya Yolculuk (3:11) 28 Ara 19:30; 3) `20261228_u3_geridonusum` Çöpleri Ayıralım (3:49) 29 Ara 09:30; 4) `20261228_u4_oruntu` Sırada Ne Var? (3:48) 29 Ara 15:30; 5) `20261228_s1_yavru` Short, Bu yavru kimin? (0:39) 28 Ara 17:00.
+> Kapak bekleyen: yayındaki Karlı Gece videosu (`dlX9w2yfwDU`) için `bekleyen/kapaklar/20261228_u1_karli_gece.png` Windsor kotası sıfırlanınca `youtube_update_video_thumbnail` ile uygulanacak.
+
 > **GÜNCEL (24 Ara 19:47):** Bu video yüklendi: https://youtu.be/__sLKvOT840 (25 Ara 09:30'a zamanlı). Aşağıdaki notlar arşivdir.
 
 # Yükleme notları — 24 Aralık 2026 (05:20 koşusu)
