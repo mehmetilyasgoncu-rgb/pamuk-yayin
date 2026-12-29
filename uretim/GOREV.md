@@ -136,3 +136,11 @@ Kaç uzun/short yüklendi ve hangi saatlerde yayınlanacak, atlanan veya hatalı
 
 ## Yasaklar
 Kanal ayarlarını, adını, açıklamasını, profil/banner görsellerini değiştirme. Yorum yazma/yanıtlama, video silme, ücretli bir şey başlatma yok. Kullanıcının başka hesaplarına dokunma. Bu görev dışında bir şey yayınlama. Bir şey beklenmedik veya riskli görünüyorsa durup raporda söyle.
+
+## Büyüme kuralları (30 Ara 2026 verisi: 28 günde ~12 bin izlenme, 300 bin gösterim, TO %3,2, ortalama izlenme 0:34)
+- İlk 3 saniyede konu ekranda olsun ve bir soru/oyun başlasın; uzun selamlama ve jenerik yok. Videonun en renkli/hareketli anı en başa.
+- İlk 30 saniyede en az 2 sahne değişimi ve izleyicinin cevaplayacağı 1 soru.
+- Kapak: tek büyük karakter/nesne, en fazla 2-3 büyük kelime.
+- Kalıp tekrarı yapma (YouTube "inauthentic content" riski): her videoda farklı düzen, küçük bir hikâye ve farklı oyun.
+- Haftada en çok 1-2 derleme (20-40 dk); aynı derlemeyi tekrar yükleme.
+- Çocuklara özel videolarda bitiş ekranı ve kart yok; bunlara güvenme.
