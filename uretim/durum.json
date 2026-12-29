@@ -361,47 +361,41 @@
    "tip": "uzun",
    "konu": "3D Uzaya Yolculuk (yeni ses)",
    "video_id": "e8A83oyqmsI"
+  },
+  {
+   "tarih": "2026-12-30",
+   "tip": "uzun",
+   "konu": "Ne Giyelim? hava durumuna göre giysiler (3:39)",
+   "video_id": "5Rs4mwzY50U"
+  },
+  {
+   "tarih": "2026-12-30",
+   "tip": "uzun",
+   "konu": "Evimizin Odaları, kesit ev (3:27)",
+   "video_id": "HUHK1t-9m0w"
+  },
+  {
+   "tarih": "2026-12-30",
+   "tip": "uzun",
+   "konu": "İkişer İkişer Sayalım (3:47)",
+   "video_id": "bulMmC0XWHU"
+  },
+  {
+   "tarih": "2026-12-30",
+   "tip": "uzun",
+   "konu": "3D Saklambaç, yer kavramları (2:24)",
+   "video_id": "Njd_iTiApWc"
+  },
+  {
+   "tarih": "2026-12-30",
+   "tip": "short",
+   "konu": "Eksik parça hangisi? (0:34)",
+   "video_id": "wZq4G1aIsCw"
   }
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
- "bekleyen_not": "30 Ara 01:50 (kullanıcı canlı): bekleyen 5 video Studio'dan 30 Ara 05:00'e planlanıyor. Bu not durdukça bekleyen videoları YÜKLEME. | 28 Ara: 8 uzun video + Karlı Gece uyku videosu herkese açık yayınlandı. Tekrar yükleme. Karlı Gece (dlX9w2yfwDU) kapağı 28 Ara 11:12'de Windsor ile takıldı.",
- "bekleyen": [
-  {
-   "id": "20261229_u1_giysiler",
-   "tip": "uzun",
-   "konu": "Ne Giyelim? hava durumuna göre giysiler (3:39)",
-   "video": "gecici/20261229_u1_giysiler.mp4",
-   "metadata": "bekleyen/20261229_u1_giysiler_metadata.json"
-  },
-  {
-   "id": "20261229_u2_odalar",
-   "tip": "uzun",
-   "konu": "Evimizin Odaları, kesit ev (3:27)",
-   "video": "gecici/20261229_u2_odalar.mp4",
-   "metadata": "bekleyen/20261229_u2_odalar_metadata.json"
-  },
-  {
-   "id": "20261229_u3_ikiser",
-   "tip": "uzun",
-   "konu": "İkişer İkişer Sayalım (3:47)",
-   "video": "gecici/20261229_u3_ikiser.mp4",
-   "metadata": "bekleyen/20261229_u3_ikiser_metadata.json"
-  },
-  {
-   "id": "20261229_3d1_saklambac",
-   "tip": "uzun",
-   "konu": "3D Saklambaç, yer kavramları (2:24)",
-   "video": "gecici/20261229_3d1_saklambac.mp4",
-   "metadata": "bekleyen/20261229_3d1_saklambac_metadata.json"
-  },
-  {
-   "id": "20261229_s1_eksik",
-   "tip": "short",
-   "konu": "Eksik parça hangisi? (0:34)",
-   "video": "gecici/20261229_s1_eksik.mp4",
-   "metadata": "bekleyen/20261229_s1_eksik_metadata.json"
-  }
- ],
+ "bekleyen_not": "30 Ara 02:15: 29 Aralık'ın 5 videosu Studio'dan 30 Ara 05:00'e PLANLANDI, tekrar yükleme. | 28 Ara: 8 uzun video + Karlı Gece uyku videosu herkese açık yayınlandı. Tekrar yükleme. Karlı Gece (dlX9w2yfwDU) kapağı 28 Ara 11:12'de Windsor ile takıldı.",
+ "bekleyen": [],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
  "son_calisma_20_aralik": "2026-12-20 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s1 Windsor ile yuklendi: noNTP9eyWOg, 20 Ara 08:00 Istanbul'a zamanlandi. s2 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 6 Short (s2..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s2'den baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
  "son_calisma_21_aralik": "2026-12-21 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s2 Windsor ile yuklendi: 9lUWa6Xmquk, 21 Ara 08:00 Istanbul'a zamanlandi. s3 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 5 Short (s3..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s3'ten baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (21 Ara icin 11:00 slotu bos kaldi ama s3 yuklenemedi; en az 20 dk sonrasi kurali).",
