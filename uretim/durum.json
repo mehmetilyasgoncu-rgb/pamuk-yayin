@@ -365,7 +365,43 @@
  ],
  "not": "pM9a_3LDub4 gizli test videosudur, silinecek, sayma. Yeni uzun videolar: rNqsMZPUQm4, ii-JVSiMwdk, p_Xar7MWSQU (yeni ses).",
  "bekleyen_not": "28 Ara: 8 uzun video + Karlı Gece uyku videosu herkese açık yayınlandı. Tekrar yükleme. Karlı Gece (dlX9w2yfwDU) kapağı 28 Ara 11:12'de Windsor ile takıldı.",
- "bekleyen": [],
+ "bekleyen": [
+  {
+   "id": "20261229_u1_giysiler",
+   "tip": "uzun",
+   "konu": "Ne Giyelim? hava durumuna göre giysiler (3:39)",
+   "video": "gecici/20261229_u1_giysiler.mp4",
+   "metadata": "bekleyen/20261229_u1_giysiler_metadata.json"
+  },
+  {
+   "id": "20261229_u2_odalar",
+   "tip": "uzun",
+   "konu": "Evimizin Odaları, kesit ev (3:27)",
+   "video": "gecici/20261229_u2_odalar.mp4",
+   "metadata": "bekleyen/20261229_u2_odalar_metadata.json"
+  },
+  {
+   "id": "20261229_u3_ikiser",
+   "tip": "uzun",
+   "konu": "İkişer İkişer Sayalım (3:47)",
+   "video": "gecici/20261229_u3_ikiser.mp4",
+   "metadata": "bekleyen/20261229_u3_ikiser_metadata.json"
+  },
+  {
+   "id": "20261229_3d1_saklambac",
+   "tip": "uzun",
+   "konu": "3D Saklambaç, yer kavramları (2:24)",
+   "video": "gecici/20261229_3d1_saklambac.mp4",
+   "metadata": "bekleyen/20261229_3d1_saklambac_metadata.json"
+  },
+  {
+   "id": "20261229_s1_eksik",
+   "tip": "short",
+   "konu": "Eksik parça hangisi? (0:34)",
+   "video": "gecici/20261229_s1_eksik.mp4",
+   "metadata": "bekleyen/20261229_s1_eksik_metadata.json"
+  }
+ ],
  "son_calisma_19_aralik": "2026-12-19 05:20 Istanbul: (1) yz_model agirliklari indirilemedi (us.aws.cdn.hf.co 403, ag izni yok) -> yeni video URETILMEDI. (2) Bekleyen s1 icin Windsor youtube_upload_video: 'daily YouTube upload limit: 1 upload a day, 0 remain' -> 7 Short hala bekliyor (gecici/ altinda). Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir. Sonraki calismada once bekleyenler (s1'den baslayarak) yuklensin; yayin saatleri o gunun slotlarina gore ayarlansin.",
  "son_calisma_20_aralik": "2026-12-20 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s1 Windsor ile yuklendi: noNTP9eyWOg, 20 Ara 08:00 Istanbul'a zamanlandi. s2 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 6 Short (s2..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s2'den baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (en az 20 dk sonrasi).",
  "son_calisma_21_aralik": "2026-12-21 05:20 Istanbul: (1) yz_model agirliklari yine indirilemedi (us.aws.cdn.hf.co 403) -> yeni video URETILMEDI. (2) Bekleyen s2 Windsor ile yuklendi: 9lUWa6Xmquk, 21 Ara 08:00 Istanbul'a zamanlandi. s3 denendi: Windsor 'daily upload limit 1/day, 0 remain' -> 5 Short (s3..s7) hala bekliyor, gecici/ altinda. Windsor sayaci Pasifik gece yarisi = 11:00 Istanbul'da sifirlanir; sonraki calismada once bekleyenler s3'ten baslayarak yuklensin, yayin saatleri o gunun bos slotlarina gore ayarlansin (21 Ara icin 11:00 slotu bos kaldi ama s3 yuklenemedi; en az 20 dk sonrasi kurali).",
@@ -386,5 +422,6 @@
  "son_calisma_28_aralik_renk_treni": "2026-12-28 ~04:30 İstanbul (kullanıcı canlı: 'onun gibi bir video daha hazırlayıp yükle'): Renk Treni (1:07, 10 Veo 3.1 Lite klibi, AI Studio TTS 'Nika' sesi) Studio'dan herkese açık yayınlandı (SKWdvZ4GLHU). Flow'da 100 kredi harcandı, ~40 kaldı.",
  "son_calisma_28_aralik_nika": "3 uzun video (trafik isiklari, bes duyu, dinozorlar) Google AI Studio 'Nika' sesiyle uretildi, YouTube Studio'dan herkese acik yuklendi.",
  "son_calisma_28_aralik_0520": "2026-12-28 05:20 İstanbul (zamanlanmış koşu): kuyruk boştu, GOREV 0b gereği 4 uzun + 1 Short üretildi (5 paralel işçi): Müzik Aletleri (3:55, yeni kirpi karakteri Dikenli, sahne perdeli konser düzeni), 3D Uzaya Yolculuk (3:11, K3D_ONLY ile tek sahne yeniden çizim desteği eklendi), Çöpleri Ayıralım / geri dönüşüm (3:49, menteşeli kutu kapakları, taşıma bandı), Sırada Ne Var? desenler ve sıralama (3:48), Short 'Bu yavru kimin?' (0:39). Hepsi h264/aac, ort −17.2…−18.0 dB, tepe ≤ −1.3 dB; kare levhası ve kapaklar kontrol edildi, ses/telaffuz dinlenemedi. Hata: 'Yeni maceralarda görüşürüz. Hoşça kal!' TTS cümlesi 2 sn konuşup 7 sn sessiz üretiyor ('Hoşça kalın!' ile düzeliyor); Örüntü videosunda düzeltildi, bu cümleyi başka bölümde 'Hoşça kal!' ile kullanma. Windsor: günlük YouTube API kotası dolu (11:00 İstanbul'da sıfırlanır); Karlı Gece (dlX9w2yfwDU) kapağı hâlâ bekliyor. Not: aynı saatlerde kullanıcı canlı oturumda Trafik Işıkları, Beş Duyu, Dinozorlar videolarını Studio'dan yayınladı.",
- "son_calisma_29_aralik_ses": "2026-12-29 01:30-03:00 İstanbul (kullanıcı canlı): 28 Ara'nın bekleyen 4 uzun + 1 Short videosu yeni sesle (Google AI Studio 'Nika') yeniden render edilip Studio'dan herkese açık yayınlandı. Kuyruk boş. Tekrar yükleme."
+ "son_calisma_29_aralik_ses": "2026-12-29 01:30-03:00 İstanbul (kullanıcı canlı): 28 Ara'nın bekleyen 4 uzun + 1 Short videosu yeni sesle (Google AI Studio 'Nika') yeniden render edilip Studio'dan herkese açık yayınlandı. Kuyruk boş. Tekrar yükleme.",
+ "son_calisma_29_aralik_0520": "2026-12-29 05:20 İstanbul (zamanlanmış koşu): kuyruk boştu, GOREV 0b gereği 4 uzun + 1 Short üretildi (5 paralel işçi, yazgı sesi; AI Studio 'Nika' sesi bulut koşusunda yok): Ne Giyelim? (3:39, yeni giydirme sistemi), Evimizin Odaları (3:27, kesit ev), İkişer İkişer Sayalım (3:47, gökkuşağı merdiveni), 3D Saklambaç (2:24, yeni 3D nesneler), Short 'Eksik parça hangisi?' (0:34). Hepsi h264/aac, ort −17.4…−18.1 dB, tepe −1.4 dB; kare levhası ve kapaklar kontrol edildi, ses/telaffuz dinlenemedi. Windsor get_data: günlük API kotası dolu, izlenme okunamadı."
 }
